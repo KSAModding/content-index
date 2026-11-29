@@ -25,13 +25,18 @@ and folds away when nothing needs you, so the game's visuals come first.
 - **Autopilot**, **burn control**, a **map-view burn editor**, a **target card**, and EVA
   controls.
 - **Three modes** (P): CLEAN (gauges only, no controls), FLIGHT (panels fold to short headers), FULL.
-- **Six colours**: white, amber, orange, cyan, green or pink (Mods → ModernUI colour).
+- **Six colours**: white, amber, orange, cyan, green or pink (Mods → ModernUI → Colour).
+- **Part windows to match**: a part's window (Open Details) and its click menu get the
+  same look, with tank contents as thin bars like the propellant bars (Mods → ModernUI →
+  Style part windows).
 - **Fits any window**: full screen, borderless or windowed, down to 4:3 (the HUD gets
   smaller on a narrow window rather than overlapping).
 
 Every control does what the stock button does, through the same game code.
 
 ![Staging: hover an action to see it on the rocket, drag it to another stage, drag a stage to reorder](ksa-image:Staging)
+
+![A part's window and click menu in the HUD's style](ksa-image:PartWindow)
 
 ![The HUD in each colour: white, amber, orange, cyan, green, pink](ksa-image:Colours)
 
@@ -125,3 +130,11 @@ sha256 = "a2cf52b0bf51e4cc2cc897211140f9773394ca4d2992d8179459fbaba243e3f4"
 width = 1738
 height = 1523
 size = 526641
+
+[[images.description]]
+id = "PartWindow"
+url = "https://github.com/ericnondahl/ModernUI/blob/main/images/part-window.jpg?raw=true"
+sha256 = "c444ee6dca6470648e9ce2fc1c51cb7a9382dc5121a7eb241f0c248acb11d45a"
+width = 1558
+height = 898
+size = 160866
