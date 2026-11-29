@@ -13,7 +13,9 @@ Flies very well, and controls as any plane would.
 
 ![Screenshot 1](ksa-image:screenshot-54)
 
-![Screenshot 2](ksa-image:screenshot-55)'''
+![Screenshot 2](ksa-image:screenshot-55)
+
+![Screenshot 3](ksa-image:screenshot-56)'''
 license = "CC-BY-4.0"
 tags = ["aircraft", "airplane"]
 
@@ -26,7 +28,7 @@ ksamods = "Glider"
 [images]
 
 [images.icon]
-url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/Glider/icon-6Z0LpW1YpjWMBnat.webp"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/Glider/icon-PmvRzfomPNuDvFew.webp"
 size = 3034
 width = 512
 height = 512
@@ -47,3 +49,11 @@ sha256 = "310a6dd9e26fb5c7003f41c48a2cbeb07364f0c37d921a28d03ace74922a7c0d"
 width = 1920
 height = 1080
 size = 76038
+
+[[images.description]]
+id = "screenshot-56"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/Glider/wQxk57OKwgFpQ25f.webp"
+sha256 = "ed29fb260b2239a868fbe405102477abd8346cf28ec9ee68c59ebaa90227bca2"
+width = 1920
+height = 1080
+size = 17030
