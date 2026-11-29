@@ -1,0 +1,18 @@
+spec_version = 1
+id = "Glider"
+type = "vehicle"
+name = "Rocket glider"
+authors = ["LefTab"]
+abstract = "Very pleasant to fly powered glider"
+description = '''
+This is the glider I made in my tutorial video https://www.youtube.com/watch?v=mKbaOOaPquQ
+
+Flies very well, and controls as any plane would.'''
+license = "CC-BY-4.0"
+tags = ["aircraft", "airplane"]
+
+[links]
+homepage = "https://ksamods.gg/vehicles/Glider"
+
+[releases]
+ksamods = "Glider"
