@@ -16,6 +16,8 @@ Goes to orbit as any normal rocket.
 Reenter by burning your RCS retrograde, then align for reentry using OVEL OUT with ROLL set to NORM.
 You'll start losing speed at about ~75 km altitude. At round ~30 km you can start gliding around by switching to SURF RATE
 Fly around as you please, and use the drogue and main chutes to land, preferably in water (landing on land might cause unscheduled disassembly)
+IMPORTANT:
+Make sure your craft has at least less than about ~1.5 km/s of delta-v left before reentry!
 
 I find docking is easiest when controlling from the docking port by right clicking, then using the docking camera.
 
