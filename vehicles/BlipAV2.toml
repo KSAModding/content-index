@@ -1,0 +1,13 @@
+spec_version = 1
+id = "BlipAV2"
+type = "vehicle"
+name = "Blip-A V2"
+authors = ["Nova"]
+abstract = "To scale this time"
+license = "CC-BY-4.0"
+
+[links]
+homepage = "https://ksamods.gg/vehicles/BlipAV2"
+
+[releases]
+ksamods = "BlipAV2"
