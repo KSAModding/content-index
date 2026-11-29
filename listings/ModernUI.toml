@@ -3,13 +3,13 @@ id = "ModernUI"
 type = "mod"
 name = "ModernUI"
 authors = ["ericnondahl"]
-abstract = "A launch-webcast style flight HUD that replaces every stock flight gauge"
+abstract = "A complete, minimalist replacement for the stock flight HUD that keeps the game in view"
 description = """
 # ModernUI
 
-A flight HUD in the style of a launch webcast: flat, black and white, thin rings and big
-numbers. It replaces every stock flight gauge, controls included, and stays out of the way
-when nothing needs you.
+ModernUI replaces the whole stock flight HUD, controls included, with a modern, minimal
+one: thin lines and big numbers, no boxes or frames. It stays at the edges of the screen
+and folds away when nothing needs you, so the game's visuals come first.
 
 ![ModernUI in flight](ksa-image:Flight)
 
@@ -24,7 +24,7 @@ when nothing needs you.
   crew deadline.
 - **Autopilot**, **burn control**, a **map-view burn editor**, a **target card**, and EVA
   controls.
-- **Three modes** (P): CLEAN (the webcast look), FLIGHT (panels fold to short headers), FULL.
+- **Three modes** (P): CLEAN (gauges only, no controls), FLIGHT (panels fold to short headers), FULL.
 - **Six colours**: white, amber, orange, cyan, green or pink (Mods → ModernUI colour).
 - **Fits any window**: full screen, borderless or windowed, down to 4:3 (the HUD gets
   smaller on a narrow window rather than overlapping).
