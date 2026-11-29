@@ -3,24 +3,25 @@ id = "newaa"
 type = "mod"
 name = "New AA (Anti Aliasing)"
 authors = ["Arden Arrison"]
-abstract = "Adds the DLAA, FSR Native AA, TAA, SMAA and FXAA options to the Kitten Space Agency (KSA) anti-aliasing settings."
+abstract = "Adds the SSAA, DLAA, FSR Native AA, TAA, SMAA and FXAA options to the Kitten Space Agency (KSA) anti-aliasing settings."
 description = '''
-New AA adds five anti-aliasing options to Settings > Display > Anti-Aliasing:
+New AA adds these anti-aliasing options to Settings > Display > Anti-Aliasing:
 
+- **SSAA 2x and SSAA 4x** (new in 1.3) render the scene at 2 or 4 times as many pixels and then scale it down to the window. This smooths every edge, including thin parts and shiny highlights that the other options miss, with no blur or ghosting. Quality: Very High (the cleanest image, but also the most demanding option: it needs a fast GPU and more video memory).
 - **DLAA** (RTX 20 series or newer) uses AI to smooth the image. Quality: High (better than MSAA 8X in my opinion and much more performant).
 - **FSR Native AA** uses AMD FSR at native resolution to smooth the image over several frames. Quality: High (almost as good as DLAA, and it also works on GPUs that cannot run DLAA, such as the GTX 10 series).
-- **TAA** (new in 1.2) is New AA's own temporal anti-aliasing, which smooths the image over several frames on any GPU. Quality: Medium-High (a little softer than DLAA and FSR Native AA).
+- **TAA** is New AA's own temporal anti-aliasing, which smooths the image over several frames on any GPU. Quality: Medium-High (a little softer than DLAA and FSR Native AA).
 - **SMAA** uses edge detection and pattern detection to then blur the edge. Quality: Medium (better than MSAA 2X and slightly worse than MSAA 4X with almost no performance impact).
 - **FXAA** uses edge detection to then blur the edges. Quality: Low (better than nothing, with almost no performance impact).
 
-DLAA needs an NVIDIA RTX GPU and a current driver. FSR Native AA works on NVIDIA, AMD and Intel GPUs that AMD's FSR runtime supports. TAA, SMAA and FXAA work on any GPU.
+DLAA needs an NVIDIA RTX GPU and a current driver. FSR Native AA works on NVIDIA, AMD and Intel GPUs that AMD's FSR runtime supports. TAA, SMAA, FXAA and SSAA work on any GPU (SSAA needs a fast one).
 
-There is also an experimental build for the game's native Linux version, with DLAA, TAA, SMAA and FXAA. FSR Native AA is Windows only, because AMD ships its FSR runtime for Windows only. The Linux build has not been tested in the game yet, so please report how it goes. For now, Borea installs the Windows download on Linux too, which gives you TAA, SMAA and FXAA there. For DLAA on Linux, install the `linux-x64-experimental` zip from the Releases page by hand.
+There is also an experimental build for the game's native Linux version, with DLAA, TAA, SMAA, FXAA and SSAA. From 1.3 on, Borea installs it on Linux. FSR Native AA is Windows only, because AMD ships its FSR runtime for Windows only. The Linux build has not been tested in the game yet, so please report how it goes.
 
 ## Installation
 
 1. Install [StarMap](https://github.com/StarMapLoader/StarMap). Start Kitten Space Agency with `StarMap.exe` (on Linux, `dotnet StarMap.dll`), and currently you need StarMap version 0.5.4.
-2. Download the latest release from [Releases](https://github.com/ardenarrison/New-AA/releases/latest): `newaa-<version>.zip` for Windows, or `newaa-<version>-linux-x64-experimental.zip` for Linux.
+2. Download the latest release from [Releases](https://github.com/ardenarrison/New-AA/releases/latest): `newaa-<version>.zip` for Windows, or `newaa-<version>-linux.zip` for Linux.
 3. Extract the zip and place the extracted `newaa` folder into `Documents/My Games/Kitten Space Agency/mods/` (on Linux, `~/Documents/My Games/Kitten Space Agency/mods/`). KSA then prompts you to enable the mod.
 
 If you have any issues with the mod, post an issue on the [GitHub repository](https://github.com/ardenarrison/New-AA/issues).
@@ -41,7 +42,7 @@ repository = "https://github.com/ardenarrison/New-AA"
 bugtracker = "https://github.com/ardenarrison/New-AA/issues"
 
 [compatibility]
-game_min = "2026.11.10.5801"
+game_min = "2026.11.25.5949"
 os = ["windows", "linux"]
 
 [loader]
