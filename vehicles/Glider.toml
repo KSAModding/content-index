@@ -1,0 +1,59 @@
+spec_version = 1
+id = "Glider"
+type = "vehicle"
+name = "Rocket glider"
+authors = ["LefTab"]
+abstract = "Very pleasant to fly powered glider"
+description = '''
+This is the glider I made in my tutorial video https://www.youtube.com/watch?v=mKbaOOaPquQ
+
+Flies very well, and controls as any plane would.
+
+## Screenshots
+
+![Screenshot 1](ksa-image:screenshot-54)
+
+![Screenshot 2](ksa-image:screenshot-55)
+
+![Screenshot 3](ksa-image:screenshot-56)'''
+license = "CC-BY-4.0"
+tags = ["aircraft", "airplane"]
+
+[links]
+homepage = "https://ksamods.gg/vehicles/Glider"
+
+[releases]
+ksamods = "Glider"
+
+[images]
+
+[images.icon]
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/Glider/icon-PmvRzfomPNuDvFew.webp"
+size = 3034
+width = 512
+height = 512
+sha256 = "04fe4cef4e378d95fb4820c7875b262e79b39bf97bd1b25f634ac8f85d6a07f0"
+
+[[images.description]]
+id = "screenshot-54"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/Glider/TuBV57cTBoWyuKn6.webp"
+sha256 = "b394193d67a53f1a08486b0c2712ea7b78a4c8b5cef0529ad9878ba1efa7064a"
+width = 1920
+height = 1080
+size = 13616
+
+[[images.description]]
+id = "screenshot-55"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/Glider/bz2iFyxSwfhxlaSF.webp"
+sha256 = "310a6dd9e26fb5c7003f41c48a2cbeb07364f0c37d921a28d03ace74922a7c0d"
+width = 1920
+height = 1080
+size = 76038
+
+[[images.description]]
+id = "screenshot-56"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/Glider/wQxk57OKwgFpQ25f.webp"
+sha256 = "ed29fb260b2239a868fbe405102477abd8346cf28ec9ee68c59ebaa90227bca2"
+width = 1920
+height = 1080
+size = 17030
