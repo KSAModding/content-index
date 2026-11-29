@@ -31,7 +31,7 @@ bugtracker = "https://github.com/DymndLab/PawPrints/issues"
 # Tested KSA build for PawPrints 0.6.0.
 game_min = "2026.11.25.5949"
 game_max = "2026.11.25.5949"
-os = ["windows"]
+os = ["windows", "linux"]
 
 [loader]
 id = "StarMap"
