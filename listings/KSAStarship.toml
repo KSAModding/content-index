@@ -44,7 +44,6 @@ tags = ["parts", "gameplay"]
 
 [releases]
 github = "cairn5/KSA-SpaceX"
-authority = "github"
 
 [links]
 forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa-spacex.1896/"
