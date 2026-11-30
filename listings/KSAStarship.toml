@@ -47,6 +47,7 @@ github = "cairn5/KSA-SpaceX"
 authority = "github"
 
 [links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa-spacex.1896/"
 repository = "https://github.com/cairn5/KSA-SpaceX"
 bugtracker = "https://github.com/cairn5/KSA-SpaceX/issues"
 
