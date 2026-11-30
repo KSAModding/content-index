@@ -2,7 +2,7 @@ spec_version = 1
 id = "DarkSky"
 type = "mod"
 name = "DarkSky"
-authors = ["Restricted117"]
+authors = ["russtm"]
 abstract = "Dynamic Skybox Dimming for KSA"
 description = """
 Dark Sky is a KSA mod that dynamically dims the skybox based on how obstructed the current star is to the view port camera. Dark sky also allows you to change the max brightness of the stars/milky way and adjust the size/brightness of distant object sprites.
