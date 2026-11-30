@@ -1,0 +1,74 @@
+spec_version = 1
+id = "KSAStarship"
+type = "mod"
+name = "KSA-SpaceX: Starship and Starbase"
+authors = ["cairn5"]
+abstract = "A Starship and the Starbase launch tower, with chopsticks that catch the ship."
+description = """
+A 9 m Starship and the Starbase launch tower for Kitten Space Agency. The tower's "chopstick" arms can catch the ship as she comes back down.
+
+![Starship coming down between the tower's chopsticks](ksa-image:tower-catch)
+
+## Starship
+
+- Nose, body and an optional 10 m stretch tank, about 50 m tall.
+- Three sea-level Raptors and three Raptor Vacuums. Each lights, throttles and gimbals on its own, and the bells glow as they heat up.
+- Four flaps, two forward and two aft. They move in flight with KSAero; without it they're fixed plates.
+- A tiled heat shield, and hot-gas RCS thrusters built flush into the skin, as on the real ship.
+
+## Starbase
+
+- The launch tower, the orbital launch mount and its pad, replacing the stock pad at the Starbase OLM A launch site.
+- A working carriage, quick-disconnect arm and chopsticks, run from the tower window (Alt+T).
+- Tower catches, flown by Advanced Flight Computer:
+  - The arms swing together to meet the ship, and close parallel on her pins.
+  - The rails on top of the arms are spring-loaded shock absorbers.
+  - The arms then clamp and hold her.
+- Picture-in-picture cameras on the tower and the ship.
+
+## How to use
+
+- **Set up the tower once per save.**
+  - Launch the `Starbase_PadA_Site` craft at Starbase OLM A.
+  - Open the tower window (Alt+T) and press SEAT TOWER.
+  - The craft is in the release zip's `Vehicles` folder, with a ready-built `starship`.
+- **Build the ship** in the editor. Each flap snaps onto its own hard point on the hull.
+- **Catch the ship** with Advanced Flight Computer: choose the tower's catch as the landing target, then fly the entry and the bellyflop. AFC flips the ship upright and flies her down between the arms.
+
+Catches need a build of Advanced Flight Computer with catch support, which isn't in a released version yet. Without StarMap the parts still load: you get the ship and a static tower.
+
+Fan-made; not affiliated with or endorsed by SpaceX.
+"""
+license = "MIT"
+tags = ["parts", "gameplay"]
+
+[releases]
+github = "cairn5/KSA-SpaceX"
+authority = "github"
+
+[links]
+repository = "https://github.com/cairn5/KSA-SpaceX"
+bugtracker = "https://github.com/cairn5/KSA-SpaceX/issues"
+
+[compatibility]
+game_min = "2026.11.25.5949"
+
+[loader]
+id = "StarMap"
+min = "0.4.7"
+
+[[dependencies]]
+id = "AdvancedFlightComputer"
+kind = "recommends"
+
+[[dependencies]]
+id = "KSAero"
+kind = "recommends"
+
+[[images.description]]
+id = "tower-catch"
+url = "https://raw.githubusercontent.com/cairn5/KSA-SpaceX/6770ffcff92fab1abdd24c60a749353431b42079/docs/images/tower-catch.webp"
+sha256 = "09989429295a5137ac250e2861ca7764e1cd536e75850b87a0a7b38c39fbf5b9"
+width = 674
+height = 935
+size = 237578
