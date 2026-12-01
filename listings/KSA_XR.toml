@@ -20,6 +20,7 @@ tags = ["gameplay", "user-interface"]
 
 [releases]
 github = "Ybalrid/KSA_XR"
+tag_prefix = "v"
 
 [links]
 forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa_xr-an-openxr-mod-for-kitten-space-agency.778/"
