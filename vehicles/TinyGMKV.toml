@@ -1,0 +1,13 @@
+spec_version = 1
+id = "TinyGMKV"
+type = "vehicle"
+name = "Tiny G MK V"
+authors = ["Goddchen"]
+abstract = "4.83t to LEO - new record!"
+license = "CC-BY-4.0"
+
+[links]
+homepage = "https://ksamods.gg/vehicles/TinyGMKV"
+
+[releases]
+ksamods = "TinyGMKV"
