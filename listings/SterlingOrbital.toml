@@ -21,6 +21,7 @@ What's included:
 - Flight software: mission control panel (Sterling Orbital menu or Ctrl+Shift+F), launch webcast, booster guidance
   and landing, grid fin aerodynamics, landing leg suspension, engine sets (9 / 3 / 1), first-stage soot after the
   entry and landing burns.
+- Webcast cameras: the broadcast cuts between pad, tracking, chase, onboard and landing cameras on mission events.
 
 ![Exploded view of the Sparrow stack](ksa-image:exploded)
 
