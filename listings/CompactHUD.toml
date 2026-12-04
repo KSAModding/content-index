@@ -1,0 +1,54 @@
+spec_version = 1
+id = "CompactHUD"
+type = "mod"
+name = "KSA-CompactHUD"
+authors = ["russtm"]
+abstract = "Compacted UI for Kitten Space Agency"
+description = """
+CompactHUD is a Kitten Space Agency mod that condenses the information from all the UI windows into 2 small ones. This mod doesn't modify/change the existing UI only adds the two windows that automatically save their position data. Due to the nature of the game and the mod features the existing windows will lose functionality when the mod is enabled but can be disabled during the game. This mod conflicts with mods that control your vehicle but, disabling the mod in the tab on the menu bar should let them work.
+
+Horizontal Layout:
+![Horizontal](ksa-image:Horizontal)
+
+Vertical Layout:
+![Vertical](ksa-image:Vertical)"""
+license = "MIT"
+tags = ["user-interface"]
+
+[releases]
+github = "Restricted117/KSA-CompactHUD"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa-compacthud-0-1-0.1448/"
+repository = "https://github.com/Restricted117/KSA-CompactHUD"
+bugtracker = "https://github.com/Restricted117/KSA-CompactHUD/issues"
+
+[compatibility]
+game_min = "2026.11.16.5901"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://github.com/Restricted117/KSA-CompactHUD/blob/master/images/icon.jpeg?raw=true"
+sha256 = "b19ec9e6094e6028c864b738a557dae4c134479d1175fac203f1d097bc8f79c9"
+width = 401
+height = 410
+size = 38034
+
+[[images.description]]
+id = "Horizontal"
+url = "https://github.com/Restricted117/KSA-CompactHUD/blob/master/images/horizontal.jpg?raw=true"
+sha256 = "66d7b2c53b50ba29a49567280756b9e4e770da6481f8366a2bebca3b0f013c52"
+width = 1428
+height = 1466
+size = 192645
+
+[[images.description]]
+id = "Vertical"
+url = "https://github.com/Restricted117/KSA-CompactHUD/blob/master/images/vertical.jpg?raw=true"
+sha256 = "02d54718abb9d1344af9c6d13702536cc8ba11a2d50f50c12d58f0484cc97bb1"
+width = 1224
+height = 1528
+size = 202774
