@@ -1,0 +1,42 @@
+spec_version = 1
+id = "KSA_XR"
+type = "mod"
+name = "KSA_XR"
+authors = ["Ybalrid"]
+abstract = "OpenXR mod for Kittens Space Agency"
+description = """
+[OpenXR 1.0](https://www.khronos.org/openxr/) support for [Kittens Space Agency](https://ahwoo.com/app/100000/kitten-space-agency)
+
+This mod is intended to support any OpenXR compatible system implementing the HMD Form Factor, with a primary stereo view.
+
+This mod is written against the [StarMap loader](https://github.com/StarMapLoader/StarMap)
+
+Current main branch tested against KSA build 5949, and StarMap 0.5.4
+
+Note: the above may not apply to the released build, as it may be required to build the current version of the code against the assemblies of the current KSA version.
+"""
+license = "MIT"
+tags = ["gameplay", "user-interface"]
+
+[releases]
+github = "Ybalrid/KSA_XR"
+tag_prefix = "v"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa_xr-an-openxr-mod-for-kitten-space-agency.778/"
+repository = "https://github.com/Ybalrid/KSA_XR"
+bugtracker = "https://github.com/Ybalrid/KSA_XR/issues"
+
+[compatibility]
+game_min = "2026.11.25.5949"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://ybalrid.github.io/KSA_XR/Assets/ksa_xr.png"
+sha256 = "2f632b83cf24eb76967bc919596f99e95ec9bd2db533a542e23b91fcd80bc6f1"
+width = 512
+height = 512
+size = 156153

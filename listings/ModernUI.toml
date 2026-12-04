@@ -17,10 +17,12 @@ and folds away when nothing needs you, so the game's visuals come first.
   warp-to.
 - **A line-drawn navball** with every marker, heading, pitch, roll and their rates.
 - **Engine deck**: delta-v, TWR, stage; ignite, shutdown, stage, RCS.
+- **Resource bars** for the throttle, each propellant and the batteries' electricity, each
+  with how fast it is draining or filling (KG/S, W).
 - **Staging list** with each stage's delta-v, TWR, Isp and burn time, and what it fires
   (engines with their fuel, decouplers, parachutes). Drag an action to another stage, or a
   stage to reorder, in flight.
-- **Crew as wireframe cats**, with life support, power, radiation, and every vessel's next
+- **Crew as wireframe cats**, with life support, electricity, radiation, and every vessel's next
   crew deadline.
 - **Autopilot**, **burn control**, a **map-view burn editor**, a **target card**, and EVA
   controls.
@@ -31,6 +33,8 @@ and folds away when nothing needs you, so the game's visuals come first.
   Style part windows).
 - **Fits any window**: full screen, borderless or windowed, down to 4:3 (the HUD gets
   smaller on a narrow window rather than overlapping).
+- **Your size**: 70% to 150% (Mods → ModernUI → Scale). Sizes above 100% need a window
+  wider than 16:9, such as an ultrawide.
 
 Every control does what the stock button does, through the same game code.
 
@@ -77,11 +81,11 @@ size = 14050
 
 [[images.description]]
 id = "Flight"
-url = "https://github.com/ericnondahl/ModernUI/blob/main/images/flight-v3.jpg?raw=true"
-sha256 = "a4c94c135599145133537e3f3127697f5fd94c3c627af12e8970d507acec6be1"
+url = "https://github.com/ericnondahl/ModernUI/blob/main/images/flight-v4.jpg?raw=true"
+sha256 = "446b2c62af1ff3f2d1007826c2b2a2fa63bd349cc08a3e820087b478c4f8aa44"
 width = 1920
 height = 1080
-size = 203261
+size = 251642
 
 [[images.description]]
 id = "Clean"

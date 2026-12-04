@@ -1,0 +1,81 @@
+spec_version = 1
+id = "SterlingCondor"
+type = "mod"
+name = "Sterling Orbital: Condor"
+authors = ["Sterling Orbital"]
+abstract = "A heavy reusable two-stage rocket with its own engines, a drone ship, and flight software that flies the whole mission and lands the booster back at the pad or at sea."
+description = """
+The Condor is a heavy reusable two-stage rocket for Kitten Space Agency. The flight software flies the whole mission:
+ascent, staging, an entry burn, a strake-assisted descent, and a propulsive landing of the first stage back at the
+launch site (RTLS) or on the drone ship.
+
+![The Condor above the clouds](ksa-image:hero)
+
+What's included:
+
+![Everything included in the Condor](ksa-image:whats-included)
+
+- Parts: aft module with 6 deploying landing legs, first stage (methalox, about 1,000 t of propellant, also in a plain
+  white variant), 2 strakes, forward module with attitude thrusters and stage pushers, 4 all-moving forward fins,
+  second stage (hydrolox), payload adapter and 7 m fairing halves.
+- Engines: the Talon (methane + LOX, 7 on the first stage) and the Aerie Vac (hydrogen + LOX, 2 on the second stage).
+- The autonomous drone ship "There and Back Again".
+- Flight software: Condor Mission Control panel (Sterling Orbital menu or Ctrl+Shift+G), launch webcast, booster
+  guidance with entry and landing burns, forward fin steering, landing leg suspension, engine sets (7 / 3 / 1).
+- Webcast cameras: the broadcast cuts between pad, tracking, chase and onboard cameras, a long-lens tracker for the
+  landing burn and a drone that circles the landing site for the touchdown.
+
+![Exploded view of the Condor stack](ksa-image:exploded)
+
+Runs on its own, or side by side with Sterling Orbital: Sparrow Launch System (they share the Sterling Orbital menu).
+Automated flights launch from KSC (LC-39A) for now.
+"""
+license = "MIT AND CC-BY-4.0"
+tags = ["parts", "gameplay", "user-interface"]
+
+[releases]
+github = "SterlingOrbital/SterlingOrbital-Condor"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/sterling-orbital-condor-heavy-reusable-rocket-autopilot-landings.1939/"
+repository = "https://github.com/SterlingOrbital/SterlingOrbital-Condor"
+bugtracker = "https://github.com/SterlingOrbital/SterlingOrbital-Condor/issues"
+
+[compatibility]
+game_min = "2026.11.25.5949"
+os = ["windows"]
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/SterlingOrbital/SterlingOrbital-Condor/f70ed12ed16e10ddf7bc263725d1ac61aa065dbf/images/icon.png"
+sha256 = "487d33e92c5c75e7c4ac54790354c51f1462ff8fa4cd612598520ad6a0e7933e"
+width = 512
+height = 512
+size = 125081
+
+[[images.description]]
+id = "hero"
+url = "https://raw.githubusercontent.com/SterlingOrbital/SterlingOrbital-Condor/f70ed12ed16e10ddf7bc263725d1ac61aa065dbf/images/condor_hero.jpg"
+sha256 = "232d77c4d50527447b6e9b575fa9ba9cdec44149ca56668546c35ebc5632a52d"
+width = 2048
+height = 1152
+size = 131046
+
+[[images.description]]
+id = "whats-included"
+url = "https://raw.githubusercontent.com/SterlingOrbital/SterlingOrbital-Condor/f70ed12ed16e10ddf7bc263725d1ac61aa065dbf/images/condor_whats_included.jpg"
+sha256 = "04e4e41943ffda09aeaddef7222c13a0f976e5344e00d2c0235502f49e817b71"
+width = 2048
+height = 1152
+size = 177282
+
+[[images.description]]
+id = "exploded"
+url = "https://raw.githubusercontent.com/SterlingOrbital/SterlingOrbital-Condor/f70ed12ed16e10ddf7bc263725d1ac61aa065dbf/images/condor_exploded.jpg"
+sha256 = "82fe3841c95545a56d530191ed0774dc2678c0c316b668cb5064d82297625220"
+width = 2048
+height = 1152
+size = 137295
