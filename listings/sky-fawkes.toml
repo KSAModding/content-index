@@ -1,0 +1,113 @@
+spec_version = 1
+id = "sky-fawkes"
+type = "mod"
+name = "sky-fawkes"
+authors = ["Alex", "aka tomservo"]
+abstract = "A reentry VFX mod"
+description = """
+Sky Fawkes adds reentry VFX
+
+Mod name courtesy of community member NoMrBond
+
+## Media
+
+![screen1](ksa-image:screen1)
+
+
+![screen2](ksa-image:screen2)
+
+
+![screen3](ksa-image:screen3)
+
+
+![screen4](ksa-image:screen4)
+
+
+![screen5](ksa-image:screen5)
+
+
+![screen6](ksa-image:screen6)
+
+
+![screen7](ksa-image:screen7)"""
+license = "MIT"
+tags = ["reentry", "vfx", "fire", "flames", "plasma"]
+
+[releases]
+github = "meow-sci/sky-fawkes"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/sky-fawkes-release-reentry-vfx.1980/"
+homepage = "https://github.com/meow-sci/sky-fawkes"
+repository = "https://github.com/meow-sci/sky-fawkes"
+bugtracker = "https://github.com/meow-sci/sky-fawkes/issues"
+
+[compatibility]
+game_min = "2026.11.25.5949"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/meow-sci/sky-fawkes/459eac891e025afbeb59380165c0d3ebd721ba9d63e88b776858d5d039b06bd3/docs/media/thumb1.webp"
+sha256 = "4b8f118a293cb33ddefdb674c41021cb71ee6a9102472287a382322078308556"
+width = 1024
+height = 1024
+size = 110482
+
+[[images.description]]
+id = "screen1"
+url = "https://raw.githubusercontent.com/meow-sci/sky-fawkes/f3caa3fbecbb4cc124405c5b488730e14eae4961ab57122ac81ebfbb08a830a1/docs/media/screen1.webp"
+sha256 = "4450b2416268961d2ba30d091ecd9dc4f2b7307811261cd02ab9eb0a9158df0a"
+width = 1920
+height = 1080
+size = 164070
+
+[[images.description]]
+id = "screen2"
+url = "https://raw.githubusercontent.com/meow-sci/sky-fawkes/f3caa3fbecbb4cc124405c5b488730e14eae4961ab57122ac81ebfbb08a830a1/docs/media/screen2.webp"
+sha256 = "58367237725eab2accbf6376c23e87b0a6944c66bf88e93abebf68c3f85392f8"
+width = 1920
+height = 1080
+size = 258810
+
+[[images.description]]
+id = "screen3"
+url = "https://raw.githubusercontent.com/meow-sci/sky-fawkes/f3caa3fbecbb4cc124405c5b488730e14eae4961ab57122ac81ebfbb08a830a1/docs/media/screen3.webp"
+sha256 = "ca04974a1b83c3e8e0a9b60fbd15408fe4e431cf26ea3844ae5a997627cf4248"
+width = 1920
+height = 1080
+size = 226042
+
+[[images.description]]
+id = "screen4"
+url = "https://raw.githubusercontent.com/meow-sci/sky-fawkes/f3caa3fbecbb4cc124405c5b488730e14eae4961ab57122ac81ebfbb08a830a1/docs/media/screen4.webp"
+sha256 = "1ecb6e75e71bd0baed730e62f3b33b95b6b61cc92f056c0d2f442b5e3ca95499"
+width = 1920
+height = 1080
+size = 223312
+
+[[images.description]]
+id = "screen5"
+url = "https://raw.githubusercontent.com/meow-sci/sky-fawkes/f3caa3fbecbb4cc124405c5b488730e14eae4961ab57122ac81ebfbb08a830a1/docs/media/screen5.webp"
+sha256 = "fe3845660b265ba6cf14fa7c500b1b58613f06f46fd9950fff39d3bcb41835d0"
+width = 1920
+height = 1080
+size = 162936
+
+[[images.description]]
+id = "screen6"
+url = "https://raw.githubusercontent.com/meow-sci/sky-fawkes/f3caa3fbecbb4cc124405c5b488730e14eae4961ab57122ac81ebfbb08a830a1/docs/media/screen6.webp"
+sha256 = "40d739d5057ff3cd708d7a0badc7216559f51cc398f9a286e5d1100957d4c0c4"
+width = 1920
+height = 1080
+size = 158426
+
+[[images.description]]
+id = "screen7"
+url = "https://raw.githubusercontent.com/meow-sci/sky-fawkes/f3caa3fbecbb4cc124405c5b488730e14eae4961ab57122ac81ebfbb08a830a1/docs/media/screen7.webp"
+sha256 = "22d8154cb2d7f1626b06bb7e36936f0e3ba395c56dc004341b4efb80984f8b3c"
+width = 1920
+height = 1080
+size = 93660
