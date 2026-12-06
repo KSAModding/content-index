@@ -1,0 +1,13 @@
+spec_version = 1
+id = "TinyGMKVI"
+type = "vehicle"
+name = "Tiny G MK VI"
+authors = ["Goddchen"]
+abstract = "Sub 4 tons to LEO!"
+license = "CC-BY-4.0"
+
+[links]
+homepage = "https://ksamods.gg/vehicles/TinyGMKVI"
+
+[releases]
+ksamods = "TinyGMKVI"
