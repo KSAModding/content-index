@@ -12,11 +12,15 @@ The movie version,
 
 ![Screenshot 1](ksa-image:screenshot-22)
 
-![Screenshot 2](ksa-image:screenshot-16)
+![Screenshot 2](ksa-image:screenshot-18)
 
-![Screenshot 3](ksa-image:screenshot-18)
+![Screenshot 3](ksa-image:screenshot-19)
 
-![Screenshot 4](ksa-image:screenshot-19)'''
+![Screenshot 4](ksa-image:screenshot-58)
+
+![Screenshot 5](ksa-image:screenshot-59)
+
+![Screenshot 6](ksa-image:screenshot-60)'''
 license = "CC-BY-4.0"
 
 [links]
@@ -28,7 +32,7 @@ ksamods = "TheHailMary"
 [images]
 
 [images.icon]
-url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/TheHailMary/icon-WOsO2YrtulQtu9iv.webp"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/TheHailMary/icon-K5ERRmRpxRixWZUn.webp"
 size = 7782
 width = 512
 height = 512
@@ -41,14 +45,6 @@ sha256 = "f6740c1811646c9f716ae9d8551451db3853e6d45e5c49e3a9b9646cb895a906"
 width = 1475
 height = 730
 size = 23614
-
-[[images.description]]
-id = "screenshot-16"
-url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/TheHailMary/J7ljvRsQr5J0FRuk.webp"
-sha256 = "b6b411949ee6ee5b54f55bf35bc666991bc1789b70f0e29b9b845fd429eae2da"
-width = 1611
-height = 884
-size = 121844
 
 [[images.description]]
 id = "screenshot-18"
@@ -65,3 +61,27 @@ sha256 = "a18a78f7377ead8241a175f192a207957d9a727d64a5c6bd2319f4b8da26ff1f"
 width = 1115
 height = 689
 size = 52912
+
+[[images.description]]
+id = "screenshot-58"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/TheHailMary/n7DpsmtS2h5PvzwH.webp"
+sha256 = "e9e3641cca88434e265c943589de48b0ca8c34493620a47cc063c56583f7fc09"
+width = 1702
+height = 872
+size = 50610
+
+[[images.description]]
+id = "screenshot-59"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/TheHailMary/SluzXlni8nVpO0vt.webp"
+sha256 = "fe16338966d84ee1ee2f9f4aa099e7d382d092898125440527db92e137d664af"
+width = 1919
+height = 875
+size = 48040
+
+[[images.description]]
+id = "screenshot-60"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/TheHailMary/mWKtBCtnCmprJ24J.webp"
+sha256 = "cee4997dfd6e5bc1b0054c4012ec671abbfe8b06969f0a304d8b0c2d07a1b541"
+width = 1690
+height = 867
+size = 38376
