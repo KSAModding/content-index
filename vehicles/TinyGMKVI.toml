@@ -4,6 +4,10 @@ type = "vehicle"
 name = "Tiny G MK VI"
 authors = ["Goddchen"]
 abstract = "Sub 4 tons to LEO!"
+description = '''
+## Screenshots
+
+![Screenshot 1](ksa-image:screenshot-61)'''
 license = "CC-BY-4.0"
 
 [links]
@@ -11,3 +15,20 @@ homepage = "https://ksamods.gg/vehicles/TinyGMKVI"
 
 [releases]
 ksamods = "TinyGMKVI"
+
+[images]
+
+[images.icon]
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/TinyGMKVI/icon-i6stidwS9rDh2tyk.webp"
+size = 3950
+width = 512
+height = 512
+sha256 = "72d48ea6f85ec4c4c26f19fa71c7a426d93b724bc9a3a89ac6b4cf1e0989dbce"
+
+[[images.description]]
+id = "screenshot-61"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/TinyGMKVI/sNsBoP2tAqcdY3ql.webp"
+sha256 = "9d831fe1c147b65365bd4b78a7ced205c43df70018324623b9d8063fe36a0458"
+width = 1024
+height = 1024
+size = 11216
