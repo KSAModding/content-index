@@ -1,4 +1,4 @@
-# Authored Borea listing; compatibility reflects the verified preview.
+# Authored Borea listing for PawPrints 0.6.5.
 spec_version = 1
 id = "PawPrints"
 type = "mod"
@@ -7,12 +7,19 @@ authors = ["Dymnd"]
 tags = ["tools"]
 abstract = "Create blueprint-style craft drawings inside Kitten Space Agency, with projected and exploded views, annotations, and performance blocks."
 description = """
-Turn the craft in your Vehicle Editor into a blueprint you can save, edit and share.
+Turn the craft in your Vehicle Editor into a technical drawing. Put an assembled vehicle beside its exploded view, key the parts to a table, and pull engine figures onto the sheet. Add a kitten or banana for scale.
 
-- Start with a blank sheet, use a template, or drag views into a snapping grid. Choose first- or third-angle projection and scale linked views together.
-- Create exploded views of a whole craft or a subassembly. Add part labels, flagnotes, dimensions, performance tables and a custom title block.
-- Pick a paper theme, add wear, or place a kitten or banana for scale.
-- Save an editable drawing to reopen later. Preview your final 4K PNG and its file size before saving it.
+![Gemini 7 on cream paper with an exploded assembly, an isometric view, a parts list and engine figures](ksa-image:gemini-7)
+
+Use exploded views to give a single assembly its own sheet. This Gemini 7 cargo bay shows the doors open and the tanks spaced for clear viewing of the assembly.
+
+![Exploded Gemini 7 cargo bay with tank callouts on charcoal paper](ksa-image:cargo-bay)
+
+Start with a blank sheet or a template. Arrange linked front and side views at a common scale, then add an isometric view, dimensions, flagnotes or formatted text. Finish with your own title block, paper theme and wear.
+
+![Blue lander drawing with linked front and right-side views, an isometric view, a parts list and flagnotes](ksa-image:lander)
+
+Save an editable drawing to reopen later, or preview and export a PNG at up to 4K.
 
 Load a craft in the Vehicle Editor and choose **Editor > Open PawPrint Editor** or press **Ctrl+Alt+P**.
 """
@@ -28,7 +35,7 @@ repository = "https://github.com/DymndLab/PawPrints"
 bugtracker = "https://github.com/DymndLab/PawPrints/issues"
 
 [compatibility]
-# Tested KSA build for PawPrints 0.6.0.
+# Tested game-build range for this release.
 game_min = "2026.11.25.5949"
 game_max = "2026.11.25.5949"
 os = ["windows", "linux"]
@@ -45,3 +52,27 @@ width = 1024
 height = 1024
 size = 248981
 license = "MIT"
+
+[[images.description]]
+id = "gemini-7"
+url = "https://raw.githubusercontent.com/DymndLab/PawPrints/v0.6.5/images/listing/gemini-7.webp"
+sha256 = "532fc6a8a5ee0e6171f59e8f186e9fa040732c0bff6f60f6ec053da4d2fc5a92"
+width = 1920
+height = 1080
+size = 674688
+
+[[images.description]]
+id = "cargo-bay"
+url = "https://raw.githubusercontent.com/DymndLab/PawPrints/v0.6.5/images/listing/cargo-bay.webp"
+sha256 = "b5e6502e4bbda751adf9665ededa4d57347edb637ce63f0baff267e391259ac0"
+width = 1080
+height = 1080
+size = 405842
+
+[[images.description]]
+id = "lander"
+url = "https://raw.githubusercontent.com/DymndLab/PawPrints/v0.6.5/images/listing/lander.webp"
+sha256 = "4cb644922e993ee3d41f832d5e785816493c8360411c48044465f678829ef3b2"
+width = 1920
+height = 1080
+size = 258102
