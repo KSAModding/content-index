@@ -1,0 +1,34 @@
+spec_version = 1
+id = "Endurance1"
+type = "vehicle"
+name = "Endurance V1"
+authors = ["Nova"]
+abstract = "The Endurance from Interstellar, to scale with The Hail Mary (~1.5x)"
+description = '''
+## Screenshots
+
+![Screenshot 1](ksa-image:screenshot-62)'''
+license = "CC-BY-4.0"
+
+[links]
+homepage = "https://ksamods.gg/vehicles/Endurance1"
+
+[releases]
+ksamods = "Endurance1"
+
+[images]
+
+[images.icon]
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/Endurance1/icon-ygm95r4m9wVW8MUY.webp"
+size = 12130
+width = 512
+height = 512
+sha256 = "f58b8f789bde7dfc322dab09a913812bd6414f3eec8647f98fe4c2064eb1bb4a"
+
+[[images.description]]
+id = "screenshot-62"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/Endurance1/5ia8wBp32CpRC81U.webp"
+sha256 = "e56ae2b241be6fae0eca40f733ea3bfc3f5c0d3219eeaada89578b93256a46dd"
+width = 1920
+height = 1000
+size = 57322
