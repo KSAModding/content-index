@@ -1,0 +1,13 @@
+spec_version = 1
+id = "Endurance1"
+type = "vehicle"
+name = "Endurance V1"
+authors = ["Nova"]
+abstract = "The Endurance from Interstellar, to scale with The Hail Mary (~1.5x)"
+license = "CC-BY-4.0"
+
+[links]
+homepage = "https://ksamods.gg/vehicles/Endurance1"
+
+[releases]
+ksamods = "Endurance1"
