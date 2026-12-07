@@ -18,9 +18,7 @@ The movie version,
 
 ![Screenshot 4](ksa-image:screenshot-58)
 
-![Screenshot 5](ksa-image:screenshot-59)
-
-![Screenshot 6](ksa-image:screenshot-60)'''
+![Screenshot 5](ksa-image:screenshot-60)'''
 license = "CC-BY-4.0"
 
 [links]
@@ -32,7 +30,7 @@ ksamods = "TheHailMary"
 [images]
 
 [images.icon]
-url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/TheHailMary/icon-K5ERRmRpxRixWZUn.webp"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/TheHailMary/icon-XXAscAoPTk3L5vK0.webp"
 size = 7782
 width = 512
 height = 512
@@ -69,14 +67,6 @@ sha256 = "e9e3641cca88434e265c943589de48b0ca8c34493620a47cc063c56583f7fc09"
 width = 1702
 height = 872
 size = 50610
-
-[[images.description]]
-id = "screenshot-59"
-url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/TheHailMary/SluzXlni8nVpO0vt.webp"
-sha256 = "fe16338966d84ee1ee2f9f4aa099e7d382d092898125440527db92e137d664af"
-width = 1919
-height = 875
-size = 48040
 
 [[images.description]]
 id = "screenshot-60"
