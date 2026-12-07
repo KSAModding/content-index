@@ -7,9 +7,7 @@ abstract = "The Endurance from Interstellar, to scale with The Hail Mary (~1.5x)
 description = '''
 ## Screenshots
 
-![Screenshot 1](ksa-image:screenshot-62)
-
-![Screenshot 2](ksa-image:screenshot-63)'''
+![Screenshot 1](ksa-image:screenshot-62)'''
 license = "CC-BY-4.0"
 
 [links]
@@ -21,7 +19,7 @@ ksamods = "Endurance1"
 [images]
 
 [images.icon]
-url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/Endurance1/icon-cJLN9NrBIglUvtg9.webp"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/Endurance1/icon-ygm95r4m9wVW8MUY.webp"
 size = 12130
 width = 512
 height = 512
@@ -34,11 +32,3 @@ sha256 = "e56ae2b241be6fae0eca40f733ea3bfc3f5c0d3219eeaada89578b93256a46dd"
 width = 1920
 height = 1000
 size = 57322
-
-[[images.description]]
-id = "screenshot-63"
-url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/Endurance1/tzb7iLFu3ltCPRCH.webp"
-sha256 = "6b23bb14f240b3d075ed446f086d84001dce490c9746b7bdf850a01e523fb4b9"
-width = 1920
-height = 1000
-size = 124310
