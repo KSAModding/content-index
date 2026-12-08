@@ -18,6 +18,13 @@ forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/rheni
 repository = "https://github.com/Rhen150/RhensDebrisSweep"
 bugtracker = "https://github.com/Rhen150/RhensDebrisSweep/issues"
 
+[images.icon]
+url = "https://raw.githubusercontent.com/Rhen150/RhensDebrisSweep/8cfb1c95fd8a4ef6d3826d72a8cf7a6b21a8d4e1/images/listing/icon.png"
+sha256 = "dc0136196b5df5f0d9af7dff884bb7c06a6d79ba5bec79816e91e3a21d9db08a"
+width = 1024
+height = 1024
+size = 74124
+
 [compatibility]
 game_min = "2026.11.16.5901"
 
