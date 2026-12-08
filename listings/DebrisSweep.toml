@@ -1,0 +1,30 @@
+spec_version = 1
+id = "DebrisSweep"
+type = "mod"
+name = "Rhenium Aerospace Debris Cleanup"
+authors = ["Rhenium Aerospace"]
+abstract = "Removes debris chosen by what a craft lacks (command module, engine, docking port) and where it is: per body, lasso or launch site."
+description = """
+Pick what counts as debris (anything, craft without a command module, or craft without an engine, a command module or a docking port), then where: everything round a body, a lasso drawn on the map, or the area of a launch site. A panel in the Spatial UI style; without Spatial UI a button opens it.
+"""
+license = "MIT"
+tags = ["gameplay", "tools"]
+
+[releases]
+github = "Rhen150/RhensDebrisSweep"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/rhenium-aerospace-mods.2041/"
+repository = "https://github.com/Rhen150/RhensDebrisSweep"
+bugtracker = "https://github.com/Rhen150/RhensDebrisSweep/issues"
+
+[compatibility]
+game_min = "2026.11.16.5901"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[[dependencies]]
+id = "SpatialHud"
+kind = "suggests"

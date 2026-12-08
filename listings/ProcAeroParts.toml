@@ -1,0 +1,42 @@
+spec_version = 1
+id = "ProcAeroParts"
+type = "mod"
+name = "Rhenium Aerospace Procedural Aeronautics"
+authors = ["Rhenium Aerospace"]
+abstract = "Procedural wings and control surfaces, landing gear, jet engines, cockpits and a flight panel for building and flying aircraft."
+description = """
+One wing part whose span, chords, sweep, dihedral, twist, airfoil and control surface are set in the editor, flown as 24 strips along its span with finite-wing lift, induced drag, a gentle stall and compressibility. Eight landing gear designs with oleo struts, brakes, steering and doors. Jet engines in five families and thirteen sizes, with intakes, procedural ducts, afterburner plumes and contrails. Crewed cockpits, inline cockpits, crew cabins and fuselage modules.
+
+The flight panel has a rate assist, a heading hold, an automatic landing, angle-of-attack, sideslip and G limiters, and a SAVE REPORT button that writes one zip with the craft, the flight recorder and the logs for bug reports.
+
+No runway is included: Rhenium Aerospace Launch Facilities adds the Cape airfield, whose runways the automatic landing knows. Launch Facilities, Spatial UI and Debris Cleanup are all recommended with it.
+"""
+license = "MIT"
+tags = ["parts", "gameplay", "user-interface"]
+
+[releases]
+github = "Rhen150/RhensProceduralAeronautics"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/rhenium-aerospace-mods.2041/"
+repository = "https://github.com/Rhen150/RhensProceduralAeronautics"
+bugtracker = "https://github.com/Rhen150/RhensProceduralAeronautics/issues"
+
+[compatibility]
+game_min = "2026.11.16.5901"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[[dependencies]]
+id = "LaunchCatapult"
+kind = "recommends"
+
+[[dependencies]]
+id = "SpatialHud"
+kind = "recommends"
+
+[[dependencies]]
+id = "DebrisSweep"
+kind = "recommends"
