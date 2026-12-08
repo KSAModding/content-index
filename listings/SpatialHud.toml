@@ -1,0 +1,26 @@
+spec_version = 1
+id = "SpatialHud"
+type = "mod"
+name = "Rhenium Aerospace Spatial UI"
+authors = ["Rhenium Aerospace"]
+abstract = "A flight display drawn in space round the craft: a navball sphere, a nose reticle and flight panels, in place of the stock gauges."
+description = """
+A navball drawn as a sphere round the craft, with the horizon ring, angle lattice and the velocity, normal, radial, target and burn markers, dimmed or left out where the craft covers them. A reticle lies on the sphere where the nose meets it and shows roll. The stock gauge panels are replaced by movable panels with a shared top bar and menu.
+"""
+license = "MIT"
+tags = ["user-interface", "visual"]
+
+[releases]
+github = "Rhen150/RhensSpatialHud"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/rhenium-aerospace-mods.2041/"
+repository = "https://github.com/Rhen150/RhensSpatialHud"
+bugtracker = "https://github.com/Rhen150/RhensSpatialHud/issues"
+
+[compatibility]
+game_min = "2026.11.16.5901"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
