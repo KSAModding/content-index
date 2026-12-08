@@ -18,6 +18,13 @@ forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/rheni
 repository = "https://github.com/Rhen150/RhensSpatialHud"
 bugtracker = "https://github.com/Rhen150/RhensSpatialHud/issues"
 
+[images.icon]
+url = "https://raw.githubusercontent.com/Rhen150/RhensSpatialHud/8e9d0aa96104590e1fe368672a75f4abfe45198b/images/listing/icon.png"
+sha256 = "0855aef02191bef91bda7f7254d6850e02e6a1e0fb5f839370907728f24cc7e8"
+width = 1024
+height = 1024
+size = 64237
+
 [compatibility]
 game_min = "2026.11.16.5901"
 
