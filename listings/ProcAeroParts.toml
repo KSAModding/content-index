@@ -10,6 +10,8 @@ One wing part whose span, chords, sweep, dihedral, twist, airfoil and control su
 The flight panel has a rate assist, a heading hold, an automatic landing, angle-of-attack, sideslip and G limiters, and a SAVE REPORT button that writes one zip with the craft, the flight recorder and the logs for bug reports.
 
 No runway is included: Rhenium Aerospace Launch Facilities adds the Cape airfield, whose runways the automatic landing knows. Launch Facilities, Spatial UI and Debris Cleanup are all recommended with it.
+
+Video tutorial, how to build and fly: https://youtu.be/PiIp6GFMydA
 """
 license = "MIT"
 tags = ["parts", "gameplay", "user-interface"]
@@ -21,6 +23,7 @@ github = "Rhen150/RhensProceduralAeronautics"
 forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/rhenium-aerospace-mods.2041/"
 repository = "https://github.com/Rhen150/RhensProceduralAeronautics"
 bugtracker = "https://github.com/Rhen150/RhensProceduralAeronautics/issues"
+tutorial = "https://youtu.be/PiIp6GFMydA"
 
 [images.icon]
 url = "https://raw.githubusercontent.com/Rhen150/RhensProceduralAeronautics/ba688958400c8de2c7107a133438dca98b2b1c6b/images/listing/icon.jpg"
