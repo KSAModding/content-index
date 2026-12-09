@@ -12,6 +12,8 @@ The flight panel has a rate assist, a heading hold, an automatic landing, angle-
 No runway is included: Rhenium Aerospace Launch Facilities adds the Cape airfield, whose runways the automatic landing knows. Launch Facilities, Spatial UI and Debris Cleanup are all recommended with it.
 
 Video tutorial, how to build and fly: https://youtu.be/PiIp6GFMydA
+
+Four sample aircraft come with the mod (Concordia, K15, K20_Harpia, Albatross) and are put in your vehicle library on first start. Already have the mod and only want the aircraft: https://github.com/Rhen150/RhensProceduralAeronautics/tree/main/craft
 """
 license = "MIT"
 tags = ["parts", "gameplay", "user-interface"]
@@ -24,6 +26,7 @@ forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/rheni
 repository = "https://github.com/Rhen150/RhensProceduralAeronautics"
 bugtracker = "https://github.com/Rhen150/RhensProceduralAeronautics/issues"
 tutorial = "https://youtu.be/PiIp6GFMydA"
+sample_aircraft = "https://github.com/Rhen150/RhensProceduralAeronautics/tree/main/craft"
 
 [images.icon]
 url = "https://raw.githubusercontent.com/Rhen150/RhensProceduralAeronautics/ba688958400c8de2c7107a133438dca98b2b1c6b/images/listing/icon.jpg"
