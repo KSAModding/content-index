@@ -42,7 +42,7 @@ repository = "https://github.com/SterlingOrbital/SterlingOrbital-Condor"
 bugtracker = "https://github.com/SterlingOrbital/SterlingOrbital-Condor/issues"
 
 [compatibility]
-game_min = "2026.11.25.5949"
+game_min = "2026.12.7.6067"
 os = ["windows"]
 
 [loader]
