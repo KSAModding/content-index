@@ -14,19 +14,20 @@ description = '''
 - **Facet Cube Rack**: rideshare rack for cube satellites inside a fairing; bare, gold foil, white cloth.
 - **Facet Cube Adapter 1 m to 0.5 m**: adapter from 1 m to 0.5 m; bare, gold foil, white cloth.
 - **Facet Cube 3U**, **6U** and **12U**: cube satellites, two layouts each; the 12U unfolds its wings.
-- **Facet Bus**: battery-powered core of a small satellite or probe, with a status light and radiation protection; bare, gold foil, white cloth.
+- **Facet Bus**: battery-powered core of a small satellite or probe, with a status light, radiation protection and a built-in antenna; bare, gold foil, white cloth.
 - **Facet Battery Pack**: battery pack for the Bus; bare, gold foil, white cloth.
 - **Facet RCS Pod**: attitude control thrusters with their own tank.
 - **Facet Wing 2** and **Wing 3**: folding solar wings with two or three panels.
 - **Facet Tracking Wing 2** and **Tracking Wing 3**: folding wings that turn towards the Sun after deployment, rated at 138 W and 207 W.
 - **Facet Eye Imager**: Earth observation telescope; bare or with foil.
-- **Facet Camera Pod**, **Star Tracker**, **Horn Antenna** and **Patch Antenna**.
-- **Facet Dish**: deploying dish antenna.
+- **Facet Camera Pod** and **Star Tracker**.
+- **Facet Horn Antenna** and **Patch Antenna**: antennas that give a vehicle a longer signal range.
+- **Facet Dish**: deploying dish antenna that reaches Mars from an Earth ground station.
 - **Facet Science Boom**: deploying science boom.
 - **Facet Voyager Tank**: propellant tank of a small probe; bare or in silver foil.
 - **Alcor Kick Engine**: kick engine on stock MMH and NTO.
 
-Sizes and texture density follow the stock parts. The cube satellites have their own battery-powered control and radiation protection. A Bus rides on a stock 0.5 m decoupler.
+Sizes and texture density follow the stock parts. The cube satellites have their own battery-powered control, antenna and radiation protection. A Bus rides on a stock 0.5 m decoupler.
 
 ![Original parts and finishes](ksa-image:all-parts)
 
@@ -47,7 +48,7 @@ No other mod needed. Facet works with any launcher that has a fairing. [Prisma b
 
 To remove the mod, delete its folder. Vehicles with its parts do not load without it.
 
-Validated against KSA build version 2026.11.25.5949.
+Validated against KSA build version 2026.12.7.6067.
 
 Code and game data are MIT. Meshes, textures, logo and pictures are CC BY 4.0.
 '''
@@ -63,7 +64,7 @@ repository = "https://github.com/Maximilian-Nesslauer/KSA-PurrlineFacet"
 bugtracker = "https://github.com/Maximilian-Nesslauer/KSA-PurrlineFacet/issues"
 
 [compatibility]
-game_min = "2026.11.16.5901"
+game_min = "2026.12.7.6067"
 
 [[dependencies]]
 id = "PurrlinePrisma"
