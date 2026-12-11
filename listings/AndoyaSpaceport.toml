@@ -3,7 +3,7 @@ id = "AndoyaSpaceport"
 type = "mod"
 name = "Andoya Spaceport"
 authors = ["Maxi"]
-abstract = "A sixth launch site on Earth: a launch pad on a quay at Andoya in northern Norway, with a tower, tank farm, pipe racks, a hall, lamps at night and sun shadows."
+abstract = "A new launch site on Earth: a launch pad on a quay at Andoya in northern Norway, with a tower, tank farm, pipe racks, a hall, lamps at night and sun shadows."
 description = '''
 ![The pad and the tank farm in low sun](ksa-image:pad-and-tanks)
 
@@ -15,6 +15,7 @@ description = '''
 - Access tower, light masts, pipe racks, valve skids, tank farm, containers, a hall, a trailer and a wheel loader.
 - Lamps that light the pad at night and fade in when the sun sinks below 8 degrees.
 - Sun shadows of the whole site when the vessel shadows are on in the graphics settings. The game draws no shadows for launch sites, so the mod adds them.
+- A ground station with the range of the stock launch pads, so an uncrewed vehicle on the pad has a signal.
 - A kitten can walk the tower stairs and the open flame trench.
 
 ![The site in low sun](ksa-image:site-low-sun)
@@ -31,7 +32,7 @@ The layout of the pad and the tank farm follows public aerial pictures; the othe
 
 ## Requirements
 
-[StarMap](https://github.com/StarMapLoader/StarMap) is required for the lamps and the shadows. Without it the site exists, but stays dark and has no shadows.
+[StarMap](https://github.com/StarMapLoader/StarMap) is required. KSA has ground clutter exclusion zones for six launch pads on a planet and the stock pads use all of them; the code part of the mod lets the game load with Andoya as the seventh pad on Earth, and it adds the lamps and the shadows. Without StarMap, turn off ground clutter in the graphics settings.
 
 Works well with [Prisma by Purrline Rocketworks](https://github.com/Maximilian-Nesslauer/KSA-PurrlinePrisma), a small launcher that fits the pad.
 
@@ -42,7 +43,7 @@ Works well with [Prisma by Purrline Rocketworks](https://github.com/Maximilian-N
 
 To remove the mod, delete its folder.
 
-Validated against KSA build version 2026.11.25.5949.
+Validated against KSA build version 2026.12.7.6067.
 
 Code and game data are MIT. Meshes, textures and pictures are CC BY 4.0.
 '''
@@ -58,7 +59,7 @@ repository = "https://github.com/Maximilian-Nesslauer/KSA-AndoyaSpaceport"
 bugtracker = "https://github.com/Maximilian-Nesslauer/KSA-AndoyaSpaceport/issues"
 
 [compatibility]
-game_min = "2026.11.16.5901"
+game_min = "2026.12.7.6067"
 
 [loader]
 id = "StarMap"
