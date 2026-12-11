@@ -319,6 +319,29 @@ If you edit the listing for a release that is not out yet, tag it first, or open
 
 When somebody else changes your listing or your pack, the bot's comment on their pull request mentions you, see [who is told](POLICY.md#who-is-told).
 
+## Moving a listing to another repository
+
+You can point a listing at a new GitHub repository, for example when several mods move into one repository.
+Edit `github` under `[releases]`, and set `tag_prefix` too when the new repository also publishes other releases, see [A repository with other releases](#a-repository-with-other-releases).
+Several listings may name the same repository when each has its own `tag_prefix`.
+
+- **Publish the next release from the new repository first.**
+  The checks of your pull request read the new repository.
+  A `tag_prefix` that no release of the repository starts with is refused, and the latest matching release must stamp cleanly.
+  So tag the release, and attach the archive, before you open the pull request.
+- **Prove control of both repositories.**
+  This is a change of release host, so the old and the new repository must both carry a proof, see [Changing a listing that already exists](#changing-a-listing-that-already-exists).
+  The topic `ksa-index-<your-github-username>`, or a marker file that names only your username, covers every listing in a repository, see [Proving you control the release host](#proving-you-control-the-release-host).
+  A change of `tag_prefix` alone is checked against the old host only.
+- **Keep the old repository and its releases.**
+  Archive it on GitHub, and do not delete it.
+  The release files that are already stamped keep the download URLs of the old repository, and no later change rewrites them.
+  The watcher marks a stamped release as gone only when its archive no longer answers, so the old repository must keep serving them.
+- **Do not upload the old versions again to the new repository.**
+  The watcher stamps a release that is newer than your newest stamped one, by its publication date on GitHub, so a copy of an old version counts as a new release and gets today's facts from your listing.
+  The same version with other bytes is an error in the issue of your listing, because a stamped archive is never stamped again.
+  Only continue with new versions from the new repository.
+
 ## After you are listed
 
 You touch your authored document again only when the facts change: a new dependency bound, a new link, or the day you stop maintaining it.
