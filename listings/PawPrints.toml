@@ -1,4 +1,4 @@
-# Authored Borea listing for PawPrints 0.6.5.
+# Authored Borea listing for PawPrints 0.6.7.
 spec_version = 1
 id = "PawPrints"
 type = "mod"
@@ -36,8 +36,8 @@ bugtracker = "https://github.com/DymndLab/PawPrints/issues"
 
 [compatibility]
 # Tested game-build range for this release.
-game_min = "2026.11.25.5949"
-game_max = "2026.11.25.5949"
+game_min = "2026.12.7.6067"
+game_max = "2026.12.7.6067"
 os = ["windows", "linux"]
 
 [loader]
