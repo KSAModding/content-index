@@ -8,6 +8,9 @@ description = '''
 Works surprisingly well.
 Turn by rolling with Q and E, then pitching with W and S
 
+Update 11/29/2026:
+-Fixed inverted controls (thanks Goddchen)
+
 ## Screenshots
 
 ![Screenshot 1](ksa-image:screenshot-27)'''

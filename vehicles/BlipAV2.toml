@@ -1,0 +1,34 @@
+spec_version = 1
+id = "BlipAV2"
+type = "vehicle"
+name = "Blip-A V2"
+authors = ["Nova"]
+abstract = "To scale this time"
+description = '''
+## Screenshots
+
+![Screenshot 1](ksa-image:screenshot-53)'''
+license = "CC-BY-4.0"
+
+[links]
+homepage = "https://ksamods.gg/vehicles/BlipAV2"
+
+[releases]
+ksamods = "BlipAV2"
+
+[images]
+
+[images.icon]
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/BlipAV2/icon-i7LFarKciQH7AHoI.webp"
+size = 22518
+width = 512
+height = 512
+sha256 = "0e99a31ef615a3bdc5d3e6b937f00bbbe9cd2d44cdcd3473edabcb00c10286d5"
+
+[[images.description]]
+id = "screenshot-53"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/BlipAV2/RifJfTJ8mkXNbopI.webp"
+sha256 = "0a2a62116949e941b85151c1e140b88b90a2bfb6983f9b86305ba3ae55215e79"
+width = 1177
+height = 660
+size = 62544
