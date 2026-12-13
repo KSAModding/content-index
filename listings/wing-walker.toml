@@ -1,0 +1,90 @@
+spec_version = 1
+id = "wing-walker"
+type = "mod"
+name = "Wing Walker"
+authors = ["Alex", "aka tomservo"]
+abstract = "A mod that puts kittens on the outside of your vessels"
+description = """
+Mount a kitten anywhere on the hull and fly the vessel from out there.
+
+- External Seat (a weathered beach chair)
+- Standing Mount (leather straps over the boots)
+- Beverage Cooler for supplies, in red or stainless steel, foil lined for ice cold drinks.
+
+%23%23 Media
+
+![screen1](ksa-image:screen1)
+
+![screen2](ksa-image:screen2)
+
+![screen3](ksa-image:screen3)
+
+![screen4](ksa-image:screen4)
+
+![screen5](ksa-image:screen5)"""
+license = "MIT"
+tags = ["parts", "eva", "kittens", "seats"]
+
+[releases]
+github = "meow-sci/many-mods"
+tag_prefix = "wing-walker-"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/wing-walker-front-row-iva-seats.2128/"
+homepage = "https://github.com/meow-sci/many-mods/tree/main/mods/wing-walker"
+repository = "https://github.com/meow-sci/many-mods/tree/main/mods/wing-walker"
+bugtracker = "https://github.com/meow-sci/many-mods/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/wing-walker/docs/media/borea_thumbnail.webp"
+sha256 = "b64e60f0b2cfc8ac1bf3cb570f3ef99a56ca3c98a5bcebf34032ad5dc8407733"
+width = 1024
+height = 1024
+size = 162538
+
+[[images.description]]
+id = "screen1"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/wing-walker/docs/media/screen1.webp"
+sha256 = "b6ddc904384bc680c4c83d3c0c60d2edf9ecc29ee00d5809d26aa218dbcb9379"
+width = 1920
+height = 1080
+size = 200128
+
+[[images.description]]
+id = "screen2"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/wing-walker/docs/media/screen2.webp"
+sha256 = "3ea9de2bfb10cf181d4541fbf916de2f376be3f80805c3413971dbdf4a761905"
+width = 1920
+height = 1080
+size = 277878
+
+[[images.description]]
+id = "screen3"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/wing-walker/docs/media/screen3.webp"
+sha256 = "018a7d4eeacd392ea4b7138d298b3a0b7bb6f2d0a8470507273f2c69dc1bd0f7"
+width = 1920
+height = 1080
+size = 265828
+
+[[images.description]]
+id = "screen4"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/wing-walker/docs/media/screen4.webp"
+sha256 = "04be488250ad579a9d1851a52ce3189bc06657429a6152c7fdc5b1bdc6f2ea19"
+width = 1920
+height = 1080
+size = 300596
+
+[[images.description]]
+id = "screen5"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/wing-walker/docs/media/screen5.webp"
+sha256 = "564b91f5f92848a2bc5f63658fac781511273e1cc757d661f3b8292d7dbdb03d"
+width = 1920
+height = 1080
+size = 269574
