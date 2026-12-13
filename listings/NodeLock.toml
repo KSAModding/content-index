@@ -4,7 +4,7 @@ type = "mod"
 name = "NodeLock"
 authors = ["Dymnd"]
 abstract = "Lock attachment nodes while placing parts, with battery and tank bay compatibility included."
-description = "Keep a part snapped to the attachment node you choose while rotating it into place. Hover over a node and tap Tab to lock it, rotate with WASD/QE, then click to attach. Tap Tab again to unlock. Includes bay compatibility for radial batteries and spherical tanks."
+description = "Keep a part snapped to the attachment node you choose while rotating it into place. Hover over a node and tap **Tab** to lock it. Press **Q/E** to spin the part or **W/A/S/D** to turn it toward another connector. Hold **Shift** for fine adjustments. Click to attach or tap **Tab** again to unlock.\n\n![Tab locks the node. Q and E rotate the tank in opposite directions while it stays locked to the selected node.](ksa-image:controls)\n\nIncludes bay compatibility for radial batteries and spherical tanks."
 license = "MIT"
 tags = ["editor"]
 [releases]
@@ -23,11 +23,19 @@ id = "StarMap"
 min = "0.5.4"
 
 [images.icon]
-url = "https://raw.githubusercontent.com/DymndLab/NodeLock/d14878aa8746316201e3eceee6578f519d51bda2/art/icon.png"
-sha256 = "00dea32c91718b62689bc45cc705250a3ad093925dd8eabfec7e1f6113a76c9b"
+url = "https://raw.githubusercontent.com/DymndLab/NodeLock/09a3d22cab1730a109fe6a71651f51bcdf35c2ee/art/NodeLock-Borea-square.jpg"
+sha256 = "d048c57d7cd9384bd11262f3f193c0f9a0a0fb57b507e0ff2018d943f22ad9e6"
 width = 512
 height = 512
-size = 141552
+size = 67584
+
+[[images.description]]
+id = "controls"
+url = "https://raw.githubusercontent.com/DymndLab/NodeLock/09a3d22cab1730a109fe6a71651f51bcdf35c2ee/art/NodeLock-Borea-controls.jpg"
+sha256 = "7d9dd56e12463b6dd4a0f50e64d3328278e594f658653bfbb56763f44281cfbe"
+width = 1280
+height = 816
+size = 217573
 
 [[dependencies]]
 id = "PurrlineTessera"
