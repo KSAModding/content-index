@@ -3,85 +3,95 @@ id = "unscience"
 type = "mod"
 name = "unscience"
 authors = ["Alex", "aka tomservo"]
-abstract = "unscience hacks up ksa to change physics, replace colors, move parts, resize things, change effects, shaders, etc.  In general, it helps you break stuff for fun and no profit."
+abstract = "A supermod of silly submods that break physics and resize, recolor and rearrange the game"
 description = """
-unscience lets you do *things* to KSA
+unscience lets you do things to KSA.
 
-![thug-life](ksa-image:thug-life_01)
+It changes physics, replaces colors, moves parts, resizes things, changes effects and shaders, and makes noises. In general, it helps you break stuff for fun and no profit.
 
-![garrys-torch](ksa-image:garrys-torch_01)
+## Media
 
-![zippo](ksa-image:zippo_01)
+![screen1](ksa-image:screen1)
 
-![godzilla1](ksa-image:godzilla_01)
+![screen2](ksa-image:screen2)
 
-![godzilla2](ksa-image:godzilla_02)
+![screen3](ksa-image:screen3)
 
-![free-fallin](ksa-image:free-fallin_01)"""
+![screen4](ksa-image:screen4)
+
+![screen5](ksa-image:screen5)
+
+![screen6](ksa-image:screen6)"""
 license = "MIT"
 tags = ["parts", "gameplay", "user-interface", "visual", "audio", "tools"]
 
 [releases]
-github = "meow-sci/unscience"
+github = "meow-sci/many-mods"
+tag_prefix = "unscience-"
 
 [links]
 forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/unscience-mod.1261/"
-repository = "https://github.com/meow-sci/unscience"
-bugtracker = "https://github.com/meow-sci/unscience/issues"
+homepage = "https://github.com/meow-sci/many-mods/tree/main/mods/unscience"
+repository = "https://github.com/meow-sci/many-mods/tree/main/mods/unscience"
+bugtracker = "https://github.com/meow-sci/many-mods/issues"
 
 [compatibility]
-game_min = "2026.11.10.5801"
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
 
 [images.icon]
-url = "https://raw.githubusercontent.com/meow-sci/unscience/main/docs/media/icon_1024.webp"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/e0274dfc548232c53d0405844048c81739a7a475f16c688fa46757e7b4a13245/mods/unscience/docs/media/borea_thumbnail.webp"
 sha256 = "4740277db35cb09e0dd3e13cb587cfe296ed31b88983d66e1a85db542024ef71"
 width = 1024
 height = 1024
 size = 174644
 
 [[images.description]]
-id = "thug-life_01"
-url = "https://raw.githubusercontent.com/meow-sci/unscience/main/docs/media/thug-life_01_sm.webp"
+id = "screen1"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/e0274dfc548232c53d0405844048c81739a7a475f16c688fa46757e7b4a13245/mods/unscience/docs/media/screen1.webp"
 sha256 = "2b61615f00d2ef21f93ef47084cbd40116665a7315a3050111c4557bee4bcaea"
 width = 1920
 height = 1080
 size = 83160
 
 [[images.description]]
-id = "garrys-torch_01"
-url = "https://raw.githubusercontent.com/meow-sci/unscience/main/docs/media/garrys-torch_01_sm.webp"
+id = "screen2"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/e0274dfc548232c53d0405844048c81739a7a475f16c688fa46757e7b4a13245/mods/unscience/docs/media/screen2.webp"
 sha256 = "3ca2c9fe016e340f2f3e0df09e9c09a2d4542f2019f1982c18e41d8dfd35bea4"
 width = 1920
 height = 1080
 size = 208344
 
 [[images.description]]
-id = "zippo_01"
-url = "https://raw.githubusercontent.com/meow-sci/unscience/main/docs/media/zippo_01_sm.webp"
+id = "screen3"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/e0274dfc548232c53d0405844048c81739a7a475f16c688fa46757e7b4a13245/mods/unscience/docs/media/screen3.webp"
 sha256 = "61e3d1d1de7a437137346d38eba8f19a38ed53e518fd53de878b3e7bf52d7cde"
 width = 1920
 height = 1080
 size = 416814
 
 [[images.description]]
-id = "godzilla_01"
-url = "https://raw.githubusercontent.com/meow-sci/unscience/main/docs/media/godzilla_01_sm.webp"
+id = "screen4"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/e0274dfc548232c53d0405844048c81739a7a475f16c688fa46757e7b4a13245/mods/unscience/docs/media/screen4.webp"
 sha256 = "ab30f82c1b802dc3bdc499e4cd8a69333dd7d7b3cb97763c70f18ceeb97cc1a7"
 width = 1920
 height = 1080
 size = 445798
 
 [[images.description]]
-id = "godzilla_02"
-url = "https://raw.githubusercontent.com/meow-sci/unscience/main/docs/media/godzilla_02_sm.webp"
+id = "screen5"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/e0274dfc548232c53d0405844048c81739a7a475f16c688fa46757e7b4a13245/mods/unscience/docs/media/screen5.webp"
 sha256 = "265be747e9c9b4b3d7ec84000f48a9e1aff1c72f0cabe6d56ceb205fd24ecfa2"
 width = 1920
 height = 1080
 size = 330816
 
 [[images.description]]
-id = "free-fallin_01"
-url = "https://raw.githubusercontent.com/meow-sci/unscience/main/docs/media/free-fallin_01_sm.webp"
+id = "screen6"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/e0274dfc548232c53d0405844048c81739a7a475f16c688fa46757e7b4a13245/mods/unscience/docs/media/screen6.webp"
 sha256 = "6450a9783302d90a795eb411c1cebc1a56a3908618f1f15cc520147643002e4f"
 width = 1920
 height = 1080
