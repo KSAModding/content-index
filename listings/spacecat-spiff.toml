@@ -1,0 +1,101 @@
+spec_version = 1
+id = "spacecat-spiff"
+type = "mod"
+name = "Spacecat Spiff"
+authors = ["Alex", "aka tomservo"]
+abstract = "A mod that turns an EVA kitten into a tiny rocket"
+description = """
+Press Transmogrify Now! on an EVA kitten and it gets a hidden tummy tank and a little rocket in each heel, flown with ordinary vessel physics, the throttle and WASD.
+
+- Stability assist keeps the kitten upright, or holds its tilt
+- Transmogrify in the editor to move or swap the parts first
+- Back to EVA takes it all off again
+- Thug Life sunglasses support included
+
+%23%23 Media
+
+![screen1](ksa-image:screen1)
+
+![screen2](ksa-image:screen2)
+
+![screen3](ksa-image:screen3)
+
+![screen4](ksa-image:screen4)
+
+![screen5](ksa-image:screen5)
+
+![screen6](ksa-image:screen6)"""
+license = "MIT"
+tags = ["gameplay", "parts", "eva", "kittens"]
+
+[releases]
+github = "meow-sci/many-mods"
+tag_prefix = "spacecat-spiff-"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/spacecat-spiff-fly-around-like-iron-man.2125/"
+homepage = "https://github.com/meow-sci/many-mods/tree/main/mods/spacecat-spiff"
+repository = "https://github.com/meow-sci/many-mods/tree/main/mods/spacecat-spiff"
+bugtracker = "https://github.com/meow-sci/many-mods/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/spacecat-spiff/docs/media/borea_thumbnail.webp"
+sha256 = "e0e1d112feef7a7e145cda2c267c1c684ed1d7de00ad5fc2060219d5ecdcaf67"
+width = 880
+height = 880
+size = 87740
+
+[[images.description]]
+id = "screen1"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/spacecat-spiff/docs/media/screen1.webp"
+sha256 = "220b714d2453079abb6b1d2aa5dc7ba863e5f3fbc956f627baa85298442563d4"
+width = 1920
+height = 1080
+size = 134634
+
+[[images.description]]
+id = "screen2"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/spacecat-spiff/docs/media/screen2.webp"
+sha256 = "530ae63d15e0c8a342bc5878784770341c12884b4a81b9ab3abe311bd06e9948"
+width = 1920
+height = 1080
+size = 519114
+
+[[images.description]]
+id = "screen3"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/spacecat-spiff/docs/media/screen3.webp"
+sha256 = "4ed2e3c7d1c06011848af6b889b1bc2b8e187a236c43dd7bf378fd131b95c16b"
+width = 1920
+height = 1080
+size = 135546
+
+[[images.description]]
+id = "screen4"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/spacecat-spiff/docs/media/screen4.webp"
+sha256 = "a25a0cedcad9fede298074d75963a3f69b4d2536b0eea5667ad589859698be73"
+width = 1920
+height = 1080
+size = 125606
+
+[[images.description]]
+id = "screen5"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/spacecat-spiff/docs/media/screen5.webp"
+sha256 = "e3dd875efdd0017ee0126043760a5e21961e415a7fa1d3c821e0f0766c292a09"
+width = 1920
+height = 1080
+size = 131074
+
+[[images.description]]
+id = "screen6"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/spacecat-spiff/docs/media/screen6.webp"
+sha256 = "ce0038dad89cf465dc3f4eff28e98cad2792551f4275d2a17fc6424982667b30"
+width = 1920
+height = 1080
+size = 134220
