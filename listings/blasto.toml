@@ -1,0 +1,101 @@
+spec_version = 1
+id = "blasto"
+type = "mod"
+name = "Blasto"
+authors = ["Alex", "aka tomservo"]
+abstract = "A mod that leaves rocket-exhaust blast marks and dust on the ground"
+description = """
+Every burn near the ground leaves irregular scorch streaks that stay put and save with your game. Landings, hovering and launches all contribute.
+
+- Marks follow thrust, gimbal direction and ground slope
+- Lunar regolith, Martian dust and dry soil each react their own way
+- Short dust bursts as you touch down
+- Size, darkness, streaks, buildup and dust can be tuned live from Mods > Blasto
+
+%23%23 Media
+
+![screen1](ksa-image:screen1)
+
+![screen2](ksa-image:screen2)
+
+![screen3](ksa-image:screen3)
+
+![screen4](ksa-image:screen4)
+
+![screen5](ksa-image:screen5)
+
+![screen6](ksa-image:screen6)"""
+license = "MIT"
+tags = ["visual", "landing", "dust", "vfx"]
+
+[releases]
+github = "meow-sci/many-mods"
+tag_prefix = "blasto-"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/blasto-landing-blast-marks-vfx.2120/"
+homepage = "https://github.com/meow-sci/many-mods/tree/main/mods/blasto"
+repository = "https://github.com/meow-sci/many-mods/tree/main/mods/blasto"
+bugtracker = "https://github.com/meow-sci/many-mods/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/blasto/docs/media/borea_thumbnail.webp"
+sha256 = "163c24f3d4b819ae63ff2190358c35f21028ec59e55bfc1d2373639182d3d248"
+width = 768
+height = 768
+size = 249442
+
+[[images.description]]
+id = "screen1"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/blasto/docs/media/screen1.webp"
+sha256 = "ba8ba4f1628f812feb4813d2e596515dec57d43db80c0bfaee16b177657145a0"
+width = 1920
+height = 1080
+size = 573732
+
+[[images.description]]
+id = "screen2"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/blasto/docs/media/screen2.webp"
+sha256 = "e5101b380434c8da6011bc8b6c52fd35d2b89c12bc68a4fcb2d55658bbd52270"
+width = 1920
+height = 1080
+size = 927468
+
+[[images.description]]
+id = "screen3"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/blasto/docs/media/screen3.webp"
+sha256 = "69818bc9c0c9155a121c5a48265e69df712fafb81e674d6694ab892a717e696b"
+width = 1920
+height = 1080
+size = 587494
+
+[[images.description]]
+id = "screen4"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/blasto/docs/media/screen4.webp"
+sha256 = "312580d00768192894e71af44c281c3303fb6a7e68049bc7b0e7a389a70bc9ae"
+width = 1920
+height = 1080
+size = 654014
+
+[[images.description]]
+id = "screen5"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/blasto/docs/media/screen5.webp"
+sha256 = "af79b99be746ef85c822a754f91f7ada88eb1c5214d27e7511f318a552d1dd65"
+width = 1920
+height = 1080
+size = 305656
+
+[[images.description]]
+id = "screen6"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/blasto/docs/media/screen6.webp"
+sha256 = "68f3e8aff77fa8aabec3f82b539e79104176dd39207f0ef1894fbef1d042569e"
+width = 1920
+height = 1080
+size = 783828
