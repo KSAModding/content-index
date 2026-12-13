@@ -28,7 +28,7 @@ repository = "https://github.com/Ybalrid/KSA_XR"
 bugtracker = "https://github.com/Ybalrid/KSA_XR/issues"
 
 [compatibility]
-game_min = "2026.11.25.5949"
+game_min = "2026.12.7.6067"
 
 [loader]
 id = "StarMap"
