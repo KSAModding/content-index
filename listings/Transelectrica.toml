@@ -1,0 +1,48 @@
+spec_version = 1
+id = "transelectrica"
+type = "mod"
+name = "Transelectrica"
+authors = ["Adrian Fluturel"]
+abstract = "RTGs for electrically-deprived missions"
+description = """
+Transelectrica introduces RTGs to the game for missions that are too far away from the sun or that don't have the spare fuel to convert to electricity.
+The GPHS-RTG, the only one currently in the game, produces about 272 We at beginning-of-mission. The mod provides a realistic decay mechanism of the nuclear mass inside as well as degradation of the thermocouples leading to decreased efficiency as time goes on.
+
+## In the editor
+![](ksa-image:in_editor_screenshot)
+Basic information about the RTG and the starting electrical power output is shown.
+
+## In flight
+![](ksa-image:in_flight_screenshot)
+Current readings of the mass of plutonium oxide left in the RTG, along with the efficiency factor of converting from watts thermal power to watts electrical power and the total output. When the total power output of the RTG drops below 10W, the generator is considered depleted and will no longer work. 
+"""
+license = "MIT"
+tags = ["rtg", "gphs-rtg", "electricity", "generator"]
+
+[releases]
+github = "Flu/transelectrica"
+
+[links]
+repository = "https://github.com/Flu/transelectrica/"
+bugtracker = "https://github.com/Flu/transelectrica/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[[images.description]]
+id = "in_editor_screenshot"
+url = "https://github.com/Flu/transelectrica/blob/main/images/listing/editor_screenshot.png?raw=true"
+width = 1920
+height = 1080
+size = 415204
+
+[[images.description]]
+id = "in_flight_screenshot"
+url = "https://github.com/Flu/transelectrica/blob/main/images/listing/in_flight_screenshot.png?raw=true"
+width = 1920
+height = 1080
+size = 1315261
