@@ -1,5 +1,5 @@
 spec_version = 1
-id = "transelectrica"
+id = "Transelectrica"
 type = "mod"
 name = "Transelectrica"
 authors = ["Adrian Fluturel"]
@@ -36,6 +36,7 @@ min = "0.5.4"
 [[images.description]]
 id = "in_editor_screenshot"
 url = "https://github.com/Flu/transelectrica/blob/main/images/listing/editor_screenshot.png?raw=true"
+sha-256 = "6ca579cfd50eb0c0dbf623d9176bf12af81ce8f955909e1aa27b594beff54f4d"
 width = 1920
 height = 1080
 size = 415204
@@ -43,6 +44,7 @@ size = 415204
 [[images.description]]
 id = "in_flight_screenshot"
 url = "https://github.com/Flu/transelectrica/blob/main/images/listing/in_flight_screenshot.png?raw=true"
-width = 1920
-height = 1080
-size = 1315261
+sha-256 = "c25809c4b87dfd03dff59dabed87c13089a1038f49c5790c9387ddaec5c68b4a"
+width = 1106
+height = 713
+size = 371658
