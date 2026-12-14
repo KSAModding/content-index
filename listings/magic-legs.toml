@@ -7,13 +7,13 @@ abstract = "A mod that makes landing legs survive a soft touchdown"
 description = """
 The stock medium landing leg break like toothpicks.
 
-Magic Legs makes turn them into balsa wood so you have a chance at landing.
+Magic Legs turns them into balsa wood so you have a chance at landing.
 
 It works on every craft, including ones you already built, saved or launched. There is nothing to set up, and it does not need StarMap.
 
 Implemented as an asset-only mod using the built-in XML modification system so it adjusts the crash tolerance of the built-in landing legs.
 
-%23%23 Media
+## Media
 
 ![screen1](ksa-image:screen1)
 
