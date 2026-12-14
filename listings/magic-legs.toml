@@ -1,0 +1,98 @@
+spec_version = 1
+id = "magic-legs"
+type = "mod"
+name = "Magic Legs"
+authors = ["Alex", "aka tomservo"]
+abstract = "A mod that makes landing legs survive a soft touchdown"
+description = """
+The stock medium landing leg break like toothpicks.
+
+Magic Legs makes turn them into balsa wood so you have a chance at landing.
+
+It works on every craft, including ones you already built, saved or launched. There is nothing to set up, and it does not need StarMap.
+
+Implemented as an asset-only mod using the built-in XML modification system so it adjusts the crash tolerance of the built-in landing legs.
+
+%23%23 Media
+
+![screen1](ksa-image:screen1)
+
+![screen2](ksa-image:screen2)
+
+![screen3](ksa-image:screen3)
+
+![screen4](ksa-image:screen4)
+
+![screen5](ksa-image:screen5)
+
+![screen6](ksa-image:screen6)"""
+license = "MIT"
+tags = ["gameplay", "landing", "landing-legs"]
+
+[releases]
+github = "meow-sci/many-mods"
+tag_prefix = "magic-legs-"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/magic-legs-balsa-wood-landing-legs-instead-of-toothpicks.2123/"
+homepage = "https://github.com/meow-sci/many-mods/tree/main/mods/magic-legs"
+repository = "https://github.com/meow-sci/many-mods/tree/main/mods/magic-legs"
+bugtracker = "https://github.com/meow-sci/many-mods/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/magic-legs/docs/media/borea_thumbnail.webp"
+sha256 = "b9beda294ba80ac4bb458ec4ef4368b5b0ac629002438cfeee5e129a780c618b"
+width = 768
+height = 768
+size = 120524
+
+[[images.description]]
+id = "screen1"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/magic-legs/docs/media/screen1.webp"
+sha256 = "1dc9ab5fa0f807d7c88c0d8a0ac1e8ed100639aa87edb95336ebafdf1d265942"
+width = 1920
+height = 1080
+size = 414824
+
+[[images.description]]
+id = "screen2"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/magic-legs/docs/media/screen2.webp"
+sha256 = "1f5c7e14d20b8a5550bd5ab0001e2ba5bc348c9d07b669fca247761b564d49d1"
+width = 1920
+height = 1080
+size = 401302
+
+[[images.description]]
+id = "screen3"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/magic-legs/docs/media/screen3.webp"
+sha256 = "50b66676cbe5b9b18f81d367f16d326c94277640e0b0f555676c1216f01e91d6"
+width = 1920
+height = 1080
+size = 430444
+
+[[images.description]]
+id = "screen4"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/magic-legs/docs/media/screen4.webp"
+sha256 = "f267e333fe4a2b90c2d12e0268988d2d1b85dfc655aa231283d48104ffb2e106"
+width = 1920
+height = 1080
+size = 444410
+
+[[images.description]]
+id = "screen5"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/magic-legs/docs/media/screen5.webp"
+sha256 = "700603a7a14553da2f53b4e6a5bb9f64d8a6e785371573a8f59bb1d53c87cd50"
+width = 1920
+height = 1080
+size = 307604
+
+[[images.description]]
+id = "screen6"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/magic-legs/docs/media/screen6.webp"
+sha256 = "59f2a7cd73f113bfbc3b0ee8adbed19ca3af3291c95e3842b6c712caf6f05303"
+width = 1920
+height = 1080
+size = 319556

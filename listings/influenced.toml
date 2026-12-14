@@ -1,0 +1,101 @@
+spec_version = 1
+id = "influenced"
+type = "mod"
+name = "Influenced"
+authors = ["Alex", "aka tomservo"]
+abstract = "A mod to put brand logos on your vehicles"
+description = """
+Decals ranging from tasteful, to tacky and graduating to influencer.
+
+- Place logos by hand with a live preview
+- Or have them plastered on at every launch, at one of three amounts
+- Bring your own PNG and GIF logos
+- Animated GIFs work too!
+
+%23%23 Media
+
+![screen1](ksa-image:screen1)
+
+![screen2](ksa-image:screen2)
+
+![screen3](ksa-image:screen3)
+
+![screen4](ksa-image:screen4)
+
+![screen5](ksa-image:screen5)
+
+![screen6](ksa-image:screen6)"""
+license = "MIT"
+tags = ["visual", "decals", "logos"]
+
+[releases]
+github = "meow-sci/many-mods"
+tag_prefix = "influenced-"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/influenced-vehicle-decals-and-branding.2122/"
+homepage = "https://github.com/meow-sci/many-mods/tree/main/mods/influenced"
+repository = "https://github.com/meow-sci/many-mods/tree/main/mods/influenced"
+bugtracker = "https://github.com/meow-sci/many-mods/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/e0274dfc548232c53d0405844048c81739a7a475f16c688fa46757e7b4a13245/mods/influenced/docs/media/borea_thumbnail.webp"
+sha256 = "66c942e8e88dd0b68df3616d3dd5595ef904951d958baac229bc4bb0a9eddc55"
+width = 1024
+height = 1024
+size = 177310
+
+[[images.description]]
+id = "screen1"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/2791f621770f150ff3b5071ab2d3ea40f31470ae8551e4f6ac77bd0eeb4a28c9/mods/influenced/docs/media/screen1.webp"
+sha256 = "ebc11e61108fb2e7553baaeaa51034a6227b61c7c3cfbccd3b4d37df9268347f"
+width = 1920
+height = 1080
+size = 159592
+
+[[images.description]]
+id = "screen2"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/2791f621770f150ff3b5071ab2d3ea40f31470ae8551e4f6ac77bd0eeb4a28c9/mods/influenced/docs/media/screen2.webp"
+sha256 = "6837999d7100f08681b509c2177d8af78196b1ef3e2acdf7a28c1e220533f1fd"
+width = 1920
+height = 1080
+size = 195660
+
+[[images.description]]
+id = "screen3"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/2791f621770f150ff3b5071ab2d3ea40f31470ae8551e4f6ac77bd0eeb4a28c9/mods/influenced/docs/media/screen3.webp"
+sha256 = "3a697fe35d2d8c20eb9d1a2580fc31dfeb2d3b312aeda72790d1e7caea8d0946"
+width = 1920
+height = 1080
+size = 124532
+
+[[images.description]]
+id = "screen4"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/2791f621770f150ff3b5071ab2d3ea40f31470ae8551e4f6ac77bd0eeb4a28c9/mods/influenced/docs/media/screen4.webp"
+sha256 = "51e9240f9110174e4887c2b52c3463edda7b6519763b6e226e66c97007fa2ab5"
+width = 1920
+height = 1080
+size = 389928
+
+[[images.description]]
+id = "screen5"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/2791f621770f150ff3b5071ab2d3ea40f31470ae8551e4f6ac77bd0eeb4a28c9/mods/influenced/docs/media/screen5.webp"
+sha256 = "bef6703f28cdc78d86d2cbbe338289ce6ea01d8b06fd24a2e0eeca0999418d5f"
+width = 1920
+height = 1080
+size = 114784
+
+[[images.description]]
+id = "screen6"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/2791f621770f150ff3b5071ab2d3ea40f31470ae8551e4f6ac77bd0eeb4a28c9/mods/influenced/docs/media/screen6.webp"
+sha256 = "d45e8bb163d079e7d95c2ead7b9dd019cbc539cadcc35bd6dc813ae477bfaaef"
+width = 1920
+height = 1080
+size = 210896

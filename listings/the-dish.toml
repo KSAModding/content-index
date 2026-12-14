@@ -1,0 +1,115 @@
+spec_version = 1
+id = "the-dish"
+type = "mod"
+name = "The Dish"
+authors = ["Alex", "aka tomservo"]
+abstract = "The 64 m Parkes radio telescope as a vehicle part"
+description = """
+The Parkes Observatory radio telescope.
+
+As a vehicle part.
+
+It is probably bigger than your rocket, but there is a 2 m one too, for slightly more practicality.
+
+- A real antenna and relay that turns to follow its signal.
+- Track, Stow and Manual controls.
+- The tower of the big one is a fuel tank: put engines under it and it flies.
+- A button to pre-load a (almost) usable rocket variant into the vehicle editor.
+
+%23%23 Media
+
+![screen1](ksa-image:screen1)
+
+![screen2](ksa-image:screen2)
+
+![screen3](ksa-image:screen3)
+
+![screen4](ksa-image:screen4)
+
+![screen5](ksa-image:screen5)
+
+![screen6](ksa-image:screen6)
+
+![screen7](ksa-image:screen7)"""
+license = "MIT"
+tags = ["parts", "antenna", "telescope"]
+
+[releases]
+github = "meow-sci/many-mods"
+tag_prefix = "the-dish-"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/the-dish-parkes-observatory-as-a-antenna-part.2126/"
+homepage = "https://github.com/meow-sci/many-mods/tree/main/mods/the-dish"
+repository = "https://github.com/meow-sci/many-mods/tree/main/mods/the-dish"
+bugtracker = "https://github.com/meow-sci/many-mods/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/the-dish/docs/media/borea_thumbnail.webp"
+sha256 = "15fa14d0ae7633f5942528fc2411fe1f6b3d2683755940da8d03bb7882774930"
+width = 873
+height = 873
+size = 202846
+
+[[images.description]]
+id = "screen1"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/the-dish/docs/media/screen1.webp"
+sha256 = "96b8dc0c5685332d082c6e439fd7e964ec9280cbacee3b14838725bedce17482"
+width = 1920
+height = 1080
+size = 232910
+
+[[images.description]]
+id = "screen2"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/the-dish/docs/media/screen2.webp"
+sha256 = "649003d040bc0c280274bb82d047a5bd56da58b23ae03186f12a3f7fa55b5a03"
+width = 1920
+height = 1080
+size = 250680
+
+[[images.description]]
+id = "screen3"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/the-dish/docs/media/screen3.webp"
+sha256 = "7efcfe45efb460d427975495aec094758f077106aad1bb4059c6f79a233997ed"
+width = 1920
+height = 1080
+size = 226490
+
+[[images.description]]
+id = "screen4"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/the-dish/docs/media/screen4.webp"
+sha256 = "8e63e6c7dab0899f5c84ca282a6199e1700a00d6742c052955a09ba1e99ce460"
+width = 1920
+height = 1080
+size = 624634
+
+[[images.description]]
+id = "screen5"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/the-dish/docs/media/screen5.webp"
+sha256 = "ff04163483a56b23b33af93907403c3fc4ebce4b2c2a38314ffd5ecf7aa11209"
+width = 1920
+height = 1080
+size = 170908
+
+[[images.description]]
+id = "screen6"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/the-dish/docs/media/screen6.webp"
+sha256 = "79da776f83007828ea5888a99ceacff5115ff5d0d42e6d6b60d0c890bae8bef3"
+width = 1920
+height = 1080
+size = 240040
+
+[[images.description]]
+id = "screen7"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0fe94194918a67ed645776683fd7b961053ccfa8dea596ca4ab5db11afee0749/mods/the-dish/docs/media/screen7.webp"
+sha256 = "f59819596abb7ed9cce2228628296dc5645e7c51e6fc989cf136ae094ebd1da4"
+width = 1920
+height = 1080
+size = 215914
