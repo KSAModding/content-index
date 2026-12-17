@@ -1,0 +1,104 @@
+spec_version = 1
+id = "PentARA"
+type = "mod"
+name = "PentARA"
+authors = ["Onyx"]
+abstract = "Adds pentaborane rocket fuel and new engines"
+description = """
+# PentARA
+
+**Pentaborane Advanced Rocketry Applications**
+
+*High-energy boron fuel, green fire, and kittens who really should have stood further back.*
+
+## What is it?
+
+PentARA adds **pentaborane** (B5H9) to Kitten Space Agency: a real high-energy rocket fuel that was tested in the 1950s and then dropped, because it is fiercely toxic and catches fire on its own in air. This mod takes both of those seriously.
+
+Everything is built on real data, with combustion figures calculated using NASA's CEA equilibrium code. And because boron burns green, so does everything here.
+
+![Wide view of a pentaborane explosion](ksa-image:4-explosion-wide)
+
+## Features
+
+- **Pentaborane fuel** and a **pentaborane + oxygen propellant**, based on real chemistry
+- **Pentaborane engines** to burn it
+- **Green fire**: boron-green flames, explosions and smoke
+- **Real hazards**: toxic exhaust, poison clouds from wrecks and leaks, and fuel that ignites on contact with air
+
+![A kitten near a pentaborane explosion](ksa-image:1-kitten-explosion)
+![A leaking pentaborane tank](ksa-image:3-leaking-tank)
+
+Only kittens out on EVA are at risk. Crew inside a capsule, from any mod, are always safe.
+
+The full, up-to-date list of parts and features is on the GitHub page below.
+
+## Requirements
+
+- **StarMap** (the KSA code mod loader) for the hazards. Without it, everything still works, but your kittens become magically immune to one of the most toxic rocket fuels ever made.
+
+Before updating, check the changelog on GitHub for anything that affects your saves or craft.
+
+## Links
+
+- [Source, changelog and full feature list](https://github.com/Onyxms/PentARA)
+- [Bug reports and ideas](https://github.com/Onyxms/PentARA/issues). Your `PentARA.log` (in your Documents folder) helps a lot.
+
+Released under the MIT license."""
+license = "MIT"
+tags = ["parts", "gameplay", "visual"]
+
+[releases]
+github = "Onyxms/PentARA"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/pentara.2199/"
+repository = "https://github.com/Onyxms/PentARA"
+bugtracker = "https://github.com/Onyxms/PentARA/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[[images.description]]
+id = "1-kitten-explosion"
+url = "https://raw.githubusercontent.com/Onyxms/PentARA/main/Images/1-kitten-explosion.jpg"
+sha256 = "4ae5130cea8682b18ccaf920e30685f0e6d8baeef914d8c9518508be1b556e0a"
+width = 1600
+height = 900
+size = 272017
+
+[[images.description]]
+id = "2-green-flash"
+url = "https://raw.githubusercontent.com/Onyxms/PentARA/main/Images/2-green-flash.jpg"
+sha256 = "7796c6267813deabab8c37e6aac7aa0fd5f08e291cde143afda96bb3cb72bcd2"
+width = 1600
+height = 900
+size = 447742
+
+[[images.description]]
+id = "3-leaking-tank"
+url = "https://raw.githubusercontent.com/Onyxms/PentARA/main/Images/3-leaking-tank.jpg"
+sha256 = "2536cffceba796538d58bf72ba7dab9bf9b6deae87488264dcf999a5a5448e38"
+width = 1600
+height = 900
+size = 377176
+
+[[images.description]]
+id = "4-explosion-wide"
+url = "https://raw.githubusercontent.com/Onyxms/PentARA/main/Images/4-explosion-wide.jpg"
+sha256 = "d95936ffb9d01675df64e45e5475e7619bfa48332b664ff8483f2ada40d72754"
+width = 1600
+height = 900
+size = 226206
+
+[[images.description]]
+id = "5-tank-rupture"
+url = "https://raw.githubusercontent.com/Onyxms/PentARA/main/Images/5-tank-rupture.jpg"
+sha256 = "d7387aa59352041064883e0080218374293924a31bed2e0bb88c7297fa1b68da"
+width = 1600
+height = 900
+size = 389436
