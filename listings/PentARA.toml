@@ -3,7 +3,7 @@ id = "PentARA"
 type = "mod"
 name = "PentARA"
 authors = ["Onyx"]
-abstract = "Adds pentaborane rocket fuel and new enginess"
+abstract = "Adds pentaborane rocket fuel and new engines"
 description = """
 # PentARA
 
@@ -17,7 +17,7 @@ PentARA adds **pentaborane** (B5H9) to Kitten Space Agency: a real high-energy r
 
 Everything is built on real data, with combustion figures calculated using NASA's CEA equilibrium code. And because boron burns green, so does everything here.
 
-![](ksa-image:4-explosion-wide.jpg)
+![Wide view of a pentaborane explosion](ksa-image:4-explosion-wide)
 
 ## Features
 
@@ -26,8 +26,8 @@ Everything is built on real data, with combustion figures calculated using NASA'
 - **Green fire**: boron-green flames, explosions and smoke
 - **Real hazards**: toxic exhaust, poison clouds from wrecks and leaks, and fuel that ignites on contact with air
 
-![](ksa-image:1-kitten-explosion.jpg)
-![](ksa-image:3-leaking-tank.jpg)
+![A kitten near a pentaborane explosion](ksa-image:1-kitten-explosion)
+![A leaking pentaborane tank](ksa-image:3-leaking-tank)
 
 Only kittens out on EVA are at risk. Crew inside a capsule, from any mod, are always safe.
 
@@ -64,40 +64,40 @@ id = "StarMap"
 min = "0.5.4"
 
 [[images.description]]
-id = "1-kitten-explosion.jpg"
-url = "https://github.com/Onyxms/PentARA/blob/main/Images/1-kitten-explosion"
+id = "1-kitten-explosion"
+url = "https://raw.githubusercontent.com/Onyxms/PentARA/main/Images/1-kitten-explosion.jpg"
 sha256 = "4ae5130cea8682b18ccaf920e30685f0e6d8baeef914d8c9518508be1b556e0a"
 width = 1600
 height = 900
 size = 272017
 
 [[images.description]]
-id = "2-green-flash.jpg"
-url = "https://github.com/Onyxms/PentARA/blob/main/Images/2-green-flash"
+id = "2-green-flash"
+url = "https://raw.githubusercontent.com/Onyxms/PentARA/main/Images/2-green-flash.jpg"
 sha256 = "7796c6267813deabab8c37e6aac7aa0fd5f08e291cde143afda96bb3cb72bcd2"
 width = 1600
 height = 900
 size = 447742
 
 [[images.description]]
-id = "3-leaking-tank.jpg"
-url = "https://github.com/Onyxms/PentARA/blob/main/Images/3-leaking-tank"
+id = "3-leaking-tank"
+url = "https://raw.githubusercontent.com/Onyxms/PentARA/main/Images/3-leaking-tank.jpg"
 sha256 = "2536cffceba796538d58bf72ba7dab9bf9b6deae87488264dcf999a5a5448e38"
 width = 1600
 height = 900
 size = 377176
 
 [[images.description]]
-id = "4-explosion-wide.jpg"
-url = "https://github.com/Onyxms/PentARA/blob/main/Images/4-explosion-wide"
+id = "4-explosion-wide"
+url = "https://raw.githubusercontent.com/Onyxms/PentARA/main/Images/4-explosion-wide.jpg"
 sha256 = "d95936ffb9d01675df64e45e5475e7619bfa48332b664ff8483f2ada40d72754"
 width = 1600
 height = 900
 size = 226206
 
 [[images.description]]
-id = "5-tank-rupture.jpg"
-url = "https://github.com/Onyxms/PentARA/blob/main/Images/5-tank-rupture"
+id = "5-tank-rupture"
+url = "https://raw.githubusercontent.com/Onyxms/PentARA/main/Images/5-tank-rupture.jpg"
 sha256 = "d7387aa59352041064883e0080218374293924a31bed2e0bb88c7297fa1b68da"
 width = 1600
 height = 900
