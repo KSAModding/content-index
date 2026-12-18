@@ -39,6 +39,8 @@ tags = ["visual", "celestial"]
 
 [releases]
 github = "cairn5/KSA-EarthStream"
+# Mod releases are tagged v<version>; the sitedata-* pre-releases hold the launch sites for CI.
+tag_prefix = "v"
 
 [links]
 # TODO before the PR: the forum thread (required by the schema)
