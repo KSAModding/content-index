@@ -1,0 +1,61 @@
+spec_version = 1
+id = "Wolkenliebe"
+type = "mod"
+name = "Wolkenliebe"
+authors = ["Artem G."]
+abstract = "Wolkenliebe gives cloud lighting path-tracer quality while being 10-30% cheaper than vanilla."
+description = """
+Neural shader for lighting passing through and bouncing inside clouds. Also improves rocket plumes and explosion smoke because they work similarly to clouds in KSA. 
+
+## Comparisons with path tracer and vanilla
+
+![Comparison 1](ksa-image:cloud-deck)
+
+![Comparison 2](ksa-image:close-up)
+
+![Comparison 3](ksa-image:cloud-towers)"""
+license = "MIT"
+tags = ["visual"]
+
+[releases]
+github = "Lokimorty/Wolkenliebe"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/wolkenliebe.2279/"
+repository = "https://github.com/Lokimorty/Wolkenliebe"
+bugtracker = "https://github.com/Lokimorty/Wolkenliebe/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+os = ["windows", "linux", "macos"]
+
+[images.icon]
+url = "https://raw.githubusercontent.com/Lokimorty/Wolkenliebe/main/.github/borea/icon.webp"
+sha256 = "3c3f7af6db66f03a3469413382f1f491c29f63e61d2163a71208be96a2733e58"
+width = 1024
+height = 1024
+size = 112128
+
+[[images.description]]
+id = "cloud-deck"
+url = "https://raw.githubusercontent.com/Lokimorty/Wolkenliebe/main/.github/borea/cloud-deck.webp"
+sha256 = "fc19a5c69130de0745ac594ec30024cf7757ccad553e2ee3fe37268b4006000a"
+width = 1176
+height = 2048
+size = 341438
+
+[[images.description]]
+id = "close-up"
+url = "https://raw.githubusercontent.com/Lokimorty/Wolkenliebe/main/.github/borea/close-up.webp"
+sha256 = "c8ba7b53850e877aa4334f28999db548704511dbdb94482e41e25290a6278af3"
+width = 1176
+height = 2048
+size = 266654
+
+[[images.description]]
+id = "cloud-towers"
+url = "https://raw.githubusercontent.com/Lokimorty/Wolkenliebe/main/.github/borea/cloud-towers.webp"
+sha256 = "3b0a9d99ae50d8ef6184c9c1edfaec1a943c6b23091fefe0a91fbf3a091a89b0"
+width = 1176
+height = 2048
+size = 295460
