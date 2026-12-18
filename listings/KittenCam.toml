@@ -1,0 +1,27 @@
+spec_version = 1
+id = "KittenCam"
+type = "mod"
+name = "KittenCam"
+authors = ["LPATAN1"]
+abstract = "https://github.com/LPATAN1/MLM"
+description = '''
+https://github.com/LPATAN1/MLM
+'''
+license = "LicenseRef-MLM-License"
+tags = ["user-interface"]
+
+[releases]
+github = "LPATAN1/MLM"
+tag_prefix = "KittenCam-"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/"
+repository = "https://github.com/LPATAN1/MLM"
+bugtracker = "https://github.com/LPATAN1/MLM/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.5.5"
