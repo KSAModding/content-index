@@ -1,0 +1,31 @@
+spec_version = 1
+id = "MLM_KJ_DEPOT_STACK"
+type = "vehicle"
+name = "KJ_DEPOT_STACK"
+authors = ["LPATAN1"]
+abstract = "https://github.com/LPATAN1/MLM"
+description = '''
+https://github.com/LPATAN1/MLM
+'''
+license = "LicenseRef-MLM-License"
+
+[releases]
+github = "LPATAN1/MLM"
+tag_prefix = "MLM_KJ_DEPOT_STACK-"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/"
+repository = "https://github.com/LPATAN1/MLM"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[[dependencies]]
+id = "KittenJebParts"
+kind = "required"
+min = "1.0.0"
+
+[[dependencies]]
+id = "KittenJeb"
+kind = "required"
+min = "1.0.0"
