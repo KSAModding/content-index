@@ -18,7 +18,7 @@ A 9 m Starship and the Starbase launch tower for Kitten Space Agency. The tower'
 
 ## Starbase
 
-- The launch tower, the orbital launch mount and its pad, replacing the stock pad at the Starbase OLM A launch site.
+- The launch tower, the orbital launch mount and the pad floodlights, replacing the stock pad at the Starbase OLM A launch site. They stand on the real Pad A ground from EarthStream: install it too, or the tower stands on the game's own ground.
 - A working carriage, quick-disconnect arm and chopsticks, run from the tower window (Alt+T).
 - Tower catches, flown by Advanced Flight Computer:
   - The arms swing together to meet the ship, and close parallel on her pins.
@@ -44,6 +44,8 @@ tags = ["parts", "gameplay"]
 
 [releases]
 github = "cairn5/KSA-SpaceX"
+# Mod releases are tagged v<version>; the model-* pre-releases hold the Blender and converter output for CI.
+tag_prefix = "v"
 
 [links]
 forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa-spacex.1896/"
@@ -63,6 +65,10 @@ kind = "recommends"
 
 [[dependencies]]
 id = "KSAero"
+kind = "recommends"
+
+[[dependencies]]
+id = "EarthStream"
 kind = "recommends"
 
 [images.icon]
