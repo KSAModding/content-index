@@ -54,6 +54,13 @@ game_min = "2026.12.7.6067"
 id = "StarMap"
 min = "0.4.7"
 
+[images.icon]
+url = "https://raw.githubusercontent.com/cairn5/KSA-EarthStream/f81180c/docs/images/borea-icon.webp"
+sha256 = "049ba95e2f8551521a207370a6cc6552e361311e86e10df0c8fe87cc3fdd30be"
+width = 760
+height = 760
+size = 146440
+
 [[images.description]]
 id = "lc39a"
 url = "https://raw.githubusercontent.com/cairn5/KSA-EarthStream/8a2c101/docs/images/lc39a.jpg"
