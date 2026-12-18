@@ -24,7 +24,7 @@ game_min = "2026.12.7.6067"
 
 [loader]
 id = "StarMap"
-min = "0.5.5"
+min = "0.5.4"
 
 [[dependencies]]
 id = "KittenJebParts"
