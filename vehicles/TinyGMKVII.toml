@@ -1,0 +1,13 @@
+spec_version = 1
+id = "TinyGMKVII"
+type = "vehicle"
+name = "Tiny G MK VII"
+authors = ["Goddchen"]
+abstract = "The rocket that got the 3.73t to LEO record."
+license = "CC-BY-4.0"
+
+[links]
+homepage = "https://ksamods.gg/vehicles/TinyGMKVII"
+
+[releases]
+ksamods = "TinyGMKVII"
