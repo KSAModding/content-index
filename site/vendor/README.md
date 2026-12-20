@@ -10,7 +10,7 @@ After the build, the non-ASCII characters that esbuild leaves in regular express
 | `ajv2020.js` | ajv 8.20.0 (`ajv/dist/2020`), fast-deep-equal 3.1.3, fast-uri 3.1.8, json-schema-traverse 1.0.0 |
 | `smol-toml.js` | smol-toml 1.9.1 |
 | `spdx.js` | spdx-expression-parse 5.0.0, spdx-license-ids 3.0.24, spdx-exceptions 2.5.0 |
-| `markdown-it.js` | markdown-it 15.0.3, entities 8.1.0, linkify-it 6.1.0, mdurl 2.1.0, punycode.js 2.3.1, uc.micro 3.0.0 |
+| `markdown-it.js` | markdown-it 15.1.1, entities 8.1.0, linkify-it 6.1.2, mdurl 2.1.0, punycode.js 2.3.1, uc.micro 3.0.0 |
 
 The entry of each bundle re-exports what the page uses, for example `export { parse, TomlDate } from "smol-toml";`.
 
