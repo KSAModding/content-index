@@ -1,0 +1,38 @@
+spec_version = 1
+id = "ooo-rovers-core"
+type = "mod"
+name = "Out of Options Rovers (Core)"
+authors = ["Alex", "aka tomservo"]
+abstract = "A required rover physics dependency for Out of Alignment Rovers"
+description = """
+# DO NOT INSTALL DIRECTLY
+
+**THIS IS NOT THE MOD YOU WANT!**
+
+This mod provides rover physics and part templates only. Install **Out of Alignment Rovers** instead. Borea installs this core automatically as a dependency."""
+license = "MIT"
+tags = ["rovers", "gameplay", "kittens"]
+
+[releases]
+github = "meow-sci/many-mods"
+tag_prefix = "ooo-rovers-core-"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/out-of-alignment-rovers.2368/"
+homepage = "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-rovers-core"
+repository = "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-rovers-core"
+bugtracker = "https://github.com/meow-sci/many-mods/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0111f15050479375c148e71d3688a8bf02d8d000cdc4d78ddc7be65f9ac90272/mods/ooo-rovers-core/docs/media/borea_thumbnail.webp"
+sha256 = "aedbe47237ccf301e8b2604eaf9ba8824b843cd249cc42611dffd8162ccf7e45"
+width = 1024
+height = 1024
+size = 104654
