@@ -27,7 +27,7 @@ spacedock = "https://spacedock.info/mod/4043/Kitten%20Engineer%20Redux"
 bugtracker = "https://github.com/BarneyCompiler/Kitten-Engineer-Redux/issues"
 
 [compatibility]
-game_min = "2026.11.10.5801"
+game_min = "2026.12.7.6067"
 
 [loader]
 id = "StarMap"
