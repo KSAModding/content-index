@@ -1,0 +1,91 @@
+spec_version = 1
+id = "Revert"
+type = "mod"
+name = "Revert"
+authors = ["Onyx"]
+abstract = "Adds Revert to Launch and Revert to VAB to the pause menu, like in Kerbal Space Program."
+description = """
+# Revert
+
+Made a mistake on the way up? Go back and try again.
+
+![The pause menu with the two revert buttons](ksa-image:1-pause-menu)
+
+- **Revert to Launch** puts your rocket back on the pad as it was at launch. Everything since then is undone.
+- **Revert to VAB** does the same, then opens the vehicle editor on the rocket. Change it, leave the editor, and it stands on the pad ready to fly again.
+
+![Revert to VAB asks before it does anything](ksa-image:2-revert-to-vab)
+![The vehicle editor, opened on the reverted rocket](ksa-image:3-vehicle-editor)
+![Back on the pad, ready to fly again](ksa-image:4-back-on-pad)
+
+Both ask before they do anything, and work for rockets launched from the launch window or the editor. They are greyed out until your first launch since starting the game, and after you load another save.
+
+Right after each launch the mod saves the game as **revert-launch**, which you will see in your save list. Each launch writes over it.
+
+## Requirements
+
+- **StarMap** (the KSA code mod loader)
+
+## Links
+
+- [Source and changelog](https://github.com/Onyxms/KSA-Revert)
+- [Bug reports and ideas](https://github.com/Onyxms/KSA-Revert/issues)
+
+Released under the MIT license.
+"""
+license = "MIT"
+tags = ["gameplay", "user-interface"]
+
+[releases]
+github = "Onyxms/KSA-Revert"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa-revert.2363/"
+repository = "https://github.com/Onyxms/KSA-Revert"
+bugtracker = "https://github.com/Onyxms/KSA-Revert/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Revert/main/Images/icon.jpg"
+sha256 = "6e8bd54658a88f9a6f91ce6fde59170c40f8ab427d8c713044d102d98af203fc"
+width = 1024
+height = 1024
+size = 91716
+
+[[images.description]]
+id = "1-pause-menu"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Revert/main/Images/1-pause-menu.jpg"
+sha256 = "ac148d502797c3b55bcb38df8b23b3db5c5c69525f8779c097f0527fc9f9b70b"
+width = 1600
+height = 900
+size = 187570
+
+[[images.description]]
+id = "2-revert-to-vab"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Revert/main/Images/2-revert-to-vab.jpg"
+sha256 = "d42256124ed196fa8710cd4fdde2954af08ca2536a90614b112fc88377e2a0b2"
+width = 1600
+height = 900
+size = 179222
+
+[[images.description]]
+id = "3-vehicle-editor"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Revert/main/Images/3-vehicle-editor.jpg"
+sha256 = "ae4fb958a67c8d597e9aba46687d17defea4d825311c97e53920dc0d35556ec9"
+width = 1600
+height = 900
+size = 147206
+
+[[images.description]]
+id = "4-back-on-pad"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Revert/main/Images/4-back-on-pad.jpg"
+sha256 = "18cc7ed42de6ece1fa610277a7967ec76b7deb0f34c95fac65a22806f7e9219a"
+width = 1600
+height = 900
+size = 270761
