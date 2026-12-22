@@ -13,9 +13,19 @@ and folds away when nothing needs you, so the game's visuals come first.
 
 ![ModernUI in flight](ksa-image:Flight)
 
+![A kitten on the Moon beside its capsule, with Earth over the horizon](ksa-image:MoonEva)
+
+![A capsule in orbit around Saturn, the rings behind it](ksa-image:Saturn)
+
+![Morning in Hellas Planitia on Mars](ksa-image:Mars)
+
 - **Rings** for speed (filling towards orbit) and altitude; apoapsis and periapsis with
   warp-to.
 - **A line-drawn navball** with every marker, heading, pitch, roll and their rates.
+- **COMMS** beside the navball: the signal home (LINK, RELAY or NO SIGNAL), and on hover
+  the station, the relay or why it was lost, and what control is left. It shows while the
+  save's Require Signal rule is on. Green, yellow and red like the stock light, or in the
+  HUD's colour (Mods → ModernUI → Signal colours).
 - **Engine deck**: delta-v, TWR, stage; ignite, shutdown, stage, RCS.
 - **Resource bars** for the throttle, each propellant and the batteries' electricity, each
   with how fast it is draining or filling (KG/S, W).
@@ -40,6 +50,8 @@ Every control does what the stock button does, through the same game code.
 
 ![Staging: hover an action to see it on the rocket, drag it to another stage, drag a stage to reorder](ksa-image:Staging)
 
+![COMMS: a link home, no signal with the crew still flying, and no signal or control](ksa-image:Comms)
+
 ![A part's window and click menu in the HUD's style](ksa-image:PartWindow)
 
 ![The HUD in each colour: white, amber, orange, cyan, green, pink](ksa-image:Colours)
@@ -47,10 +59,6 @@ Every control does what the stock button does, through the same game code.
 ![Ascent in CLEAN mode](ksa-image:Clean)
 
 ![Autopilot in orbit](ksa-image:Autopilot)
-
-![Burn editor in map view](ksa-image:BurnEditor)
-
-![EVA](ksa-image:Eva)
 
 Tested on Windows and macOS (the community Mac port); reports from Linux are welcome."""
 license = "MIT AND OFL-1.1"
@@ -66,7 +74,7 @@ repository = "https://github.com/ericnondahl/ModernUI"
 bugtracker = "https://github.com/ericnondahl/ModernUI/issues"
 
 [compatibility]
-game_min = "2026.11.25.5949"
+game_min = "2026.12.7.6067"
 
 [loader]
 id = "StarMap"
@@ -81,11 +89,35 @@ size = 14050
 
 [[images.description]]
 id = "Flight"
-url = "https://github.com/ericnondahl/ModernUI/blob/main/images/flight-v4.jpg?raw=true"
-sha256 = "446b2c62af1ff3f2d1007826c2b2a2fa63bd349cc08a3e820087b478c4f8aa44"
+url = "https://github.com/ericnondahl/ModernUI/blob/main/images/flight-v5.jpg?raw=true"
+sha256 = "6e119da40cdde9185f9ecac9af1e00a255191b32341887d8b225a884d80865f4"
 width = 1920
 height = 1080
-size = 251642
+size = 223747
+
+[[images.description]]
+id = "MoonEva"
+url = "https://github.com/ericnondahl/ModernUI/blob/main/images/moon-eva-v2.jpg?raw=true"
+sha256 = "3f92a00f253a0a69ee146eb5791c3a12fddcd4eec2b45e7c96d44272b2082255"
+width = 1920
+height = 1080
+size = 397508
+
+[[images.description]]
+id = "Saturn"
+url = "https://github.com/ericnondahl/ModernUI/blob/main/images/saturn-v2.jpg?raw=true"
+sha256 = "681ae16769427f50ed4acbf5519b66ef05b7cc5a452693c82774668ab6d4b248"
+width = 1920
+height = 1080
+size = 234768
+
+[[images.description]]
+id = "Mars"
+url = "https://github.com/ericnondahl/ModernUI/blob/main/images/mars-v2.jpg?raw=true"
+sha256 = "29d5b47aa406e09bf0e999fa86f64712db0395cb5221613216bc2ce1b388373f"
+width = 1920
+height = 1080
+size = 138885
 
 [[images.description]]
 id = "Clean"
@@ -97,27 +129,11 @@ size = 121937
 
 [[images.description]]
 id = "Autopilot"
-url = "https://github.com/ericnondahl/ModernUI/blob/main/images/autopilot.jpg?raw=true"
-sha256 = "6a30afce2ad41b7afb24d4afd4f3fb5b8e697a0c10b86c8e8bc4e5e9fa6f952f"
+url = "https://github.com/ericnondahl/ModernUI/blob/main/images/autopilot-v2.jpg?raw=true"
+sha256 = "f074559d5a6d91bc6047e341b32a35711742a7b1085b7ba5f18c11d4a0775bfc"
 width = 1920
 height = 1080
-size = 213392
-
-[[images.description]]
-id = "BurnEditor"
-url = "https://github.com/ericnondahl/ModernUI/blob/main/images/burn-editor.jpg?raw=true"
-sha256 = "82a036b10a6f06bab95ea99c2e5431100dbda1233e3130011d1800f639e7fbcc"
-width = 1920
-height = 1080
-size = 265040
-
-[[images.description]]
-id = "Eva"
-url = "https://github.com/ericnondahl/ModernUI/blob/main/images/eva.jpg?raw=true"
-sha256 = "47a33ab950e16036ad1c9f8feac0fcf65c6f9121960324864e9dc433a28fc476"
-width = 1920
-height = 1080
-size = 200222
+size = 265326
 
 [[images.description]]
 id = "Staging"
@@ -128,12 +144,20 @@ height = 450
 size = 78306
 
 [[images.description]]
+id = "Comms"
+url = "https://github.com/ericnondahl/ModernUI/blob/main/images/comms.jpg?raw=true"
+sha256 = "60d55b742d5a64068fd6f0f40439742b278d46f71dd39d22e99b3188b973a3d1"
+width = 1000
+height = 1002
+size = 118508
+
+[[images.description]]
 id = "Colours"
-url = "https://github.com/ericnondahl/ModernUI/blob/main/images/colours.jpg?raw=true"
-sha256 = "a2cf52b0bf51e4cc2cc897211140f9773394ca4d2992d8179459fbaba243e3f4"
+url = "https://github.com/ericnondahl/ModernUI/blob/main/images/colours-v2.jpg?raw=true"
+sha256 = "4bca085d466fc37a89bf71d69cfb69890947954498a62eea1ceb198293527abc"
 width = 1738
 height = 1523
-size = 526641
+size = 701232
 
 [[images.description]]
 id = "PartWindow"

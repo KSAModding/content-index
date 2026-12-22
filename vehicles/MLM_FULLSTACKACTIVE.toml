@@ -1,0 +1,38 @@
+spec_version = 1
+id = "MLM_FULLSTACKACTIVE"
+type = "vehicle"
+name = "FULLSTACKACTIVE"
+authors = ["LPATAN1"]
+abstract = "https://github.com/LPATAN1/MLM"
+description = '''
+https://github.com/LPATAN1/MLM
+'''
+license = "LicenseRef-MLM-License"
+
+[releases]
+github = "LPATAN1/MLM"
+tag_prefix = "MLM_FULLSTACKACTIVE-"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/"
+repository = "https://github.com/LPATAN1/MLM"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[[dependencies]]
+id = "KittenJebParts"
+kind = "required"
+min = "1.0.0"
+
+[[dependencies]]
+id = "KittenJeb"
+kind = "required"
+min = "1.0.0"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/LPATAN1/MLM/f70377dcf441ba012016bf11c14eb6428002e4b1/images/icon.jpg"
+sha256 = "a5780794800c05e2c43eceee60838dfa080089dcf328cbf29a679b32411440a7"
+width = 512
+height = 512
+size = 23074

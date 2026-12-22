@@ -1,0 +1,78 @@
+spec_version = 1
+id = "EarthStream"
+type = "mod"
+name = "EarthStream"
+authors = ["cairn5"]
+abstract = "Real Earth for Kitten Space Agency: aerial photos, real terrain, buildings and night lights, streamed in as you fly."
+description = """
+Replaces the game's Earth ground with the real one, fetched and baked as you fly and kept in a cache on disk.
+
+![LC-39A from the air](ksa-image:lc39a)
+
+## What you get
+
+- Imagery of the whole Earth: Sentinel-2 everywhere, aerial photos where they are published (US, France, Spain, Switzerland, Austria, Netherlands).
+- Real terrain heights: 30 m everywhere, 1 m lidar in the contiguous US, with fixes for coasts, lakes and launch pads.
+- Roads and railways from OpenStreetMap painted into the ground.
+- Buildings anywhere from OpenStreetMap and Overture, with photo roofs, plus pylons, wind turbines, masts, water towers and parked cars.
+- Trees and plants by place, from a canopy height map.
+- Night lights from NASA's map, with street lamps and lit windows close up.
+- It predicts where your vehicle is heading and fetches that ground first.
+
+![Miami, New York, Paris, Houston and the Grand Canyon](ksa-image:cities)
+
+## Launch sites
+
+LC-39A and Starbase ship inside the mod: their ground, real elevation, plants, buildings and floodlights, plus Starbase's cars, parking and fences and LC-39A's water tower. They load from disk, with no network and before a craft spawns. The launch towers come from the vehicle mods; KSA-SpaceX's Starbase tower stands on this ground.
+
+## Good to know
+
+- The first visit to a place needs a network connection. Until its imagery arrives you see the game's own ground, for a few seconds to a minute. After that it is in the cache, also offline.
+- Every profile shares one cache at `%LOCALAPPDATA%\\EarthStream\\cache`, 30 GB by default. The coarse imagery of the whole Earth is never thrown away.
+- The window starts hidden: Ctrl+Shift+E opens it.
+- Keep your KSA profile on a short path. Windows paths over 259 characters stop the building textures loading.
+
+Imagery contains modified Copernicus Sentinel data. Heights: Copernicus DEM GLO-30, GEDTM30 by OpenGeoHub, USGS 3DEP. Maps and buildings © OpenStreetMap contributors and Overture Maps Foundation. Trees: Meta and WRI canopy height maps. Night lights: NASA Black Marble. The full credits are in the mod's window.
+"""
+license = "MIT AND ODbL-1.0 AND CC-BY-4.0"
+tags = ["visual", "celestial"]
+
+[releases]
+github = "cairn5/KSA-EarthStream"
+# Mod releases are tagged v<version>; the sitedata-* pre-releases hold the launch sites for CI.
+tag_prefix = "v"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/earthstream.2291/"
+repository = "https://github.com/cairn5/KSA-EarthStream"
+bugtracker = "https://github.com/cairn5/KSA-EarthStream/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.4.7"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/cairn5/KSA-EarthStream/f81180c/docs/images/borea-icon.webp"
+sha256 = "049ba95e2f8551521a207370a6cc6552e361311e86e10df0c8fe87cc3fdd30be"
+width = 760
+height = 760
+size = 146440
+
+[[images.description]]
+id = "lc39a"
+url = "https://raw.githubusercontent.com/cairn5/KSA-EarthStream/8a2c101/docs/images/lc39a.jpg"
+sha256 = "4ae26fc1a7a5d384875eeaafb020af9889ad87ba6cc3ffd4e5a1fc36f426874e"
+width = 1334
+height = 711
+size = 192551
+
+[[images.description]]
+id = "cities"
+url = "https://raw.githubusercontent.com/cairn5/KSA-EarthStream/8a2c101/docs/images/cities.jpg"
+sha256 = "f4966ffcfae5af9e20208d8a270369b7803ae218aca64149f2c0ef9761ad1520"
+width = 799
+height = 711
+size = 181615

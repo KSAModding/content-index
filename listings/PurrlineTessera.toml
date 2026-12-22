@@ -20,9 +20,9 @@ The kit has 21 editor entries.
 - **Tessera Sphere Tank**, **Capsule Tank** and **Drum Tank**: Methalox tanks in bare, gold blanket and silver blanket looks; the sphere also as a carbon bottle.
 - **Mizar** and **Mizar Fixed**: the descent engine, 3.1 kN, with a gimbal or on a fixed mount.
 - **Tessera Landing Leg** in a short and a long form, and the **Tessera Lattice Ramp**: they deploy from the part menu.
-- **Tessera Avionics Box**: uncrewed control with a battery, a power switch and radiation protection.
+- **Tessera Avionics Box**: uncrewed control with a battery, a power switch, an antenna and radiation protection.
 - **Tessera Floodlight**: surface-mounted light with a switch and a 90-degree tilt range.
-- **Tessera Crew Cabin**: two seats, an interior, EVA exits and radiation shielding.
+- **Tessera Crew Cabin**: two seats, an interior, EVA exits, an antenna and radiation shielding.
 
 Press V to change the variant of a part that has more than one look. Use the Avionics Box for an uncrewed build or assign crew to the cabin. The tanks hold the true volume of their shape, so a stock tank of the same size holds about four times as much.
 
@@ -47,7 +47,7 @@ No other mod needed.
 
 To remove the mod, delete its folder. Vehicles with its parts do not load without it.
 
-Validated against KSA build version 2026.11.25.5949.
+Validated against KSA build version 2026.12.7.6067.
 
 Code and game data are MIT. Meshes, textures, logo and pictures are CC BY 4.0.
 '''
@@ -63,7 +63,7 @@ repository = "https://github.com/Maximilian-Nesslauer/KSA-PurrlineTessera"
 bugtracker = "https://github.com/Maximilian-Nesslauer/KSA-PurrlineTessera/issues"
 
 [compatibility]
-game_min = "2026.11.16.5901"
+game_min = "2026.12.7.6067"
 
 [[dependencies]]
 id = "PurrlineFacet"

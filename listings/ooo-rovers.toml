@@ -1,0 +1,138 @@
+spec_version = 1
+id = "ooo-rovers"
+type = "mod"
+name = "Out of Alignment Rovers"
+authors = ["Alex", "aka tomservo"]
+abstract = "A mod for building and driving rovers in Kitten Space Agency"
+description = """
+Build and drive rovers on stock worlds, with simulated wheels, soil, suspension and motors.
+
+Choose from seven ready-made rover designs or build your own using wheels, hub motors, suspension, batteries, cores, chassis, open seats, a camera mast and reusable cart running gear.
+
+- Resize wheels, motors and suspensions independently in the editor; their physical dimensions, mass and physics follow the chosen scale
+- Drive with W and S, steer with A and D, crab with Q and E, turn in place with J and L, change ride height with I and K, and brake with X or the rover gauge
+- Wheels sink and slip in soft soil and climb boulders; a rover that loses wheels drives on with the rest
+- Moving wheels leave soil tire tracks saved with the game, with an adjustable global budget of 0-8,192 marks
+- Enable experimental wheel dust in Visual effects to see slipping tires kick up grit and fine dust. Adjust the amount or turn off fine dust to reduce the rendering cost
+- Set each motor's top speed and how fast it speeds up; settings are kept in designs and saves
+- Tune each motor's stall torque and no-load RPM up to 5x and 3x its rated values, or reset to the rated defaults; wheel torque caps stay independent
+- See signed wheel push and gravity on the driving gauge. TELEM adds per-wheel torque, contact count, stall warnings and a SETTINGS panel for each wheel
+- Toggle rover power, traction, steering and downhill hold from the driving HUD. Illuminated indicators show when the aids intervene, and the spin arrows are direct J/L control shortcuts
+- Open the rover controls and status guide from the driving gauge's (i) button, with a shortcut to Rover settings
+- Use the camera button beside RESET to watch individual wheels and suspension in movable camera windows while driving
+- Set each wheel to drive, freespin or locked, choose which wheels steer, and switch between sticky speed and car-style coasting
+- Open the rover console (Mods > Out of Alignment Rovers) with sections for Build, Drive, Motors, Status, World, Physics tuning and Misc. Pick a ready-made design or start a guided scratch build in the stock editor
+- Other mods can add their own rover parts and ready-made craft through ordinary KSA asset XML, with no code needed
+- Time compression always works at the speed you choose
+
+Boulders are only solid with the game's experimental Enable Collisions setting; the rover window can turn it on.
+
+Requires Out of Options Rovers (Core) and StarMap 0.5.4 or later. Borea installs the required dependency automatically. Visit One Way Works Spaceport for its carts and Jazzy Rover Proving Grounds. Out of Power Systems adds optional native lights.
+
+## Media
+
+![screen1](ksa-image:screen1)
+
+![screen2](ksa-image:screen2)
+
+![screen3](ksa-image:screen3)
+
+![screen4](ksa-image:screen4)
+
+![screen5](ksa-image:screen5)
+
+![screen6](ksa-image:screen6)
+
+![screen7](ksa-image:screen7)
+
+![screen8](ksa-image:screen8)"""
+license = "MIT"
+tags = ["parts", "rovers", "kittens"]
+
+[releases]
+github = "meow-sci/many-mods"
+tag_prefix = "ooo-rovers-ooa-"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/out-of-alignment-rovers.2368/"
+homepage = "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-rovers"
+repository = "https://github.com/meow-sci/many-mods/tree/main/mods/ooo-rovers"
+bugtracker = "https://github.com/meow-sci/many-mods/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[[dependencies]]
+id = "ooo-rovers-core"
+kind = "required"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/2aef9fe7617daeb16e605171e4b7f9c8a39f337e3b3ff6ba41e0f61674272629/mods/ooo-rovers/docs/media/borea_thumbnail.webp"
+sha256 = "04fd7de2a984ea705fd360a8adb19a9194eeb952ac205c1efbff8edc3bd88b64"
+width = 1024
+height = 1024
+size = 248208
+
+[[images.description]]
+id = "screen1"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0111f15050479375c148e71d3688a8bf02d8d000cdc4d78ddc7be65f9ac90272/mods/ooo-rovers/docs/media/screen1.webp"
+sha256 = "99816d73d0b420a80a097021d72cf5dc0671e6227566179be25125a8bf95483a"
+width = 1920
+height = 1080
+size = 241960
+
+[[images.description]]
+id = "screen2"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0111f15050479375c148e71d3688a8bf02d8d000cdc4d78ddc7be65f9ac90272/mods/ooo-rovers/docs/media/screen2.webp"
+sha256 = "e321d2194bdaffcd11b842dde76b097a2f76447f3abc9de88a383872072b8d3e"
+width = 1920
+height = 1080
+size = 375994
+
+[[images.description]]
+id = "screen3"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0111f15050479375c148e71d3688a8bf02d8d000cdc4d78ddc7be65f9ac90272/mods/ooo-rovers/docs/media/screen3.webp"
+sha256 = "8719728c14b4737c6f8762067f059d24fd8785fd2a5122455d062b67991fc756"
+width = 1920
+height = 1080
+size = 376460
+
+[[images.description]]
+id = "screen4"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0111f15050479375c148e71d3688a8bf02d8d000cdc4d78ddc7be65f9ac90272/mods/ooo-rovers/docs/media/screen4.webp"
+sha256 = "25dcd331967684def3040b14edd00f926960e8bb156a3b06a6ed8e53bd14bf37"
+width = 1920
+height = 1080
+size = 502892
+
+[[images.description]]
+id = "screen5"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0111f15050479375c148e71d3688a8bf02d8d000cdc4d78ddc7be65f9ac90272/mods/ooo-rovers/docs/media/screen5.webp"
+sha256 = "37b60932c6a313daec7f1e07cee202929859b82218df028c0021df4bc276b103"
+width = 1920
+height = 1080
+size = 529600
+
+[[images.description]]
+id = "screen6"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0111f15050479375c148e71d3688a8bf02d8d000cdc4d78ddc7be65f9ac90272/mods/ooo-rovers/docs/media/screen6.webp"
+sha256 = "a1535d034c66245aee69c97ea5c7c44a92f6c0a9a3f5887cef192f89ad128ca7"
+width = 1920
+height = 1080
+size = 655806
+
+[[images.description]]
+id = "screen7"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0111f15050479375c148e71d3688a8bf02d8d000cdc4d78ddc7be65f9ac90272/mods/ooo-rovers/docs/media/screen7.webp"
+sha256 = "9bf6d8ead14d4aeb69a11a3ab89a735b244832a9a39da7c2de6e2357953350ff"
+width = 1920
+height = 1080
+size = 283510
+
+[[images.description]]
+id = "screen8"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/0111f15050479375c148e71d3688a8bf02d8d000cdc4d78ddc7be65f9ac90272/mods/ooo-rovers/docs/media/screen8.webp"
+sha256 = "6fb5bc9baeeea7727ba7fbe4975508c79b5bcee7958cd4eed2e6df3a2e283545"
+width = 1920
+height = 1080
+size = 275614

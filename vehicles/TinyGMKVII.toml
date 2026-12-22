@@ -1,0 +1,34 @@
+spec_version = 1
+id = "TinyGMKVII"
+type = "vehicle"
+name = "Tiny G MK VII"
+authors = ["Goddchen"]
+abstract = "The rocket that got the 3.73t to LEO record."
+description = '''
+## Screenshots
+
+![Screenshot 1](ksa-image:screenshot-66)'''
+license = "CC-BY-4.0"
+
+[links]
+homepage = "https://ksamods.gg/vehicles/TinyGMKVII"
+
+[releases]
+ksamods = "TinyGMKVII"
+
+[images]
+
+[images.icon]
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/TinyGMKVII/icon-NrFmNo1CHCIQ2o2m.webp"
+size = 4578
+width = 512
+height = 512
+sha256 = "827921ce3ab887fd45662da4a1333a4e7749dbe9740711b8c1cf780a83a7ea1b"
+
+[[images.description]]
+id = "screenshot-66"
+url = "https://ksamods-share.fsn1.your-objectstorage.com/images/vehicle/TinyGMKVII/B1iPGHqS9HYDdUmc.webp"
+sha256 = "74310e661b5c8f098f037e89cd5f0710f4ec4e903432cdca22591b41815f2d02"
+width = 1024
+height = 1024
+size = 13762
