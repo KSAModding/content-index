@@ -15,7 +15,7 @@ license = "MIT"
 tags = ["gameplay", "user-interface", "tools"]
 
 [releases]
-github = "BarneyCompiler/Kitten-Engineer-Redux"
+github = "barneythegod07/Kitten-Engineer-Redux"
 spacedock = 4043
 authority = "github"
 
