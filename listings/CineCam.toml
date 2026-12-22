@@ -93,7 +93,7 @@ repository = "https://github.com/Maximilian-Nesslauer/KSA-CineCam"
 bugtracker = "https://github.com/Maximilian-Nesslauer/KSA-CineCam/issues"
 
 [compatibility]
-game_min = "2026.11.16.5901"
+game_min = "2026.12.7.6067"
 
 [loader]
 id = "StarMap"
