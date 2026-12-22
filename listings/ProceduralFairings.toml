@@ -9,7 +9,7 @@ Procedural Fairings adds KSP-style fairings that you shape yourself in the vehic
 
 ## Building a fairing
 
-1. In the vehicle editor, open **Structural** or **Cargo** and place **ProceduralFairings_Base1W** (1 m) or **ProceduralFairings_Base2W** (2 m) on your vehicle. The scale tool works too, because the fairing scales with its base.
+1. In the vehicle editor, open **Structural** or **Cargo** and place **ProceduralFairings_Base1W** (1 m), **ProceduralFairings_Base2W** (2 m) or **ProceduralFairings_Base3W** (3 m) on your vehicle. The scale tool works too, because the fairing scales with its base.
 2. Building starts as soon as the base is placed. Move the mouse up and down to set the height of the next section, and toward or away from the center line to set its width. A live preview follows the mouse.
 3. Click to add that section. Widths close to the previous section or to the base snap to it, so straight walls are easy.
 4. Move the mouse close to the center line and the outline turns orange. That click closes the nose and finishes the fairing.
