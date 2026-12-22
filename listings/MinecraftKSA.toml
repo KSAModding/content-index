@@ -1,0 +1,89 @@
+spec_version = 1
+id = "MinecraftKSA"
+type = "mod"
+name = "MinecraftKSA"
+authors = ["Restricted117"]
+abstract = "Minecraft in KSA"
+description = """
+MinecraftKSA is a KSA mod that adds a vehicle part that is an in world screen that allows you to play minecraft on it. You can also spawn floating screens using the Minecraft tab on the menu bar. This mod uses a version of [minecraft rewritten in C](https://github.com/degradka/mc-classic-c).
+
+part screen
+![part screen](ksa-image:partScreen)
+
+IVA
+![IVA](ksa-image:IVA)
+
+ultra wide curved IVA
+![ultra wide curved IVA](ksa-image:UltraWide)
+
+scaled using in game scaling tool
+![scaled](ksa-image:scaled)
+
+dynamic lighting
+![dynamic lighting](ksa-image:lighting)
+
+"""
+license = "GPL-3.0"
+tags = ["parts", "gameplay"]
+
+[releases]
+github = "Restricted117/MinecraftKSA"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/minecraftksa.2383/"
+repository = "https://github.com/Restricted117/MinecraftKSA"
+bugtracker = "https://github.com/Restricted117/MinecraftKSA/issues"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://github.com/Restricted117/MinecraftKSA/blob/master/images/icon.jpg?raw=true"
+sha256 = "7d78092b18357736af12206affaf935cd6558b569d0620a9aa309520609554f1"
+width = 427
+height = 427
+size = 28380
+
+[[images.description]]
+id = "partScreen"
+url = "https://github.com/Restricted117/MinecraftKSA/blob/master/images/partScreen.png?raw=true"
+sha256 = "5d68b1c437abd14cc93c76dfb1db14e83d4a0a54e54772efdc5b9c691119d724"
+width = 1920
+height = 964
+size = 370159
+
+[[images.description]]
+id = "IVA"
+url = "https://github.com/Restricted117/MinecraftKSA/blob/master/images/normalIVA.png?raw=true"
+sha256 = "94765c7ad4b1ab2fc30ce6c94093d4eb5b4dbbee9df6d7b823a1d0bc44ae3209"
+width = 1920
+height = 964
+size = 366567
+
+[[images.description]]
+id = "UltraWide"
+url = "https://github.com/Restricted117/MinecraftKSA/blob/master/images/ultraWideIVA.png?raw=true"
+sha256 = "1e9a73a4d578ffcdf4414c42d99c459d76c04bf07eac0f3e3d8e6f89e6b0e911"
+width = 1920
+height = 967
+size = 297834
+
+[[images.description]]
+id = "scaled"
+url = "https://github.com/Restricted117/MinecraftKSA/blob/master/images/scaledScreens.png?raw=true"
+sha256 = "c4c88a7ce703d2f99e32f358426af91a48f42c1bf8743934a7b03ef326890d80"
+width = 1144
+height = 976
+size = 263378
+
+[[images.description]]
+id = "lighting"
+url = "https://github.com/Restricted117/MinecraftKSA/blob/master/images/lighting.png?raw=true"
+sha256 = "ba20397809ed85ceaa89645ae9ab8d230b148cd8b8d1fbf326a281a28146ce7b"
+width = 1195
+height = 962
+size = 139739
