@@ -25,6 +25,15 @@ CustomFC adds a window to manage added game items!
 - NAVBALL FREE - setting keeps the navball in the mode manually selected and stops other game actions from changing the mode.
 - RCS ALWAYS AVAILABLE - setting makes RCS thrusters always active regardless of engines being active with more torque authority.
 - VEHICLE FRONT setting - changes the 'forward' direction declared for the vehicle to the flightcomputer & navball.
+
+![Custom1](ksa-image:custom1)
+
+![Docking1](ksa-image:docking1)
+
+![Presets](ksa-image:presets)
+
+![Settings](ksa-image:settings)
+
 """
 license = "MIT"
 tags = ["gameplay", "user-interface"]
