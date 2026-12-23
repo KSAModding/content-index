@@ -1,0 +1,157 @@
+spec_version = 1
+id = "KSA-Reprogrammed"
+type = "mod"
+name = "KSA Reprogrammed"
+authors = ["KSA-Reprogrammed"]
+abstract = "KSP1 career mode in KSA. The parts, the KSC and the Kerbol system are imported from your own KSP install."
+description = """
+KSP1 career mode in KSA. The parts, the KSC and the Kerbol system are imported from your own KSP install. Nothing of KSP is in the download.
+
+![The Kerbal Space Center in the evening](ksa-image:space-center)
+
+![Building a rocket in the VAB](ksa-image:vab)
+
+![Kerbal X lifting off](ksa-image:launch)
+
+## What's in
+
+- Career and sandbox: contracts, funds, strategies, crew, building upgrades
+- Community Tech Tree or stock
+- Experiments that run over time, Kerbalism-style. Transmit the data or bring it home
+- Relays and occlusion
+- SCANsat-style maps, telescopes
+- Docking, EVA, ladders, flags, IVA
+- VAB with part search, symmetry, merge and 17 action groups
+- Life support, stress, radiation
+- ISRU
+- Kerbol, KSRSS or KSA's Solar System
+
+![The tech tree](ksa-image:tech-tree)
+
+![The ship panel in orbit of Kerbin](ksa-image:ship-panel)
+
+![Laythe in front of Jool](ksa-image:laythe)
+
+![Planting a flag on the Mun](ksa-image:flag)
+
+The planets in these screenshots use Parallax Continued and blackrack's volumetric clouds. Both are optional and aren't downloaded automatically.
+
+## First start
+
+Needs Windows, KSP 1.12.5 installed, and about 6 GB free on the disk your saves are on. It used 7.6 GB of graphics memory at 1080p.
+
+1. Want Kerbals instead of kittens? Install KSP Characters and Character Manager first.
+2. Start the game. It finds your KSP and lists the mods it builds on.
+3. Press EXPORT. It downloads what you lack (up to 350 MB), then restarts by itself. A few minutes, first time only.
+
+Your KSP is only read. Your settings and what is made from KSP are kept when the mod is updated or removed.
+
+It has its own title screen and skies, made from Kitten Main Menu by ghost225 and Real Atmospheres by Brimfyr, so it can't run beside those two.
+
+Unofficial fan mod, not affiliated with RocketWerkz or the owners of Kerbal Space Program. Credits and licences are in NOTICES.txt.
+"""
+license = "LicenseRef-KSA-Reprogrammed AND MIT AND OFL-1.1 AND PSF-2.0 AND BSD-3-Clause"
+tags = ["gameplay", "parts", "celestial", "user-interface"]
+
+[releases]
+github = "KSA-Reprogrammed/core"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/ksa-reprogrammed-0-2-0-ksp1-career-mode-in-ksa.2424/"
+repository = "https://github.com/KSA-Reprogrammed/core"
+bugtracker = "https://github.com/KSA-Reprogrammed/core/issues"
+patreon = "https://www.patreon.com/KSAReprogrammed"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+os = ["windows"]
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[[dependencies]]
+id = "KSP-Characters"
+kind = "recommends"
+min = "0.8.0"
+
+[[dependencies]]
+id = "CharacterManager"
+kind = "recommends"
+min = "0.5.1"
+
+[[dependencies]]
+id = "KSAMainMenu"
+kind = "conflict"
+
+[[dependencies]]
+id = "RealAtmospheres"
+kind = "conflict"
+
+[install]
+uninstall = [
+  "To free the space of the export, delete the KSA-Reprogrammed folder beside your saves.",
+]
+
+[images.icon]
+url = "https://raw.githubusercontent.com/KSA-Reprogrammed/core/e302ca5d00fc7a125eab250dd35dbfce14003f06/listing/icon.png"
+sha256 = "5a3205f88cbfaba6c1690fe1247041f91c4de13d9a0b37a799fd52ecc9db6998"
+width = 512
+height = 512
+size = 189092
+
+[[images.description]]
+id = "space-center"
+url = "https://raw.githubusercontent.com/KSA-Reprogrammed/core/bbc91fcd5f79c97a82547b881be91e4325206160/listing/space-center.jpg"
+sha256 = "9087cb4e65a7ce71df41d063a99fe18de2b11e5b615ebc0a68224a1bd052a3d3"
+width = 1920
+height = 1080
+size = 673022
+
+[[images.description]]
+id = "vab"
+url = "https://raw.githubusercontent.com/KSA-Reprogrammed/core/bbc91fcd5f79c97a82547b881be91e4325206160/listing/vab.jpg"
+sha256 = "2486ad8741ddf8d4a39d026ed64febd24634bbccd341f7fb85c554e47b6fae71"
+width = 1920
+height = 1080
+size = 563875
+
+[[images.description]]
+id = "launch"
+url = "https://raw.githubusercontent.com/KSA-Reprogrammed/core/bbc91fcd5f79c97a82547b881be91e4325206160/listing/launch.jpg"
+sha256 = "297b1d12d6fb310fe884c80e6cdd9bc706f78da23a03250e8114b6407e686b8e"
+width = 1920
+height = 1080
+size = 572736
+
+[[images.description]]
+id = "tech-tree"
+url = "https://raw.githubusercontent.com/KSA-Reprogrammed/core/bbc91fcd5f79c97a82547b881be91e4325206160/listing/tech-tree.jpg"
+sha256 = "c0cc3848ce48492344fb55bced833412ed943094be5fc8c3d3d802853be57f5b"
+width = 1920
+height = 1080
+size = 452976
+
+[[images.description]]
+id = "ship-panel"
+url = "https://raw.githubusercontent.com/KSA-Reprogrammed/core/bbc91fcd5f79c97a82547b881be91e4325206160/listing/ship-panel.jpg"
+sha256 = "7e09faa86c6007266b05a48c5ce7ee27ca1fafff8dadcc1441c197f16608ff5d"
+width = 1920
+height = 1080
+size = 603653
+
+[[images.description]]
+id = "laythe"
+url = "https://raw.githubusercontent.com/KSA-Reprogrammed/core/bbc91fcd5f79c97a82547b881be91e4325206160/listing/laythe.jpg"
+sha256 = "563ef57e700713883e8414795f430826791939078e117eaacfd0e6cad2078d29"
+width = 1920
+height = 1080
+size = 390962
+
+[[images.description]]
+id = "flag"
+url = "https://raw.githubusercontent.com/KSA-Reprogrammed/core/bbc91fcd5f79c97a82547b881be91e4325206160/listing/flag.jpg"
+sha256 = "a37f622ad8515142e98721e38a9ea41f050360ce4e8f4a207c1146988fbcd411"
+width = 1920
+height = 1080
+size = 305345
