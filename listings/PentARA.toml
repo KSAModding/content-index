@@ -64,11 +64,11 @@ id = "StarMap"
 min = "0.5.4"
 
 [images.icon]
-url = "https://raw.githubusercontent.com/Onyxms/PentARA/main/Images/9-engine-plume.jpg"
-sha256 = "eeac9fe262bdd9b18c66ffc307a77806938a0f694517fc5277364e7d823349d5"
+url = "https://raw.githubusercontent.com/Onyxms/PentARA/main/Images/11-verdure-flight.jpg"
+sha256 = "9a5f1cbb2ddeeb9889427355886c2aae53e6536d2f69e2bdd8f3e09a166265ff"
 width = 1024
 height = 1024
-size = 224334
+size = 242606
 
 [[images.description]]
 id = "1-kitten-explosion"
