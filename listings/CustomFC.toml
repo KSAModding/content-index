@@ -1,0 +1,85 @@
+spec_version = 1
+id = "CustomFC"
+type = "mod"
+name = "CustomFC"
+authors = ["nanonestor"]
+abstract = "Custom FlightComputer modes, docking cam, and more"
+description = """
+# CustomFC - Custom FlightComputer mod for KSA  
+
+CustomFC adds a window to manage added game items!  
+  
+## Tabs in the window add:  
+
+- Navball azimuith indicators to help find your direction on launches, either as a cardinal direction in SURF mode, or as a desired final orbit inclination in ORBIT/OVEL mode!
+- Custom flight computer attitude modes adds additional modes not in the stock game, and lets you select a variety of tweaks that aren't exposed as possibilities stock:
+    - allows your ROLL to be free while still using an alignment mode (not damped or locked to up/down)
+    - lets you set a custom OFFSET to your pitch/yaw/roll from whatever flight mode you pick
+    - exposes the attitude profile for you to adjust (the rate and angle the flightcomputer uses to determine how agressively to match the flight mode it should act on)
+    - has a STANDBY mode where you can lock the current flight mode while you work on selecting options for your next wanted mode.
+- PRE tab is where you can save the current flightcomputer mode being used for future use!  no limit to how many you can add.
+- DOCK tab adds a custom docking cam / viewport with toggle settings for what is displayed.  Dropdown menus in the tab lets you quickly select the host and target docking connectors to use!
+
+## But wait - there's more!  
+
+- NAVBALL FREE - setting keeps the navball in the mode manually selected and stops other game actions from changing the mode.
+- RCS ALWAYS AVAILABLE - setting makes RCS thrusters always active regardless of engines being active with more torque authority.
+- VEHICLE FRONT setting - changes the 'forward' direction declared for the vehicle to the flightcomputer & navball.
+"""
+license = "MIT"
+tags = ["gameplay", "user-interface"]
+
+[releases]
+spacedock = 5021
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/customfc.2408/"
+homepage = "https://github.com/nanonestor/CustomFC"
+repository = "https://github.com/nanonestor/CustomFC"
+spacedock = "https://spacedock.info/mod/5021/CustomFC"
+
+[compatibility]
+game_min = "2026.12.7.6067"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://github.com/nanonestor/CustomFC/blob/main/photos/CustomFC-icon.png?raw=true"
+sha256 = "c6bea0cf45512f4ad30c6d6d02d192644703b955dd866ce235647f728075c4ec"
+width = 512
+height = 512
+size = 66154
+
+[[images.description]]
+id = "custom1"
+url = "https://github.com/nanonestor/CustomFC/blob/main/photos/custom1.png?raw=true"
+sha256 = "5e4567ec5e0c9b7097989dc2d1be1873f7616876008fc704ff3acda684834fd7"
+width = 924
+height = 897
+size = 117499
+
+[[images.description]]
+id = "docking1"
+url = "https://github.com/nanonestor/CustomFC/blob/main/photos/docking1%20(Large).png?raw=true"
+sha256 = "15d70feb10ac0399fc4193bf40cae28e33fc0fda9a0fee99ab9b217deed216c7"
+width = 1920
+height = 979
+size = 1008401
+
+[[images.description]]
+id = "presets"
+url = "https://github.com/nanonestor/CustomFC/blob/main/photos/presets%20(Large).png?raw=true"
+sha256 = "595b34c74a886a162e3a3d9a888a72a6eb8f7de42f8fc004bdc682f2f5084bbb"
+width = 1544
+height = 1080
+size = 219133
+
+[[images.description]]
+id = "settings"
+url = "https://github.com/nanonestor/CustomFC/blob/main/photos/settings%20(Large).png?raw=true"
+sha256 = "0ea91008f49915785ef4d827dfbfb7c6f3ac03afce62f73024f851921fdeb9f9"
+width = 1604
+height = 1080
+size = 213568
