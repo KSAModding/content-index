@@ -22,7 +22,7 @@ v0.2.1 适配 6121，更新通信、编辑器、资源、EVA 和地图等显示�
 
 **当前为部分本地化，由社区维护。** 旧版更新正文、原生库与异常文字、贴图印字，以及部分界面和视觉检查仍未完成；尚未验证与其他本地化模组共存。
 
-需要 **.NET 10 x64 Runtime 和 StarMap 0.5.4**。可通过 Borea 安装，或将标准 ZIP 中的 `KsaChinese` 文件夹解压到所选档案的 `mods` 目录，启用后通过 StarMap/Borea 启动。
+需要 **.NET 10 x64 Runtime 和 StarMap 0.5.0 至 0.5.4**。可通过 Borea 安装，或将标准 ZIP 中的 `KsaChinese` 文件夹解压到所选档案的 `mods` 目录，启用后通过 StarMap/Borea 启动。
 
 从旧便携包迁移时，先备份其 Profile，再将旧 `<game>/Content/KsaChinese` 移出 Content；同一实例不要保留两个相同模组 ID 的副本。标准模组包不包含加载器或启动器。
 
@@ -40,7 +40,7 @@ The 6121 update covers communication, editor, resource, EVA and map display entr
 
 This is **partial, community-maintained localization**. Older version-history text, native library/error text, texture lettering and complete UI/visual coverage remain unfinished. Compatibility with other localization mods has not been established.
 
-Requires .NET 10 x64 Runtime and StarMap 0.5.4. Install through Borea, or extract the standard ZIP into the selected profile's `mods` folder and enable `KsaChinese`. Launch through StarMap/Borea.
+Requires .NET 10 x64 Runtime and StarMap 0.5.0 through 0.5.4. Install through Borea, or extract the standard ZIP into the selected profile's `mods` folder and enable `KsaChinese`. Launch through StarMap/Borea.
 
 When migrating from the portable package, first back up its Profile and move the old `<game>/Content/KsaChinese` out of Content. Do not keep two copies with the same mod id. The standard mod ZIP does not bundle a loader or launcher.
 
