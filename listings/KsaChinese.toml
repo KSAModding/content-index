@@ -78,5 +78,5 @@ os = ["windows"]
 
 [loader]
 id = "StarMap"
-min = "0.5.4"
+min = "0.5.0"
 max = "0.5.4"
