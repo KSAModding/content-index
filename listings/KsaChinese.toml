@@ -5,15 +5,15 @@ id = "KsaChinese"
 type = "mod"
 name = "KSA Chinese / 简体中文"
 authors = ["kuxiaowo", "KsaUiLanguages contributors"]
-abstract = "KSA 6067 简体中文界面、部件名称与提示，支持中英切换。Partial Simplified Chinese UI, part names and tooltips for KSA 6067, with an English / 简体中文 switch."
+abstract = "KSA 6121 简体中文界面、部件名称与提示，支持中英切换。Partial Simplified Chinese UI, part names and tooltips for KSA 6121, with an English / 简体中文 switch."
 description = '''
 作者 / Author: [kuxiaowo](https://github.com/kuxiaowo)
 
 ## 中文
 
-为 **Windows x64 上的 KSA 2026.12.7.6067** 提供简体中文本地化，支持在 **English / 简体中文** 之间切换。
+为 **Windows x64 上的 KSA 2026.12.16.6121** 提供简体中文本地化，支持在 **English / 简体中文** 之间切换。
 
-v0.1.11 补译通信链路、失联控制选项、任务规划、资源转移、工程读数、四款空气及水储罐，以及 6067 更新日志的全部 281 行正文。
+v0.2.1 适配 6121，更新通信、编辑器、资源、EVA 和地图等显示入口，新增 9 个原生资源键。152 条 6121 更新记录保留为待人工复核内容。
 
 - 翻译已支持的界面、部件与物质名称、提示，以及部分更新记录。
 - 包含独立命名的 Noto Sans SC 字体子集；语言选择按游戏档案保存，Borea 各实例互不影响。
@@ -28,9 +28,9 @@ v0.1.11 补译通信链路、失联控制选项、任务规划、资源转移、
 
 ## English
 
-Partial Simplified Chinese localization for **KSA 2026.12.7.6067 on Windows x64**, with an **English / 简体中文** switch.
+Partial Simplified Chinese localization for **KSA 2026.12.16.6121 on Windows x64**, with an **English / 简体中文** switch.
 
-The 6067 update covers communication links, loss of signal and control options, mission planning, resource transfers, engineering readouts, four air and water tanks and all 281 lines of the in-game changelog.
+The 6121 update covers communication, editor, resource, EVA and map display entry points. Nine native resource keys were added, while 152 changelog entries remain pending human review.
 
 - Translates supported UI, part and substance captions, tooltips and selected version history.
 - Includes a renamed Noto Sans SC font subset.
@@ -72,8 +72,8 @@ bugtracker = "https://github.com/kuxiaowo/KSA-CHINESE/issues"
 documentation = "https://github.com/kuxiaowo/KSA-CHINESE/blob/main/README-%E7%94%9F%E6%80%81%E5%AE%89%E8%A3%85.md"
 
 [compatibility]
-game_min = "2026.12.7.6067"
-game_max = "2026.12.7.6067"
+game_min = "2026.12.16.6121"
+game_max = "2026.12.16.6121"
 os = ["windows"]
 
 [loader]
