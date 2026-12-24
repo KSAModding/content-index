@@ -7,8 +7,6 @@ abstract = "Click-to-measure ruler and protractor tools for Kitten Space Agency.
 description = '''
 This mod is written against the [StarMap loader](https://github.com/StarMapLoader/StarMap).
 
-Validated against KSA build version 2026.11.25.5949.
-
 ![Measuring in the map view](ksa-image:map-view)
 
 ## Features
@@ -20,7 +18,7 @@ Validated against KSA build version 2026.11.25.5949.
 - **Circle** - one click on a circular part edge (tank rim, engine bell exit) reads diameter, radius, and circumference from a fitted circle that tracks the part.
 - **Face angle** - two clicks on part surfaces read the angle between the surface normals (engine cant, fin alignment), live while the vehicle rotates.
 - **Surface** - pin two points to a planet's surface for the great-circle distance, chord, and initial bearing; pins track the body's rotation like ground markers.
-- **Editor measuring** - the ruler and protractor also work inside the vehicle editor, with the same part-level snapping (attach nodes, part centers, mesh vertices, hull points) over the craft being built, including parts currently held in the hand. Open it from the new top-level **Measure** menu in the editor menu bar. Anchors follow parts as they are dragged, so a measurement updates live while building, and part measurements carry across the editor boundary in both directions: measure in flight and refine in the editor, or measure while building and keep the numbers through launch. Points on a part disappear when the part is deleted; free points placed in the editor clear when it closes.
+- **Editor measuring** - the ruler and protractor also work inside the vehicle editor, with the same part-level snapping (attach nodes, part centers, mesh vertices, hull points) over the craft being built, including parts currently held in the hand. Open it from **Mods -> Measure**. Anchors follow parts as they are dragged, so a measurement updates live while building, and part measurements carry across the editor boundary in both directions: measure in flight and refine in the editor, or measure while building and keep the numbers through launch. Points on a part disappear when the part is deleted; free points placed in the editor clear when it closes.
 - **Live preview** with snap highlighting, hover-sync between the list and the map, and click-to-copy values.
 - **Color palettes** - every overlay color (lines, labels, snap markers, construction plane) has a color picker, organized into named palettes: four shipped ones (Red, Green, Blue, Contrast) plus your own, all editable, persisted across sessions. Switch quickly via the window's **Palette** menu to match the vehicle you are measuring (green lines on a red rocket, red on a green one).
 
@@ -28,7 +26,7 @@ Validated against KSA build version 2026.11.25.5949.
 
 ## Usage
 
-In the map view or the default flight view, open **View -> Measure**; in the vehicle editor, open **Measure -> Show Window** from the menu bar. Pick a tool (Ruler, Protractor, Surface, Circle, Face angle) and click in the view to place points. The free-fly and IVA cameras steer with the left mouse button, so the tool stays inactive there to leave their controls untouched. While the tool is armed it owns left clicks, so editor part placement is suspended; pause the tool (short right-click) or close the window to build normally.
+In the map view, the default flight view and the vehicle editor, open **Mods -> Measure** in the menu bar to open and close the window. Pick a tool (Ruler, Protractor, Surface, Circle, Face angle) and click in the view to place points. The free-fly and IVA cameras steer with the left mouse button, so the tool stays inactive there to leave their controls untouched. While the tool is armed it owns left clicks, so editor part placement is suspended; pause the tool (short right-click) or close the window to build normally. A click that matches a mouse binding from the game's control settings is left to the game, so the tool does not place a point for it.
 
 - **Left-click**: Place a point (snaps to parts, bodies, disc edges, and orbit lines)
 - **Ctrl + left-click**: Place a free point on the ecliptic plane through the reference body
@@ -41,7 +39,7 @@ Free clicks that snap to nothing land on the camera-facing plane. While measurin
 
 ## Installation
 
-1. Install [StarMap](https://github.com/StarMapLoader/StarMap).
+1. Install [StarMap](https://github.com/StarMapLoader/StarMap) 0.5.3 or later.
 2. Download the latest release from the [GitHub Releases](https://github.com/Maximilian-Nesslauer/KSA-MeasureTools/releases) tab or from [SpaceDock](https://spacedock.info/mod/4319/MeasureTools).
 3. Extract into `Documents\My Games\Kitten Space Agency\mods\MeasureTools\`.
 4. The game auto-discovers new mods and prompts you to enable them. Alternatively, add to `Documents\My Games\Kitten Space Agency\manifest.toml`:
@@ -54,13 +52,13 @@ enabled = true
 
 ## Dependencies
 
-- [StarMap](https://github.com/StarMapLoader/StarMap): Mod loader, required at runtime (see Installation). Tested version 0.4.6.
+- [StarMap](https://github.com/StarMapLoader/StarMap): Mod loader, version 0.5.3 or later, required at runtime (see Installation).
 
 ## Build dependencies
 
 Required only to build the mod from source. Targets **.NET 10**.
 
-- [StarMap.API](https://github.com/StarMapLoader/StarMap) from NuGet, tested version 0.3.6.
+- [StarMap.API](https://github.com/StarMapLoader/StarMap) from NuGet, tested version 0.5.2.
 - [Lib.Harmony](https://www.nuget.org/packages/Lib.Harmony) from NuGet, tested version 2.4.2.
 
 ## Mod compatibility
