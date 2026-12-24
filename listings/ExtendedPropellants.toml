@@ -31,8 +31,6 @@ A data-only mod cannot declare a dependency in its `mod.toml`, so list this mod 
 - By hand: copy `ExtendedPropellants` from the release zip into `Documents/My Games/Kitten Space Agency/mods/` and enable it.
 
 On its own the mod changes nothing in the game.
-
-Validated against KSA build version 2026.11.25.5949.
 '''
 license = "MIT"
 tags = ["library"]
