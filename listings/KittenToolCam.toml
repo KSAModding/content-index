@@ -20,7 +20,7 @@ repository = "https://github.com/LPATAN1/MLM"
 bugtracker = "https://github.com/LPATAN1/MLM/issues"
 
 [compatibility]
-game_min = "2026.12.7.6067"
+game_min = "2026.12.16.6121"
 
 [loader]
 id = "StarMap"
