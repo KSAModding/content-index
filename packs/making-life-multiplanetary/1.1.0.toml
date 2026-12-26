@@ -1,0 +1,216 @@
+spec_version = 1
+id = "making-life-multiplanetary"
+type = "modpack"
+name = "Making Life Multiplanetary (MLM) Starship Mod"
+authors = ["LPATAN1"]
+version = "1.1.0"
+released_at = "2026-12-26T02:42:56Z"
+abstract = "Only works with the latest version of the game: KSA 2026.12.16.6121 or newer. Update the game before you install. https://github.com/LPATAN1/MLM"
+description = '''
+**Only works with the latest version of the game: KSA 2026.12.16.6121 or newer.** Update the game before you install or update this pack. On an older version, stay on MLM 1.0.2.
+
+https://github.com/LPATAN1/MLM
+'''
+changelog = '''
+# MLM 1.1.0 patch notes
+
+**This version only works with the latest version of the game: Kitten Space Agency 2026.12.16.6121 or newer.** Update the game first. If you are still on 6067, stay on MLM 1.0.2.
+
+This is a big one. Flights now cost money, ships have names and a history, re-entry leaves marks on them, and the colony got a lot of new buildings and a long list of repairs. The colony is still experimental, so copy your save before updating.
+
+## Money and contracts
+
+You now run a company. You start with $1,000 million, and so do saves from older versions.
+
+- Every vehicle has a price: $100 million for a booster or a Starship V3, $150 million for a Cargo, $200 million for an HLS. You see the bill before you confirm.
+- Catch a vehicle, press RECOVER, and it goes back to the hangar. Next time you only pay for its propellant.
+- Each Starlink V3 earns $100,000 a day once it is open and on its shell. A full load of 58 brings in $5.8 million a day.
+- There are two long programmes, one in orbit and one on the Moon, plus a board of shorter contracts with deadlines. A card on the screen tells you the next step and how to do it.
+- You can send science results to NASA from the HLS, the central station, the habitat or the science module.
+- If you run out of money, the bank lends you $300 million. It wants $330 million back.
+
+If you only want to fly, turn off "Money counts in this game" on the Company page and everything is free.
+
+## Ships with a name
+
+- Boosters and ships are numbered (B32, S42...) and keep their own record of flights and catches. The new Fleet page lists them all.
+- The Launch page has been redone. Click the rocket on each pad and pick the mission, the ship and the booster. The pictures are taken from the real models.
+- There is now a single Starlink mission, with a slider from 0 to 58 satellites.
+- "Edit in VAB" opens the build of that pad in the game's editor.
+
+## Re-entry wear
+
+Ships come home looking used. White streaks burn out of the joints between the tiles, mostly on the nose, with a few paler ones on the belly. The steel only takes heat colours in a strip next to the tiles.
+
+The marks come out little by little during the re-entry. Each ship gets its own pattern, keeps it, and picks up more the next time it flies. If you prefer clean ships you can turn it off in the KittenIce window.
+
+## Graphics
+
+- Hot staging was remade from scratch with simulated gas. It leaves burn marks on the booster's dome.
+- New re-entry gas. It sticks to the belly, goes round the flaps and the nose, and trails behind.
+- Steam and water on the launch pad now have real volume. The wind moves them and the engines light them up.
+- The steel is close to a mirror and reflects the sky, the clouds and the ground. Turn on "Cubemap Reflections" in the graphics settings to see it.
+- Raptors glow hotter the longer they burn, and gather frost while they wait on a loaded rocket.
+- The plate around the ship's engines is now crumpled foil.
+- Base lights reach further, can be seen from far away and have a brightness slider.
+
+## Flight screen
+
+- New flight screen with your money, the clock, the warp, a card for the vehicle and an attitude ball. The KSA UI button brings back the game's own screen.
+- The Missions menu no longer pops up every time you open the map with M. Click its tab when you want it.
+- F2 hides the windows of the mods too.
+- The GO / NO-GO window can be moved and widened.
+
+## Kittens on foot
+
+- First person was reworked. The mouse looks, WASD walks where you are looking, and a left click uses whatever is under the dot. Hold Alt to get the cursor back.
+- Kittens can breathe standing up anywhere inside the HLS. Before, they had to be in a seat. It also works in habitats, science modules and farms.
+- They can walk around the HLS on the pad or hanging from the tower, and they float properly in orbit.
+- There is more room behind the HLS seats.
+
+## The colony
+
+**Getting started**
+- A 13-step tutorial starts when your first colony Cargo lands and takes you to your first oxygen. You can skip it.
+- The Cargo can be launched from the pad, and you choose what goes in its two crates. There are ready-made loads if you would rather not pick item by item.
+- "Cargo to Malapert" (experimental) puts a Cargo in lunar orbit, ready to land. Skipping the trip costs $500 million more.
+
+**New buildings and machines**
+- Hydroponic farm with lettuce, potatoes, wheat and tomatoes. Two Optimus or one kitten can run it.
+- Cold store for 12,000 meals. It feeds every kitten within 5 km.
+- Robot factory, which builds lunar robots from local materials.
+- Robot charging station with four places. Each one you build also lets your factories make eight more robots.
+- T1 and T2 surface drills, with core samples and six mini games.
+- Mini hauler and water splitter.
+
+**Changes**
+- REMOVE no longer deletes a building. The Optimus take it apart and you get the parts back.
+- Buildings are solid now. Robots and kittens used to walk through most of them.
+- Mining machines are built from printed parts.
+- Robots that run a machine help to build when they have nothing to do.
+- Optimus can move the stockpiles into the underground store.
+- The print queue shows everything in it and what each part is waiting for. The printer can also make Systems kits and Airlock kits.
+- You choose what the refinery makes first.
+- Several HLS and Cargo ships can share a base, each with its own load.
+- Endless upgrades go up one level at a time, when you ask for it, and you can stop them.
+- The Optimus crate runs on its own cable to the grid. It gets unplugged before anyone moves it.
+
+## Fixed
+
+**Flight**
+- Vacuum Raptors no longer flicker in space.
+- Exhaust no longer folds back over the engines when the booster brakes.
+- Starlinks lost nearly all their argon at very high warp and got stuck on the way up. Fixed, and the ones that ran dry are filled up again the next time you send them to a shell.
+- Coming home at very high warp could make the ship miss the tower by hundreds of kilometres. The warp now slows down by itself before the atmosphere.
+- Inner parts of the ship no longer show through the hull during re-entry.
+- The flap and nose cameras no longer see through the hull.
+- Steel no longer turns black from above on cloudy days.
+- Kittens no longer fall through the HLS floor on the pad.
+
+**Time warp**
+- Warp works at full speed with several ships parked at the base, and no longer stops by itself.
+- A kitten standing on the ground no longer holds it back.
+- Fixed a freeze that could last over a minute at very high warp.
+- Printed parts, sinter feedstock and plagioclase are now made at the right speed under warp.
+- Log files no longer grow out of control.
+
+**Colony**
+- Robot tools disappeared every time you loaded a save ("no free E-beam welder"). Old saves get them back.
+- Loading a save no longer gives you free production.
+- Asking to load a save with the editor open could wipe the colony. It no longer touches it.
+- Optimus follow orders again, and RELEASE really frees them.
+- Optimus no longer get stuck against buildings on long trips across the base.
+- Robots with an empty battery no longer stay dead for good.
+- Printers no longer stop when their racks are full.
+- Excavators no longer stop for good next to a parked bucket-wheel excavator, and mining machines no longer block each other at the charger.
+- The T2 refinery no longer uses power with nothing to process.
+- Some research projects could never be finished. Now they can.
+- Oxygen goals count both tanks and bottles.
+
+## Known issues
+
+- Tanks from other part mods do not get frost on this version of the game. The ones in MLM do.
+- Up close, a few rings of tiles on the nose look cut where one row meets the next. That comes from the model, not from the wear.
+
+## How to update
+
+Update the game first, then update the whole pack, not one mod at a time.
+
+If something breaks, send the log with your report: `mods/KittenJeb/logs/KittenJeb.log`.
+'''
+license = "LicenseRef-MLM-License"
+tags = ["parts"]
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/"
+repository = "https://github.com/LPATAN1/MLM"
+
+[compatibility]
+game_min = "2026.12.16.6121"
+
+[[mods]]
+id = "KittenJeb"
+version = "1.1.0"
+
+[[mods]]
+id = "KittenJebParts"
+version = "1.1.0"
+
+[[mods]]
+id = "KittenCam"
+version = "1.1.0"
+
+[[mods]]
+id = "KittenToolCam"
+version = "1.1.0"
+
+[[mods]]
+id = "KittenIce"
+version = "1.1.0"
+
+[[mods]]
+id = "KittenPlasma"
+version = "1.1.0"
+
+[[vehicles]]
+id = "MLM_FULLSTACKACTIVE"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_HLS_FULL_STACK"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_CARGO"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_DEPOT"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_DEPOT_STACK"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_STARBASE_TOWER"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_STARLINK50"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_STARLINK58"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_CARGO_STACK"
+version = "1.0.0"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/LPATAN1/MLM/f70377dcf441ba012016bf11c14eb6428002e4b1/images/icon.jpg"
+sha256 = "a5780794800c05e2c43eceee60838dfa080089dcf328cbf29a679b32411440a7"
+width = 512
+height = 512
+size = 23074
