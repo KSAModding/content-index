@@ -22,8 +22,9 @@ and folds away when nothing needs you, so the game's visuals come first.
 - **Rings** for speed (filling towards orbit) and altitude; apoapsis and periapsis with
   warp-to.
 - **A line-drawn navball** with every marker, heading, pitch, roll and their rates.
-- **COMMS** beside the navball: the signal home (LINK, RELAY or NO SIGNAL), and on hover
-  the station, the relay or why it was lost, and what control is left. It shows while the
+- **COMMS** beside the navball: the signal home (LINK, RELAY or NO SIGNAL, and LOSING 5
+  minutes before it is lost), and on hover the station, the relay or why it was lost, what
+  control is left, the command delay, and when the signal next changes. It shows while the
   save's Require Signal rule is on. Green, yellow and red like the stock light, or in the
   HUD's colour (Mods → ModernUI → Signal colours).
 - **Engine deck**: delta-v, TWR, stage; ignite, shutdown, stage, RCS.
@@ -74,7 +75,7 @@ repository = "https://github.com/ericnondahl/ModernUI"
 bugtracker = "https://github.com/ericnondahl/ModernUI/issues"
 
 [compatibility]
-game_min = "2026.12.7.6067"
+game_min = "2026.12.16.6121"
 
 [loader]
 id = "StarMap"
