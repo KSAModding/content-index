@@ -1,0 +1,190 @@
+spec_version = 1
+id = "making-life-multiplanetary"
+type = "modpack"
+name = "Making Life Multiplanetary (MLM) Starship Mod"
+authors = ["LPATAN1"]
+version = "1.2.0"
+released_at = "2026-12-27T17:53:38Z"
+abstract = "Only works with the latest version of the game: KSA 2026.12.16.6121 or newer. Update the game before you install. https://github.com/LPATAN1/MLM"
+description = '''
+**Only works with the latest version of the game: KSA 2026.12.16.6121 or newer.** Update the game before you install or update this pack. On KSA 6067, stay on MLM 1.0.2.
+
+https://github.com/LPATAN1/MLM
+'''
+changelog = '''
+# MLM 1.2.0: Starbase on the ground
+
+**This version needs Kitten Space Agency 2026.12.16.6121 or newer.** Copy your save before updating.
+
+Until now, Starbase was the place you launched from. Now it is also where you build. Order a booster and a ship, watch the factory make them, drive them to the pad, stack them with the tower arms, fuel them and launch. When they come back, lower them, change the engines that broke and fly them again.
+
+## In short
+
+- A working factory, inside and out, that builds ships and boosters piece by piece
+- Transporters, stands and tower arms that move, lower and stack your vehicles
+- Raptors with their own numbers that can fail, and that you can change by hand
+- Realistic engine sequences, and boosters that come into the middle of the arms
+- Two new suits for the kittens, with helmet lamps
+- Starbase lit at night
+- Vehicles that carry on with their orders after loading a save
+
+## Try it first
+
+1. Open the MISSIONS menu and go to the new **GROUND** page.
+2. Press **Factory**, order a booster and a ship, and press **LOOK INSIDE** to watch. "At once" skips the wait.
+3. When they are finished, send both stands to a pad. Click a stand, then a blue place on the map.
+4. **Stack** the booster, then the ship. Press **Refuel** and launch.
+5. After the catches, use **Back on the mount** for the booster and **Onto the booster** for the ship. Refuel and go again.
+
+## The factory
+
+- The whole production site is there: Starfactory, nose hall, two Mega Bays, the Gigabay, offices and car park.
+- Vehicles are made step by step. Robots weld rings and domes, cranes stack the sections, then the flaps or grid fins go on and the engines go in one by one. The parts are cut from the same models you fly.
+- LOOK INSIDE has a view for each area. The factory runs at x1, x3 or x10, and time warp works too.
+- **Engine store.** A Raptor costs $1 million, a vacuum Raptor $1.5 million. They arrive on a trailer and wait with their numbers on, up to 96. Order them ahead, or let the factory buy what is missing.
+- **Gigabay.** 18 places to keep ships and boosters. Bring one in from its stand, and send it back to a pad when you need it.
+- **Starlink loading.** Choose 0 to 58 satellites when you order a ship, or load them later into a ship parked in the Gigabay. The ship opens its door and they go in one at a time.
+
+## Ground crew
+
+- The GROUND page has a map of the site with everything named, and a view from above.
+- Four transporters (SPMTs) carry the stands along the road between the factory and the pads. They plan their own way, follow each other and give way.
+- You can drive one yourself: click it, then W S to drive, A D to turn, Q E to go sideways and F to take or set down a stand.
+- The tower arms work as a crane. They lower a caught ship or booster onto a stand, put it back on the mount, and stack a ship on a booster. It works for the Starlink ship, tanker, HLS, Cargo and Depot.
+- A stack made this way is empty until you press Refuel. With the economy on, the propellant for a ship and its booster now costs $20 million.
+
+## Engines
+
+- **Booster:** five engines stay lit through stage separation, 33 do the boostback, and the landing goes from 13 to 5 to 3.
+- **Ship:** it shuts one Raptor down just before the catch and settles on two.
+- **Engines can fail.** Every Raptor has a 1% chance on each flight. It stops with a flash, sparks and smoke, and the others take over its share. Only boosters and the Starlink and tanker ships are affected. The HLS, Cargo and Depot upper stages are not.
+- **Broken stays broken.** The vehicle remembers which engine it was. A booster may fly with one or two out if they are not in the centre. A ship needs all six.
+- **Engine swaps.** Open a vehicle in the Gigabay and pick engines on a drawing of the real layout. A lift takes the old one out and brings a new one from the store. Good ones go back to the store.
+- The flight screen shows every engine of the booster and the ship: lit, off or broken.
+- To see it happen, use "Put one Raptor out (test)" in the STARSHIP tab.
+
+## Catches
+
+- The booster now takes into account how long it needs to tilt. It comes in centred on the arms, even after losing an engine on the way down.
+- A caught ship settles onto the arms and straightens up, instead of freezing the way it arrived.
+- The pushers on the arms slide along with the vehicle.
+- A ship never goes to a tower with a booster on its mount. It takes the free tower, or tells you there is none.
+- Orders under way are saved with the game: ascents, landings, node burns, rendezvous, dockings, propellant transfers, countdowns and the trip to the Moon. Load a save made in the middle of one and the vehicle carries on. This works with saves made from 1.2.0 on.
+
+## Suits
+
+- Two new suits: a slim one for the cabin and a big one for the Moon, with its own backpack and helmet.
+- Take the helmet on or off, or change suits, at the hangers in the HLS and the habitat. Each kitten keeps its own.
+- The lunar helmet has lamps that light the ground. Press **U**.
+- You can turn the new suits off in the KittenJeb menu.
+
+## Starbase at night
+
+- Lights in the factory yard, along the road and on the pads, and red beacons up high. They come on at sunset.
+- Towers, mounts and bare steel no longer look black under the lamps.
+
+## Fixed
+
+- The tower arms leaned about one degree. They are straight now, also in old saves.
+- The arms open fully before a launch. A flap could catch on them.
+- Towers could tilt, sink or drift under time warp, and tanks emptying could lift them.
+- One of the two towers could be missing in a save without launches.
+- Vehicles parked on a pad could hold time warp down ("Short Physics").
+- Launching during high warp could leave the rocket burning on the pad.
+- A ship on its way to a tower could follow a rocket that had just launched from it.
+- Docking, rendezvous and refuelling no longer lose the target when it separates from another vehicle.
+- Boosters keep their hot staging marks when they fly again.
+- The nose of the Cargo ship on its booster was a quarter turn off.
+- Kittens in the laboratory and the farm were not always drawn.
+
+## Known issues
+
+- The factory adds many models and textures. If you are short on video memory, expect lower fps near Starbase. Many ships and boosters there also cost some fps.
+- Cargo ships already in an old save keep their nose a quarter turn off.
+- The two Mega Bays cannot store vehicles yet.
+- Hot staging marks lost in earlier versions do not come back.
+
+## How to update
+
+Update the game first, then update the whole pack, not one mod at a time.
+
+If something breaks, send the log with your report: `mods/KittenJeb/logs/KittenJeb.log`.
+
+Road and yard layout: © OpenStreetMap contributors, ODbL.
+'''
+license = "LicenseRef-MLM-License"
+tags = ["parts"]
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/"
+repository = "https://github.com/LPATAN1/MLM"
+
+[compatibility]
+game_min = "2026.12.16.6121"
+
+[[mods]]
+id = "KittenJeb"
+version = "1.2.0"
+
+[[mods]]
+id = "KittenJebParts"
+version = "1.2.0"
+
+[[mods]]
+id = "KittenCam"
+version = "1.1.0"
+
+[[mods]]
+id = "KittenToolCam"
+version = "1.1.0"
+
+[[mods]]
+id = "KittenIce"
+version = "1.2.0"
+
+[[mods]]
+id = "KittenPlasma"
+version = "1.2.0"
+
+[[vehicles]]
+id = "MLM_FULLSTACKACTIVE"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_HLS_FULL_STACK"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_CARGO"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_DEPOT"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_DEPOT_STACK"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_STARBASE_TOWER"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_STARLINK50"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_STARLINK58"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_CARGO_STACK"
+version = "1.1.0"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/LPATAN1/MLM/f70377dcf441ba012016bf11c14eb6428002e4b1/images/icon.jpg"
+sha256 = "a5780794800c05e2c43eceee60838dfa080089dcf328cbf29a679b32411440a7"
+width = 512
+height = 512
+size = 23074
