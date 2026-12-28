@@ -10,4 +10,4 @@ markdown-it-py==4.4.0
 mdurl==0.1.2
 pycparser==3.12
 referencing==0.37.0
-rpds-py==2026.9.1
+rpds-py==2026.12.2
