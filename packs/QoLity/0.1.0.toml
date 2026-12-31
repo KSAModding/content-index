@@ -1,0 +1,83 @@
+spec_version = 1
+id = "QoLity"
+type = "modpack"
+name = "QoLity"
+authors = ["Onyx"]
+version = "0.1.0"
+released_at = "2026-12-31T19:28:46Z"
+abstract = "Seven quality-of-life mods in one pack: reverts, quicksaves, autosaves, editor shortcuts, part search, action groups and alarms."
+description = """
+# QoLity
+
+Seven quality-of-life mods for Kitten Space Agency in one pack, many of them like in Kerbal Space Program.
+
+![The QoLity menu in the vehicle editor](ksa-image:1-menu)
+
+- **Revert**: Revert to Launch and Revert to VAB in the pause menu.
+- **Quicksave**: F5 saves, hold F9 to load.
+- **Autosave**: saves by itself every few minutes while you fly.
+- **VAB Shortcuts**: Ctrl+S, Ctrl+O, Ctrl+N and Ctrl+L in the vehicle editor.
+- **Part Search**: a search box above the parts, with Ctrl+F.
+- **Action Groups**: keys 1 to 9 and 0 work the parts you choose, Backspace aborts. Set them up with a button in the vehicle editor.
+- **Alarms**: alarms that stop time warp, and a warp to the next morning.
+
+They share one menu, **Mods > QoLity**, with a page for each mod you have. Every mod is also listed on its own, so you can leave out what you do not want.
+
+![The Alarms page](ksa-image:2-alarms)
+
+## Requirements
+
+- **StarMap** (the KSA code mod loader)
+"""
+license = "MIT"
+tags = ["gameplay", "user-interface"]
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/qolity-seven-quality-of-life-mods-one-menu.2586/"
+
+[compatibility]
+game_min = "2026.12.16.6121"
+
+[[mods]]
+id = "Revert"
+version = "0.1.2"
+
+[[mods]]
+id = "Quicksave"
+version = "0.1.0"
+
+[[mods]]
+id = "Autosave"
+version = "0.1.0"
+
+[[mods]]
+id = "VABShortcuts"
+version = "0.1.0"
+
+[[mods]]
+id = "PartSearch"
+version = "0.1.0"
+
+[[mods]]
+id = "ActionGroups"
+version = "0.1.0"
+
+[[mods]]
+id = "Alarms"
+version = "0.1.0"
+
+[[images.description]]
+id = "1-menu"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Action-Groups/404147e77317cd935bbf17c10aa95a9d2e0bd36c/Images/1-window.jpg"
+sha256 = "8bf5a3ef72a68a1424bb339ad20624ef9b5915bec0e72caedc49ac9422f604a4"
+width = 1920
+height = 1080
+size = 220962
+
+[[images.description]]
+id = "2-alarms"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Alarms/0984640dbcac275a5f3c86973f958ff1e61f87b7/Images/1-window.jpg"
+sha256 = "c65f3012e4ab2e482edf2d7f524083e50ad36a42187193ed00424098a8f16aa1"
+width = 1920
+height = 1080
+size = 298554
