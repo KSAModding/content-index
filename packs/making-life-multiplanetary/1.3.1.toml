@@ -1,0 +1,122 @@
+spec_version = 1
+id = "making-life-multiplanetary"
+type = "modpack"
+name = "Making Life Multiplanetary (MLM) Starship Mod"
+authors = ["LPATAN1"]
+version = "1.3.1"
+released_at = "2026-12-31T06:26:22Z"
+abstract = "Only works with the latest version of the game: KSA 2026.12.16.6121 or newer. Update the game before you install. https://github.com/LPATAN1/MLM"
+description = '''
+**Only works with the latest version of the game: KSA 2026.12.16.6121 or newer.** Update the game before you install or update this pack. On KSA 6067, stay on MLM 1.0.2.
+
+https://github.com/LPATAN1/MLM
+'''
+changelog = '''
+# MLM 1.3.1: Voices on the radio
+
+**This version needs Kitten Space Agency 2026.12.16.6121 or newer.** Copy your save before updating.
+
+## New
+
+- **Radio calls during the flight.** With the separate, optional **MLMVoices** mod, you hear the launch poll, liftoff, Max Q, stage separation, the booster's return, Starlink deploy, re-entry, landing burns and catches, each when it happens in your flight. When the ship is caught, you hear the clip from the stream of flight 15. It has its own switch.
+- Turn the voices on or off, and set their volume, in the STARSHIP tab. They are silent above x4.
+- **The Moon on the vehicle tracker.** The globe in Mission control can now show the Moon, with the vehicles that are there. It changes to the Moon by itself when a ship goes there, or press **MOON**.
+- A ship on its way to the Moon is drawn between the Earth and the Moon, with the distance and arrival time.
+- The **OUR UI** button is always there when the game's own flight screen is showing.
+
+## How to get the voices
+
+MLMVoices is a separate download: https://github.com/LPATAN1/MLM/releases/tag/MLMVoices-1.0.0. Put its folder in `mods`, next to KittenJeb. Without it, MLM works the same, only without voices.
+
+The recordings are short cuts from SpaceX's public launch broadcasts and belong to SpaceX. MLM is a free fan mod, not made, approved or endorsed by SpaceX. The clip from flight 15 is shared free of charge with SpaceX's permission.
+
+## Known issues
+
+- The live cameras do not have the sun's shadows yet.
+- If you are short on video memory, expect lower fps near Starbase.
+- The two Mega Bays cannot store vehicles yet.
+
+## How to update
+
+Update the game first, then update the whole pack, not one mod at a time.
+
+If something breaks, send the log with your report: `mods/KittenJeb/logs/KittenJeb.log`.
+
+Road and yard layout: © OpenStreetMap contributors, ODbL. Earth map of the tracker: NASA Earth Observatory, Blue Marble. Moon map: NASA's Scientific Visualization Studio.
+'''
+license = "LicenseRef-MLM-License"
+tags = ["parts"]
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/"
+repository = "https://github.com/LPATAN1/MLM"
+
+[compatibility]
+game_min = "2026.12.16.6121"
+
+[[mods]]
+id = "KittenJeb"
+version = "1.3.1"
+
+[[mods]]
+id = "KittenJebParts"
+version = "1.3.1"
+
+[[mods]]
+id = "KittenCam"
+version = "1.3.0"
+
+[[mods]]
+id = "KittenToolCam"
+version = "1.1.0"
+
+[[mods]]
+id = "KittenIce"
+version = "1.2.0"
+
+[[mods]]
+id = "KittenPlasma"
+version = "1.3.0"
+
+[[vehicles]]
+id = "MLM_FULLSTACKACTIVE"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_HLS_FULL_STACK"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_CARGO"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_DEPOT"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_DEPOT_STACK"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_STARBASE_TOWER"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_STARLINK50"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_STARLINK58"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_CARGO_STACK"
+version = "1.1.0"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/LPATAN1/MLM/f70377dcf441ba012016bf11c14eb6428002e4b1/images/icon.jpg"
+sha256 = "a5780794800c05e2c43eceee60838dfa080089dcf328cbf29a679b32411440a7"
+width = 512
+height = 512
+size = 23074
