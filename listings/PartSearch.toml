@@ -1,0 +1,71 @@
+spec_version = 1
+id = "PartSearch"
+type = "mod"
+name = "Part Search"
+authors = ["Onyx"]
+abstract = "A search box above the parts in the vehicle editor, with Ctrl+F to jump to it."
+description = """
+# Part Search
+
+A search box above the parts in the vehicle editor.
+
+![Searching for tank](ksa-image:1-search-tank)
+
+- Type a word, such as **tank** or **LR91**, and you see every part that fits, from all categories.
+- Type more words to narrow it down.
+- It looks in the names, the ids and the categories of the parts, also those from other mods.
+- The size filter keeps working.
+- **Ctrl+F** jumps to the search box, and the X next to it clears it.
+
+![Searching for an engine from another mod](ksa-image:2-search-verdure)
+
+## The QoLity menu
+
+This is one of the seven QoLity mods. They share one menu, **Mods > QoLity**, with a page for each one you have. It works fine on its own too.
+
+## Requirements
+
+- **StarMap** (the KSA code mod loader)
+
+## Links
+
+- [Source and changelog](https://github.com/Onyxms/KSA-Part-Search)
+- [Bug reports and ideas](https://github.com/Onyxms/KSA-Part-Search/issues)
+
+Released under the MIT license.
+"""
+license = "MIT"
+tags = ["gameplay", "user-interface"]
+
+[releases]
+github = "Onyxms/KSA-Part-Search"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/qolity-seven-quality-of-life-mods-one-menu.2586/"
+repository = "https://github.com/Onyxms/KSA-Part-Search"
+bugtracker = "https://github.com/Onyxms/KSA-Part-Search/issues"
+
+[compatibility]
+game_min = "2026.12.16.6121"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[[images.description]]
+id = "1-search-tank"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Part-Search/main/Images/1-search-tank.jpg"
+sha256 = "6b64d9535483c9f4b453b2bd9a60a7fd419345a0710a1c21f16e71662d486523"
+width = 1444
+height = 840
+size = 133563
+
+[[images.description]]
+id = "2-search-verdure"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Part-Search/main/Images/2-search-verdure.jpg"
+sha256 = "32b063a5237e06da9b5eedd5e9f48abcf45731a37071b0775fdbae17db798fe2"
+width = 1444
+height = 840
+size = 118427
+
+# no icon yet

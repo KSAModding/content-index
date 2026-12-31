@@ -12,15 +12,19 @@ Made a mistake on the way up? Go back and try again.
 ![The pause menu with the two revert buttons](ksa-image:1-pause-menu)
 
 - **Revert to Launch** puts your rocket back on the pad as it was at launch. Everything since then is undone.
-- **Revert to VAB** does the same, then opens the vehicle editor on the rocket. Change it, leave the editor, and it stands on the pad ready to fly again.
+- **Revert to VAB** goes back to the launch too, takes the rocket off the pad and opens the vehicle editor with it loaded. Change it and press Launch Vehicle to fly it again.
 
 ![Revert to VAB asks before it does anything](ksa-image:2-revert-to-vab)
 ![The vehicle editor, opened on the reverted rocket](ksa-image:3-vehicle-editor)
 ![Back on the pad, ready to fly again](ksa-image:4-back-on-pad)
 
-Both ask before they do anything, and work for rockets launched from the launch window or the editor. They are greyed out until your first launch since starting the game, and after you load another save.
+Both ask before they do anything, and work for rockets launched from the launch window or the editor. They are greyed out until your first launch since starting the game, and after you load another save, except one made during the same flight.
 
 Right after each launch the mod saves the game as **revert-launch**, which you will see in your save list. Each launch writes over it.
+
+## The QoLity menu
+
+This is one of the seven QoLity mods. They share one menu, **Mods > QoLity**, with a page for each one you have. It works fine on its own too.
 
 ## Requirements
 
@@ -45,7 +49,7 @@ repository = "https://github.com/Onyxms/KSA-Revert"
 bugtracker = "https://github.com/Onyxms/KSA-Revert/issues"
 
 [compatibility]
-game_min = "2026.12.7.6067"
+game_min = "2026.12.16.6121"
 
 [loader]
 id = "StarMap"

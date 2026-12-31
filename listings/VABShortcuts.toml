@@ -1,0 +1,65 @@
+spec_version = 1
+id = "VABShortcuts"
+type = "mod"
+name = "VAB Shortcuts"
+authors = ["Onyx"]
+abstract = "Ctrl shortcuts for the vehicle editor: save, save as, open, new and launch."
+description = """
+# VAB Shortcuts
+
+Ctrl shortcuts for the vehicle editor.
+
+![Ctrl+S asks before it writes over a different saved vehicle](ksa-image:1-ctrl-s)
+
+- **Ctrl+S** saves the vehicle.
+- **Ctrl+Shift+S** saves it under another name.
+- **Ctrl+O** opens the list of saved vehicles.
+- **Ctrl+N** starts a new vehicle. It asks first.
+- **Ctrl+L** launches.
+
+Ctrl+S uses the name the vehicle was last saved or loaded under, or the one in the Vehicle Name box if you changed it. It asks before it writes over a different saved vehicle.
+
+The game already has Ctrl+Z to undo, Ctrl+Y to redo and Ctrl+D to duplicate a part.
+
+## The QoLity menu
+
+This is one of the seven QoLity mods. They share one menu, **Mods > QoLity**, with a page for each one you have. It works fine on its own too.
+
+## Requirements
+
+- **StarMap** (the KSA code mod loader)
+
+## Links
+
+- [Source and changelog](https://github.com/Onyxms/KSA-VAB-Shortcuts)
+- [Bug reports and ideas](https://github.com/Onyxms/KSA-VAB-Shortcuts/issues)
+
+Released under the MIT license.
+"""
+license = "MIT"
+tags = ["gameplay", "user-interface"]
+
+[releases]
+github = "Onyxms/KSA-VAB-Shortcuts"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/qolity-seven-quality-of-life-mods-one-menu.2586/"
+repository = "https://github.com/Onyxms/KSA-VAB-Shortcuts"
+bugtracker = "https://github.com/Onyxms/KSA-VAB-Shortcuts/issues"
+
+[compatibility]
+game_min = "2026.12.16.6121"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[[images.description]]
+id = "1-ctrl-s"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-VAB-Shortcuts/main/Images/1-ctrl-s.jpg"
+sha256 = "1b8a2a9512f8d9fa8172e362db0c1c792a729f5a5d51d69c002352082d553554"
+width = 1444
+height = 840
+size = 107781
+
+# no icon yet

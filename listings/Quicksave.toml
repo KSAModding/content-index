@@ -1,0 +1,65 @@
+spec_version = 1
+id = "Quicksave"
+type = "mod"
+name = "Quicksave"
+authors = ["Onyx"]
+abstract = "Quicksaves on the keys from Kerbal Space Program: F5 saves, hold F9 to load."
+description = """
+# Quicksave
+
+Quicksaves on the same keys as in Kerbal Space Program.
+
+![The game right after a quicksave](ksa-image:1-quicksaved)
+
+- **F5** saves the game.
+- **Hold F9** to load that save. A short press does nothing, so you cannot load by accident.
+- **Alt+F5** saves under a name you type.
+- **Alt+F9** opens the list of saves.
+- **Shift+F5** opens the flight plan. The game has this on F5.
+
+The quicksave is a normal save called **quicksave**, which you will see in your save list. Each F5 writes over it.
+
+The keys work in flight, not in the vehicle editor.
+
+## The QoLity menu
+
+This is one of the seven QoLity mods. They share one menu, **Mods > QoLity**, with a page for each one you have. It works fine on its own too.
+
+## Requirements
+
+- **StarMap** (the KSA code mod loader)
+
+## Links
+
+- [Source and changelog](https://github.com/Onyxms/KSA-Quicksave)
+- [Bug reports and ideas](https://github.com/Onyxms/KSA-Quicksave/issues)
+
+Released under the MIT license.
+"""
+license = "MIT"
+tags = ["gameplay", "user-interface"]
+
+[releases]
+github = "Onyxms/KSA-Quicksave"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/qolity-seven-quality-of-life-mods-one-menu.2586/"
+repository = "https://github.com/Onyxms/KSA-Quicksave"
+bugtracker = "https://github.com/Onyxms/KSA-Quicksave/issues"
+
+[compatibility]
+game_min = "2026.12.16.6121"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[[images.description]]
+id = "1-quicksaved"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Quicksave/main/Images/1-quicksaved.jpg"
+sha256 = "665b1ae9126860835e71f16cba8d3ce555db949e9dd14ab1eeca945ce0d3d2d4"
+width = 1444
+height = 840
+size = 191786
+
+# no icon yet

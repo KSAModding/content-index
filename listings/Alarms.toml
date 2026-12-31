@@ -1,0 +1,86 @@
+spec_version = 1
+id = "Alarms"
+type = "mod"
+name = "Alarms"
+authors = ["Onyx"]
+abstract = "Alarms that stop time warp at the moment you choose, and a button that warps to the next morning."
+description = """
+# Alarms
+
+Alarms that stop time warp at the moment you choose, and a button that warps to the next morning.
+
+![The Alarms page](ksa-image:1-window)
+
+- Click **Mods > QoLity** in the menu bar and choose Alarms, to see your alarms and to add one.
+- Set one for a number of days, hours and minutes from now.
+- Or set one some minutes before your next apoapsis, periapsis, change of body or burn.
+- When an alarm rings, the game goes back to normal speed and shows its name. You can also let it pause.
+- Even the fastest time warp does not jump over an alarm.
+- **Warp to** next to an alarm warps to it.
+
+![An alarm that rings](ksa-image:2-ringing)
+
+Alarms are saved with your game. An alarm for an apoapsis or a burn keeps the time it was set for, so set it again if you change your orbit.
+
+## Warp to morning
+
+Click **Warp to morning** on the same page. Click it again to stop.
+
+- If your vehicle is on the ground, you get the morning where it stands, also on other planets and moons.
+- If it is in orbit, you get the morning at the launch site.
+- It stops when the sun is 5 degrees above the horizon, or earlier if an alarm rings first.
+- In the air, or on an orbit that dips into the air or the ground, it does nothing, because the warp would destroy your ship.
+- If the morning is more than 2 days away, as on the Moon, it asks first, so your crew does not run out of air on the way.
+
+Near the poles the sun can stay away for months. The mod then finds the first morning after that.
+
+## The QoLity menu
+
+This is one of the seven QoLity mods. They share one menu, **Mods > QoLity**, with a page for each one you have. It works fine on its own too.
+
+## Requirements
+
+- **StarMap** (the KSA code mod loader)
+
+## Links
+
+- [Source and changelog](https://github.com/Onyxms/KSA-Alarms)
+- [Bug reports and ideas](https://github.com/Onyxms/KSA-Alarms/issues)
+
+Released under the MIT license.
+"""
+license = "MIT"
+tags = ["gameplay", "user-interface"]
+
+[releases]
+github = "Onyxms/KSA-Alarms"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/qolity-seven-quality-of-life-mods-one-menu.2586/"
+repository = "https://github.com/Onyxms/KSA-Alarms"
+bugtracker = "https://github.com/Onyxms/KSA-Alarms/issues"
+
+[compatibility]
+game_min = "2026.12.16.6121"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[[images.description]]
+id = "1-window"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Alarms/main/Images/1-window.jpg"
+sha256 = "c65f3012e4ab2e482edf2d7f524083e50ad36a42187193ed00424098a8f16aa1"
+width = 1920
+height = 1080
+size = 298554
+
+[[images.description]]
+id = "2-ringing"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Alarms/main/Images/2-ringing.jpg"
+sha256 = "64485586ca97fe0754d5566b80b3fb145fddea9512a12c34dd24314579ee0fa9"
+width = 1920
+height = 1080
+size = 295142
+
+# no icon yet
