@@ -1,0 +1,62 @@
+spec_version = 1
+id = "Autosave"
+type = "mod"
+name = "Autosave"
+authors = ["Onyx"]
+abstract = "Saves your game by itself every few minutes while you fly, into a few saves that take turns."
+description = """
+# Autosave
+
+Saves your game by itself every few minutes while you fly.
+
+![The Autosave settings](ksa-image:1-settings)
+
+- It saves every 5 minutes into **autosave-1**, **autosave-2** and **autosave-3**. They take turns, and the oldest one is written over.
+- You find them in the game's own load menu.
+- The time only runs while you fly. It stops while the game is paused and while you are building.
+- Click **Mods > QoLity** in the menu bar and choose Autosave, to turn it off, or to change how often it saves and how many saves it keeps.
+
+Your own saves are never touched, unless you give one the name `autosave-` and a number.
+
+## The QoLity menu
+
+This is one of the seven QoLity mods. They share one menu, **Mods > QoLity**, with a page for each one you have. It works fine on its own too.
+
+## Requirements
+
+- **StarMap** (the KSA code mod loader)
+
+## Links
+
+- [Source and changelog](https://github.com/Onyxms/KSA-Autosave)
+- [Bug reports and ideas](https://github.com/Onyxms/KSA-Autosave/issues)
+
+Released under the MIT license.
+"""
+license = "MIT"
+tags = ["gameplay", "user-interface"]
+
+[releases]
+github = "Onyxms/KSA-Autosave"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/qolity-seven-quality-of-life-mods-one-menu.2586/"
+repository = "https://github.com/Onyxms/KSA-Autosave"
+bugtracker = "https://github.com/Onyxms/KSA-Autosave/issues"
+
+[compatibility]
+game_min = "2026.12.16.6121"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[[images.description]]
+id = "1-settings"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Autosave/main/Images/1-settings.jpg"
+sha256 = "426b623a4dda631d26cbb283c4f6188c5bcd6d5874296510e185c1d0ac5fed2f"
+width = 1920
+height = 1080
+size = 279175
+
+# no icon yet
