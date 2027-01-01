@@ -56,11 +56,11 @@ id = "StarMap"
 min = "0.5.4"
 
 [images.icon]
-url = "https://raw.githubusercontent.com/Onyxms/KSA-Revert/main/Images/icon.jpg"
-sha256 = "6e8bd54658a88f9a6f91ce6fde59170c40f8ab427d8c713044d102d98af203fc"
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Revert/main/Images/revert-icon.jpg"
+sha256 = "3b05c760e6236cdad29aa090a1d93005f64f86416ce149cbd1849e4b7f2bcc3d"
 width = 1024
 height = 1024
-size = 91716
+size = 157526
 
 [[images.description]]
 id = "1-pause-menu"

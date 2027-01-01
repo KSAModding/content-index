@@ -68,4 +68,9 @@ width = 1444
 height = 840
 size = 118427
 
-# no icon yet
+[images.icon]
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Part-Search/main/Images/icon.jpg"
+sha256 = "9108012796723445ca7f01a4c145d4c7a25d622006a17012a4c146ecda235885"
+width = 1024
+height = 1024
+size = 86077

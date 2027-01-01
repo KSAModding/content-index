@@ -84,4 +84,9 @@ width = 1920
 height = 1080
 size = 272208
 
-# no icon yet
+[images.icon]
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Action-Groups/main/Images/icon.jpg"
+sha256 = "bab63292f73e716558bca42960e940ef05766a4b9b31590cf98524b5785273ea"
+width = 1024
+height = 1024
+size = 111081

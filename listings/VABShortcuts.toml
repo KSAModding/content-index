@@ -62,4 +62,9 @@ width = 1444
 height = 840
 size = 107781
 
-# no icon yet
+[images.icon]
+url = "https://raw.githubusercontent.com/Onyxms/KSA-VAB-Shortcuts/main/Images/icon.jpg"
+sha256 = "63008a6f5d2f35035741a323b649038b5ddbc7fa80d9aeda4c8be4c1d8ce8e51"
+width = 1024
+height = 1024
+size = 83219

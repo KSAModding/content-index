@@ -59,4 +59,9 @@ width = 1920
 height = 1080
 size = 279175
 
-# no icon yet
+[images.icon]
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Autosave/main/Images/icon.jpg"
+sha256 = "d4d187d70b4502ddb619f4b311247a1da0399034b7449b319d5f0b363f233554"
+width = 1024
+height = 1024
+size = 131662
