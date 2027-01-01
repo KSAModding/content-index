@@ -1,0 +1,117 @@
+spec_version = 1
+id = "dance-party"
+type = "mod"
+name = "Dance Party"
+authors = ["Alex", "aka tomservo"]
+abstract = "A customizable radial menu for EVA dances and local audio"
+description = """
+Press Shift+E on EVA to dance, play your own audio or start both with one button
+
+- Organize dances and tracks into nested wheels with up to 12 buttons each and customize each button’s two-line label
+- The backpack drops behind the kitten and slide back on when the dance ends
+- Switch between kittens to build a group dance! Each kitten keeps dancing and plays its own audio
+- Import local audio files, rescan the audio folder and add display labels
+- Set volume, speed, start delay, repeats and time between plays per button
+- Play Windmill Floss, You can't C me, Dab, Griddy, Neat or Moon Shot once or on a loop
+- Moon Shot chips a physical golf ball
+- Neat uses a camera prop with a working shutter and flash
+- Press Escape to interrupt with a short audio fade out
+- Radial menu works even with the HUD hidden
+
+## Media
+
+![screen1](ksa-image:screen1)
+
+![screen2](ksa-image:screen2)
+
+![screen3](ksa-image:screen3)
+
+![screen4](ksa-image:screen4)
+
+![screen5](ksa-image:screen5)
+
+![screen6](ksa-image:screen6)
+
+![screen7](ksa-image:screen7)"""
+license = "MIT"
+tags = ["eva", "animation", "audio", "visual"]
+
+[releases]
+github = "meow-sci/many-mods"
+tag_prefix = "dance-party-"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/dance-party.2601/"
+homepage = "https://github.com/meow-sci/many-mods/tree/main/mods/dance-party"
+repository = "https://github.com/meow-sci/many-mods/tree/main/mods/dance-party"
+bugtracker = "https://github.com/meow-sci/many-mods/issues"
+
+[compatibility]
+game_min = "2026.12.16.6121"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/980c63fba5be9a97ad0b5c8457fab89bc246377b623fd6d1f3b83b199961a476/mods/dance-party/docs/media/borea_thumbnail.webp"
+sha256 = "1fc255f300661d66023768d5de105eb94b62d85b9f64adc5f5a735883e07a647"
+width = 512
+height = 512
+size = 74586
+
+[[images.description]]
+id = "screen1"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/9c301a7f6a08f4d3b932ed93e24679982a561b812734682a34587953e62b653e/mods/dance-party/docs/media/screen1.webp"
+sha256 = "967becee2dde8977ecb729111b109bbcedd7e479e6bd17447432b9b56604b695"
+width = 1920
+height = 1080
+size = 219444
+
+[[images.description]]
+id = "screen2"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/9c301a7f6a08f4d3b932ed93e24679982a561b812734682a34587953e62b653e/mods/dance-party/docs/media/screen2.webp"
+sha256 = "672c666fc56e4940660e0031f69c8f609767ae532380b13016e63ce175844e1f"
+width = 1920
+height = 1080
+size = 507944
+
+[[images.description]]
+id = "screen3"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/9c301a7f6a08f4d3b932ed93e24679982a561b812734682a34587953e62b653e/mods/dance-party/docs/media/screen3.webp"
+sha256 = "854d8b57cfe71bcc51580a3b6d0912fda4338dee9cf3edbcf6f32b25dd6babc3"
+width = 1920
+height = 1080
+size = 250994
+
+[[images.description]]
+id = "screen4"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/9c301a7f6a08f4d3b932ed93e24679982a561b812734682a34587953e62b653e/mods/dance-party/docs/media/screen4.webp"
+sha256 = "a763cc420966fb027af07d50ec721f5a868e86e0e7e8c438ff441df679d00908"
+width = 1920
+height = 1080
+size = 508232
+
+[[images.description]]
+id = "screen5"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/9c301a7f6a08f4d3b932ed93e24679982a561b812734682a34587953e62b653e/mods/dance-party/docs/media/screen5.webp"
+sha256 = "c6b9285de9b29ff781c81bfe72d52c16d84a3a898dd682cb9e258f0452027ab3"
+width = 1920
+height = 1080
+size = 199718
+
+[[images.description]]
+id = "screen6"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/9c301a7f6a08f4d3b932ed93e24679982a561b812734682a34587953e62b653e/mods/dance-party/docs/media/screen6.webp"
+sha256 = "6f0eda6ab8793061b04732f51bc9716ffb655c9fdfa10cfeed1dd9d146c55b93"
+width = 1920
+height = 1080
+size = 226858
+
+[[images.description]]
+id = "screen7"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/9c301a7f6a08f4d3b932ed93e24679982a561b812734682a34587953e62b653e/mods/dance-party/docs/media/screen7.webp"
+sha256 = "42be6972c43496f50231075a55702c5cee60577d0768a5ba6a14a1e2304b55ed"
+width = 1920
+height = 1080
+size = 244236
