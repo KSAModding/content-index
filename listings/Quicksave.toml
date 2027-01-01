@@ -62,4 +62,9 @@ width = 1444
 height = 840
 size = 191786
 
-# no icon yet
+[images.icon]
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Quicksave/main/Images/icon.jpg"
+sha256 = "4b8fd468f2dd14ef03ea7839bc5d0e5dff12e8551cf31201e02849d85169be83"
+width = 1024
+height = 1024
+size = 138792

@@ -83,4 +83,9 @@ width = 1920
 height = 1080
 size = 295142
 
-# no icon yet
+[images.icon]
+url = "https://raw.githubusercontent.com/Onyxms/KSA-Alarms/main/Images/icon.jpg"
+sha256 = "470f7e4c87481c65d6a487a21dd0e959d073420246c4408f883fb755c7125aa4"
+width = 1024
+height = 1024
+size = 121318
