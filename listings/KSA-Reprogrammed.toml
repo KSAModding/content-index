@@ -63,7 +63,8 @@ bugtracker = "https://github.com/KSA-Reprogrammed/core/issues"
 patreon = "https://www.patreon.com/KSAReprogrammed"
 
 [compatibility]
-game_min = "2026.12.7.6067"
+game_min = "2026.12.16.6121"
+game_max = "2026.12.16.6121"
 os = ["windows"]
 
 [loader]
