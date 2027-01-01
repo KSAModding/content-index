@@ -1,0 +1,106 @@
+spec_version = 1
+id = "carbon-nite-nite"
+type = "mod"
+name = "Carbon Nite Nite"
+authors = ["Alex", "aka tomservo"]
+abstract = "A carbonite cryotube for kittens on long flights"
+description = """
+Mount an Out of Options cryotube on a crew cabin or snap tubes together on the top, bottom, sides or back. The foil rolls down and takes the shape of the kitten in one of five poses. Frost spreads around the glass.
+
+- Show the capture cone as a visual debug aide.
+- Send an EVA kitten up to 15 m in front of the unit into carbonite stasis.
+- Awesome sound effects
+- Wake the kitten back to EVA
+- 100 J to enter stasis, 50 J to thaw. No power draw in stasis
+- Dot-matrix display for status and kitten name
+- Freezing means no use of food, water, oxygen and scrubber capacity while asleep
+- Carbonite to shield kittens from radiation
+- Persists in game save state
+
+## Media
+
+![screen1](ksa-image:screen1)
+
+![screen2](ksa-image:screen2)
+
+![screen3](ksa-image:screen3)
+
+![screen4](ksa-image:screen4)
+
+![screen5](ksa-image:screen5)
+
+![screen6](ksa-image:screen6)"""
+license = "MIT"
+tags = ["parts", "crew", "life-support"]
+
+[releases]
+github = "meow-sci/many-mods"
+tag_prefix = "carbon-nite-nite-"
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/carbon-nite-nite-kitten-stasis.2594/"
+homepage = "https://github.com/meow-sci/many-mods/tree/main/mods/carbon-nite-nite"
+repository = "https://github.com/meow-sci/many-mods/tree/main/mods/carbon-nite-nite"
+bugtracker = "https://github.com/meow-sci/many-mods/issues"
+
+[compatibility]
+game_min = "2026.12.16.6121"
+
+[loader]
+id = "StarMap"
+min = "0.5.4"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/93787f00c15d729e53545bd31ed366235229376c6f435381db584c1783a18070/mods/carbon-nite-nite/docs/media/borea_thumbnail.webp"
+sha256 = "4de3dcc9e287ad036811808baadb48108c3a159b1fa9e9a0dbe1027fd1e2a9c4"
+width = 512
+height = 512
+size = 41828
+
+[[images.description]]
+id = "screen1"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/93787f00c15d729e53545bd31ed366235229376c6f435381db584c1783a18070/mods/carbon-nite-nite/docs/media/screen1.webp"
+sha256 = "93a9fc4057d30462f49e28b99f394668ab678aecb9f6d06d79a4b4fb995e98f9"
+width = 1920
+height = 1080
+size = 110296
+
+[[images.description]]
+id = "screen2"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/93787f00c15d729e53545bd31ed366235229376c6f435381db584c1783a18070/mods/carbon-nite-nite/docs/media/screen2.webp"
+sha256 = "f49513bb0d87b98e78469bcf3ceebcfa74f51ff97c0837b16e9aedcfc4beadce"
+width = 1920
+height = 1080
+size = 215476
+
+[[images.description]]
+id = "screen3"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/93787f00c15d729e53545bd31ed366235229376c6f435381db584c1783a18070/mods/carbon-nite-nite/docs/media/screen3.webp"
+sha256 = "9f6b108154b14b79260fbc86205490214506a66a6db7c79c93cb5f15bae6d6be"
+width = 1920
+height = 1080
+size = 92106
+
+[[images.description]]
+id = "screen4"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/93787f00c15d729e53545bd31ed366235229376c6f435381db584c1783a18070/mods/carbon-nite-nite/docs/media/screen4.webp"
+sha256 = "b067b446d9107379f58970e5149a14591ac086d01eac842a5b9be4a3962e5bba"
+width = 1920
+height = 1080
+size = 106700
+
+[[images.description]]
+id = "screen5"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/93787f00c15d729e53545bd31ed366235229376c6f435381db584c1783a18070/mods/carbon-nite-nite/docs/media/screen5.webp"
+sha256 = "db7f6914f96c09704062a4793ea8517c5e39ee375db4f8eb5f64349bca65731e"
+width = 1920
+height = 1080
+size = 317840
+
+[[images.description]]
+id = "screen6"
+url = "https://raw.githubusercontent.com/meow-sci/many-mods/93787f00c15d729e53545bd31ed366235229376c6f435381db584c1783a18070/mods/carbon-nite-nite/docs/media/screen6.webp"
+sha256 = "44b8d58923005f48c91a3db4931844774af8be5b1ecdb9a8ea46df384688bdbe"
+width = 1920
+height = 1080
+size = 285964
