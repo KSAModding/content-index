@@ -5,6 +5,8 @@ name = "Stargato"
 authors = ["Alex", "aka tomservo"]
 abstract = "A handheld projector that links two walk-through gates for EVA kittens"
 description = """
+Portals!
+
 Press **P** on EVA to draw your portal gun and toggle the HUD
 
 Then click two visible surfaces, including terrain, rocks and vehicle hulls. 
