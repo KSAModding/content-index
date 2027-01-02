@@ -2,7 +2,7 @@
   "private": true,
   "description": "The npm packages that the entries of the single-file bundles in this folder import, and the esbuild that builds them. Nothing installs them; package-lock.json pins the packages they pull in, and the table in README.md names the same versions.",
   "devDependencies": {
-    "ajv": "8.20.0",
+    "ajv": "8.21.0",
     "esbuild": "0.28.2",
     "markdown-it": "15.1.1",
     "smol-toml": "1.9.1",
