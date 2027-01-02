@@ -1,0 +1,164 @@
+spec_version = 1
+id = "making-life-multiplanetary"
+type = "modpack"
+name = "Making Life Multiplanetary (MLM) Starship Mod"
+authors = ["LPATAN1"]
+version = "1.4.0"
+released_at = "2027-01-02T02:05:52Z"
+abstract = "Only works with the latest version of the game: KSA 2026.12.16.6121 or newer. Update the game before you install. https://github.com/LPATAN1/MLM"
+description = '''
+**Only works with the latest version of the game: KSA 2026.12.16.6121 or newer.** Update the game before you install or update this pack. On KSA 6067, stay on MLM 1.0.2.
+
+https://github.com/LPATAN1/MLM
+'''
+changelog = '''
+# MLM 1.4.0: Mars, and a ship for your own payloads
+
+**This version needs Kitten Space Agency 2026.12.16.6121 or newer.** Copy your save before updating.
+
+Everything marked **EXPERIMENTAL** is still in development, and parts of it have had little testing. Expect bugs, and save before each trip.
+
+## New: Starship V3 Cargo
+
+- A ship V3 with big bay doors, for up to 110 t of **your own payload**. Build it inside the bay or load a craft you have saved.
+- The payload builder shows the mass, whether it fits and whether it can get out through the doors.
+- In orbit, one button turns the ship, opens the doors and lets the payload go. The ship then comes home to the tower as always.
+- A payload lift in the Gigabay puts a payload into a ship that is already built, or takes it out.
+- **Rideshare missions.** A turning column with 24 or 60 satellites from paying customers.
+- **Refuelling port** for the ship V3 and the V3 Cargo: they can now meet a depot, dock and fill up.
+
+## New: Mars (EXPERIMENTAL)
+
+- **Go to Mars.** Press one button with a refuelled V3 Cargo. It waits for the window, leaves, corrects its course and lands by itself. Choose straight in, straight in and about six months, or into an orbit first.
+- **Landing legs** and a **Mars cargo lift**, fitted to a V3 Cargo when you launch it or in the Gigabay.
+- **Make propellant there.** Build a plant or a level 2 fuel farm that turns air and ice into methane and oxygen. A robot plugs into the ship and fills it.
+- **Come home.** A full ship waits for its window, lifts off, crosses back to Earth, brakes before the air and is **caught by the tower**.
+- Mars has its own ground, with ice, iron and copper, and its own recipes for building parts.
+
+## New: big satellites and telescopes (EXPERIMENTAL)
+
+- Contracts for large satellites that come ready in the bay and unfold in orbit.
+- The telescopes work: point them at a world, zoom in, and measure its map and its air.
+
+## New: the Nomad rover (EXPERIMENTAL)
+
+- A pressurised rover you can walk into, with an airlock, bunks, a science bench and working screens.
+- Send it as cargo to the Moon or to Mars. Mars will get its own version later.
+- The DEBUG tab of the BASE window can also set down a rover, or a kitten, to try things out.
+
+## Changed
+
+- **Spawn depot costs more**: 475 M full, a quarter more than launching the depot and its 13 tankers yourself. It is there for anyone who does not want to fly them all.
+- The free mining machines are now in the DEBUG tab.
+- A ship launched to a depot now corrects its climb to arrive about 700 m from it.
+- From Mission control or the pad you can choose where a ship goes: its own orbit, or a depot.
+
+## Fixed
+
+- **Ships keep their signal away from Earth.** With nobody at the controls, a ship refused every order when the Moon was between it and the Earth. Relays around the Moon and Mars now keep it connected.
+- Ships and payloads are now created at a safe moment. This could crash 1.3.1.
+- High time warp while waiting for a launch to a depot.
+- What you choose for the lunar Cargo's two crates is what flies, in every combination.
+- The live cameras show the sea and the ground better.
+
+## Known issues
+
+- At x1,000,000 warp the game can freeze for up to a minute.
+- Small course corrections on the way to Mars and back were reworked just before this release.
+- The live cameras do not have the sun's shadows yet.
+- If you are short on video memory, expect lower fps near Starbase.
+
+## How to update
+
+Update the game first, then update the whole pack, not one mod at a time.
+
+If something breaks, send the log with your report: `mods/KittenJeb/logs/KittenJeb.log`.
+
+MLM is a free fan mod, not made, approved or endorsed by SpaceX or any space agency.
+
+Road and yard layout: © OpenStreetMap contributors, ODbL. Earth map of the tracker: NASA Earth Observatory, Blue Marble. Moon map: NASA's Scientific Visualization Studio. Composition of Mars' ground: 2001 Mars Odyssey Gamma Ray Spectrometer, NASA PDS.
+'''
+license = "LicenseRef-MLM-License"
+tags = ["parts"]
+
+[links]
+forums = "https://forums.ahwoo.com/forums/kitten-space-agency/mod-releases/making-life-multiplanetary-mlm-starship-mod-1-0-0.2275/"
+repository = "https://github.com/LPATAN1/MLM"
+
+[compatibility]
+game_min = "2026.12.16.6121"
+
+[[mods]]
+id = "KittenJeb"
+version = "1.4.0"
+
+[[mods]]
+id = "KittenJebParts"
+version = "1.4.0"
+
+[[mods]]
+id = "KittenCam"
+version = "1.4.0"
+
+[[mods]]
+id = "KittenToolCam"
+version = "1.1.0"
+
+[[mods]]
+id = "KittenIce"
+version = "1.4.0"
+
+[[mods]]
+id = "KittenPlasma"
+version = "1.4.0"
+
+[[vehicles]]
+id = "MLM_FULLSTACKACTIVE"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_HLS_FULL_STACK"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_CARGO"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_DEPOT"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_DEPOT_STACK"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_STARBASE_TOWER"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_STARLINK50"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_STARLINK58"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_CARGO_STACK"
+version = "1.1.0"
+
+[[vehicles]]
+id = "MLM_KJ_V3CARGO_STACK"
+version = "1.0.0"
+
+[[vehicles]]
+id = "MLM_KJ_V3CARGO_BAY"
+version = "1.0.0"
+
+[images.icon]
+url = "https://raw.githubusercontent.com/LPATAN1/MLM/f70377dcf441ba012016bf11c14eb6428002e4b1/images/icon.jpg"
+sha256 = "a5780794800c05e2c43eceee60838dfa080089dcf328cbf29a679b32411440a7"
+width = 512
+height = 512
+size = 23074
